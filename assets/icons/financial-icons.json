@@ -1,0 +1,92 @@
+{
+  "v": 1,
+  "kind": "farther-financial-icons",
+  "source": "farther-icon-library (imported; c2pa metadata stripped)",
+  "loader": "assets/icons/farther-icons-financial.js  (registers on window.FartherIcons; load after farther-icons.js)",
+  "use": "FartherIcons.svg(\"money-atm\", { size: 32, color: \"#B68A4C\" }) or <span data-farther-icon=\"money-atm\">",
+  "artboard": "50x50, stroke 1.4 rounded caps/joins, currentColor; Bronze #B68A4C in diagrams, Steel #3B5A69 in UI; 32px minimum",
+  "count": 62,
+  "categories": {
+    "commodity": {
+      "label": "Commodities",
+      "count": 17,
+      "names": [
+        "commodity-coal",
+        "commodity-cocoa-pod",
+        "commodity-coffee-bean",
+        "commodity-copper-coil",
+        "commodity-corn",
+        "commodity-cotton",
+        "commodity-electricity",
+        "commodity-gold-bar",
+        "commodity-lithium-battery",
+        "commodity-lumber",
+        "commodity-magnet-rare-earth",
+        "commodity-natural-gas",
+        "commodity-oil-barrel",
+        "commodity-silver-coin",
+        "commodity-soybean",
+        "commodity-steel-beam",
+        "commodity-wheat"
+      ]
+    },
+    "money": {
+      "label": "Money & finance",
+      "count": 31,
+      "names": [
+        "money-atm",
+        "money-bank",
+        "money-banknote",
+        "money-bond",
+        "money-budget-pie",
+        "money-calculator",
+        "money-cash-flow",
+        "money-cash-register",
+        "money-chart-down",
+        "money-chart-up",
+        "money-coins",
+        "money-credit-card",
+        "money-credit-gauge",
+        "money-dollar",
+        "money-euro",
+        "money-interest",
+        "money-invoice",
+        "money-money-bag",
+        "money-mortgage-house",
+        "money-percent",
+        "money-piggy-bank",
+        "money-pound",
+        "money-receipt",
+        "money-safe-deposit",
+        "money-savings-jar",
+        "money-scales",
+        "money-shield-money",
+        "money-stock-certificate",
+        "money-vault",
+        "money-wallet",
+        "money-yen"
+      ]
+    },
+    "trade": {
+      "label": "Trade & shipping",
+      "count": 14,
+      "names": [
+        "trade-airfreight",
+        "trade-automobile",
+        "trade-cargo-container",
+        "trade-cargo-truck",
+        "trade-container-ship",
+        "trade-customs-tariff",
+        "trade-globe-trade",
+        "trade-oil-tanker",
+        "trade-pharmaceutical",
+        "trade-port-crane",
+        "trade-rail-freight",
+        "trade-semiconductor-chip",
+        "trade-shipping-box",
+        "trade-trade-exchange"
+      ]
+    }
+  },
+  "note": "These extend the 30 core diagram icons (farther-icons.js). Names are namespaced by category to avoid collisions (e.g. money-ata vs nothing in the core set)."
+}

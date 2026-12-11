@@ -5,8 +5,13 @@
 
 - `library/<slug>.jpg` — web-ready, max edge 2400px, JPEG q82. Use these in designs.
 - `thumbs/<slug>.jpg` — 360px-wide thumbnails for pickers/contact sheets.
-- `manifest.json` — machine-readable index: `{ slug, category, w, h, outW, outH }`
-  (`w`/`h` = original Figma pixels, `outW`/`outH` = the library file's pixels).
+- `manifest.json` — machine-readable index so any AI can match a photo to a report
+  theme by meaning, not by filename:
+  - `slug`, `category`, `w`, `h`, `outW`, `outH` — identity, category and dimensions.
+  - `themes` — the photo's theme tags (authoritative; mirrors `library/image-rules.json`).
+  - `useFor` — plain-English "use this photo for…" list derived from `themes`.
+  - `people` — people level: `n` (no people), `d` (distant/hands, no readable face), `f` (people are the subject).
+  - `blocked: true` + `reason` — watermarked comp; never ship.
 
 Browse visually: open `../../image-library.html` (filter by category, click to copy a path).
 

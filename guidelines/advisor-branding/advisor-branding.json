@@ -1,0 +1,70 @@
+{
+  "v": 1,
+  "kind": "farther-advisor-branding",
+  "status": "canonical",
+  "doc": "ADVISOR-BRANDING.md",
+  "purpose": "Machine-readable rules for rendering an advisor from the roster, so code can apply the same field mapping auditably that the markdown describes.",
+  "source_of_truth": "data/advisors.json (advisors array; field guide data/README.md)",
+  "match_rule": {
+    "by": "email",
+    "case_sensitive": false,
+    "email_null_guard": "some records have email:null; guard, then fall back to displayName or nameAsPublished",
+    "no_match": "stop and say so; never invent or fetch from web/LinkedIn"
+  },
+  "field_map": [
+    { "field": "displayName", "use": "Name without designations (keeps Jr./Sr.)", "where": "headlines, cards, greetings, cover name" },
+    { "field": "designations", "use": "Letter marks after name, ® kept, order preserved (may include MBA, JD, PhD)", "where": "beside/under name, footer 'name, designations'" },
+    { "field": "nameAsPublished", "use": "Full formal name exactly as on farther.com", "where": "footer, formal/legal contexts" },
+    { "field": "title", "use": "Job title", "where": "under the name; omit when blank" },
+    { "field": "email", "use": "Farther email", "where": "contact line; omit when blank (~1 in 10)" },
+    { "field": "phoneDisplay", "use": "(602) 555-1234", "where": "contact line; omit when blank (~4 in 10)" },
+    { "field": "phone", "use": "+16025551234", "where": "QR, tel: links, structured data" },
+    { "field": "city", "use": "Office location, join with state as 'City, ST'", "where": "contact or footer" },
+    { "field": "state", "use": "see city", "where": "contact or footer" },
+    { "field": "team", "use": "name/url/logoUrl; a third have one, some lack logo", "where": "team attribution only when applicable" },
+    { "field": "profileUrl", "use": "public farther.com profile", "where": "QR code, profile links" },
+    { "field": "headshotSquareUrl", "use": "600x600 JPG", "where": "cards, grids, social, cover slot, closing block" },
+    { "field": "headshotJpgUrl", "use": "full-size JPG", "where": "print, Office files" },
+    { "field": "headshotUrl", "use": "original (usually AVIF)", "where": "AVIF-capable targets only" },
+    { "field": "credentials", "use": "free-text education/licenses; not a designation line", "where": "Credentials list (Why Farther advisor slide) only, cap 4" },
+    { "field": "slug", "use": "stable id", "where": "internal matching only, never displayed" }
+  ],
+  "placements": {
+    "cover_slot": {
+      "anchor": "data-advisor-slot",
+      "position": "bottom-left of cover",
+      "order": ["headshot (headshotSquareUrl, rounded-full, object-fit cover/top)", "name (displayName, Arizona Text Light)", "title (small, uppercase, Bronze/Clay)", "contact (email and/or phoneDisplay; location where shown)"],
+      "dark_treatment": "Limestone text + light headshot ring (deck covers)",
+      "light_treatment": "Steel/Charcoal text (report covers)"
+    },
+    "closing_block": {
+      "markup": "guidelines/client-report/advisor-closing.html",
+      "heading": "Your Farther advisor",
+      "position": "last page directly above the disclosure; closing slide before the disclosure slide in decks",
+      "contents": ["headshot", "name", "title", "email", "phone", "location"],
+      "always_present": true
+    }
+  },
+  "designations_rules": {
+    "render_in_roster_order": true,
+    "keep_r_marks": true,
+    "do_not_mint_from_credentials": true,
+    "mark_spacing": "® sits directly after the letters, no space"
+  },
+  "omit_when_blank": ["title", "email", "phoneDisplay", "city/state", "team"],
+  "headshot_fallback": "initials on a Steel-700 circle; never a placeholder person",
+  "never": [
+    "invent or shorten a name, designation, title, email, phone or location",
+    "pull a headshot from an upload, web search, LinkedIn or a guess",
+    "ask the advisor to type/upload their own name, title, phone or photo",
+    "render blank contact lines",
+    "present a general-education piece as personalized advice",
+    "name an advisor as author of a piece they did not author"
+  ],
+  "filled_by": "library/tools/personalize.js (fills data-advisor=* fields; sets name from nameAsPublished || displayName)",
+  "exclusions": {
+    "internal_layers": "advisor meeting brief / IPS QA page: name fine, headshot+contact optional",
+    "group_education": "name the presenter only when supplied; label as general education",
+    "sensitive_life_events": "closing block only, never a hero portrait"
+  }
+}

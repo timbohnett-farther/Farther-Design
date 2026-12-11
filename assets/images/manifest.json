@@ -6,7 +6,14 @@
   "outW": 1200,
   "outH": 1500,
   "i": 0,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "adobestock-100090992",
@@ -15,7 +22,16 @@
   "outW": 2400,
   "outH": 1602,
   "i": 1,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner",
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace",
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "adobestock-101479610",
@@ -24,7 +40,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 2,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "transition-journey"
+  ],
+  "people": "d",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages"
+  ]
  },
  {
   "slug": "adobestock-105367535",
@@ -33,7 +56,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 3,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "transition-journey",
+   "markets-cities"
+  ],
+  "people": "n",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages",
+   "Markets, equities, cross-border, city/metro themes"
+  ]
  },
  {
   "slug": "adobestock-1075392951",
@@ -42,7 +74,16 @@
   "outW": 2400,
   "outH": 1345,
   "i": 4,
-  "category": "architecture"
+  "category": "architecture",
+  "themes": [
+   "business-owner",
+   "estate-legacy"
+  ],
+  "people": "n",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "adobestock-112958734",
@@ -51,7 +92,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 5,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning"
+  ]
  },
  {
   "slug": "adobestock-114403292",
@@ -60,7 +108,14 @@
   "outW": 2400,
   "outH": 1082,
   "i": 6,
-  "category": "architecture"
+  "category": "architecture",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "adobestock-118993701",
@@ -69,7 +124,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 7,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "health-care"
+  ],
+  "people": "f",
+  "useFor": [
+   "Physician and healthcare professional niches"
+  ]
  },
  {
   "slug": "adobestock-127814705",
@@ -78,7 +140,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 8,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "health-care"
+  ],
+  "people": "f",
+  "useFor": [
+   "Physician and healthcare professional niches"
+  ]
  },
  {
   "slug": "adobestock-1280571210-1-2",
@@ -87,7 +156,14 @@
   "outW": 2400,
   "outH": 1266,
   "i": 9,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "adobestock-1337908440",
@@ -96,7 +172,16 @@
   "outW": 2400,
   "outH": 1559,
   "i": 10,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "transition-journey",
+   "estate-legacy"
+  ],
+  "people": "d",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "adobestock-140240215",
@@ -105,7 +190,16 @@
   "outW": 2400,
   "outH": 1501,
   "i": 11,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments",
+   "portfolio-growth"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning",
+   "Growth and long-horizon covers, portfolio reviews, market outlook"
+  ]
  },
  {
   "slug": "adobestock-1427536812",
@@ -114,7 +208,16 @@
   "outW": 2400,
   "outH": 1345,
   "i": 12,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship",
+   "calm-retirement"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "adobestock-169442560",
@@ -123,7 +226,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 13,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "adobestock-1699890755",
@@ -132,7 +242,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 14,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner"
+  ],
+  "people": "d",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-1719468947-1",
@@ -141,7 +258,14 @@
   "outW": 2400,
   "outH": 983,
   "i": 15,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "adobestock-173509560",
@@ -150,7 +274,16 @@
   "outW": 2400,
   "outH": 1518,
   "i": 16,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "calm-retirement",
+   "abstract-calm"
+  ],
+  "people": "n",
+  "useFor": [
+   "Retirement income, security, social security and Medicare explanations",
+   "Neutral backgrounds, section breaks, any topic"
+  ]
  },
  {
   "slug": "adobestock-1744170194",
@@ -159,7 +292,16 @@
   "outW": 2400,
   "outH": 1345,
   "i": 17,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "calm-retirement",
+   "family-moments"
+  ],
+  "people": "f",
+  "useFor": [
+   "Retirement income, security, social security and Medicare explanations",
+   "Family wealth, education funding, gifting, multigenerational planning"
+  ]
  },
  {
   "slug": "adobestock-178754018",
@@ -168,7 +310,16 @@
   "outW": 2400,
   "outH": 1601,
   "i": 18,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "transition-journey",
+   "markets-cities"
+  ],
+  "people": "n",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages",
+   "Markets, equities, cross-border, city/metro themes"
+  ]
  },
  {
   "slug": "adobestock-179253709",
@@ -177,7 +328,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 19,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "transition-journey"
+  ],
+  "people": "n",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages"
+  ]
  },
  {
   "slug": "adobestock-187641659",
@@ -186,7 +344,14 @@
   "outW": 2400,
   "outH": 1602,
   "i": 20,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner"
+  ],
+  "people": "d",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-199461269",
@@ -195,7 +360,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 21,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments",
+   "home-ownership"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning",
+   "Homes, property, real estate and homeowners insurance"
+  ]
  },
  {
   "slug": "adobestock-228931204",
@@ -204,7 +378,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 22,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "health-care"
+  ],
+  "people": "f",
+  "useFor": [
+   "Physician and healthcare professional niches"
+  ]
  },
  {
   "slug": "adobestock-236853126",
@@ -213,7 +394,16 @@
   "outW": 2400,
   "outH": 1597,
   "i": 23,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments",
+   "calm-retirement"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "adobestock-238982981",
@@ -222,7 +412,14 @@
   "outW": 2400,
   "outH": 800,
   "i": 24,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "calm-retirement"
+  ],
+  "people": "n",
+  "useFor": [
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "adobestock-23c80d7d-1c44-4441-938e-73aa9bf9922c",
@@ -231,7 +428,16 @@
   "outW": 1248,
   "outH": 832,
   "i": 25,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "portfolio-growth",
+   "risk-resilience"
+  ],
+  "people": "n",
+  "useFor": [
+   "Growth and long-horizon covers, portfolio reviews, market outlook",
+   "Risk, protection, resilience, insurance, drawdown and sequence risk"
+  ]
  },
  {
   "slug": "adobestock-243218764",
@@ -240,7 +446,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 26,
-  "category": "architecture"
+  "category": "architecture",
+  "themes": [
+   "transition-journey",
+   "markets-cities"
+  ],
+  "people": "n",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages",
+   "Markets, equities, cross-border, city/metro themes"
+  ]
  },
  {
   "slug": "adobestock-249103309",
@@ -249,7 +464,14 @@
   "outW": 2400,
   "outH": 1599,
   "i": 27,
-  "category": "architecture"
+  "category": "architecture",
+  "themes": [
+   "markets-cities"
+  ],
+  "people": "n",
+  "useFor": [
+   "Markets, equities, cross-border, city/metro themes"
+  ]
  },
  {
   "slug": "adobestock-251395669",
@@ -258,7 +480,16 @@
   "outW": 2400,
   "outH": 1602,
   "i": 28,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner",
+   "abstract-calm"
+  ],
+  "people": "n",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace",
+   "Neutral backgrounds, section breaks, any topic"
+  ]
  },
  {
   "slug": "adobestock-254958011",
@@ -267,7 +498,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 29,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "markets-cities",
+   "reflection"
+  ],
+  "people": "f",
+  "useFor": [
+   "Markets, equities, cross-border, city/metro themes",
+   "Behavior, big decisions, thoughtful planning moments"
+  ]
  },
  {
   "slug": "adobestock-283017482",
@@ -276,7 +516,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 30,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "education-learning",
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Education guides, seminars, client education and workshops",
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-298185924",
@@ -285,7 +534,14 @@
   "outW": 2400,
   "outH": 1350,
   "i": 31,
-  "category": "architecture"
+  "category": "architecture",
+  "themes": [
+   "markets-cities"
+  ],
+  "people": "n",
+  "useFor": [
+   "Markets, equities, cross-border, city/metro themes"
+  ]
  },
  {
   "slug": "adobestock-298876340",
@@ -294,7 +550,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 32,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "calm-retirement",
+   "family-moments"
+  ],
+  "people": "f",
+  "useFor": [
+   "Retirement income, security, social security and Medicare explanations",
+   "Family wealth, education funding, gifting, multigenerational planning"
+  ]
  },
  {
   "slug": "adobestock-299193276",
@@ -303,7 +568,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 33,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-305810750",
@@ -312,7 +584,14 @@
   "outW": 2400,
   "outH": 954,
   "i": 34,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-316506744",
@@ -321,7 +600,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 35,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship",
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding",
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-324968363",
@@ -330,7 +618,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 36,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "adobestock-327292947",
@@ -339,7 +634,14 @@
   "outW": 2400,
   "outH": 1494,
   "i": 37,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-32945104",
@@ -348,7 +650,14 @@
   "outW": 1594,
   "outH": 2400,
   "i": 38,
-  "category": "architecture"
+  "category": "architecture",
+  "themes": [
+   "markets-cities"
+  ],
+  "people": "n",
+  "useFor": [
+   "Markets, equities, cross-border, city/metro themes"
+  ]
  },
  {
   "slug": "adobestock-336279473",
@@ -357,7 +666,16 @@
   "outW": 2400,
   "outH": 1601,
   "i": 39,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments",
+   "estate-legacy"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "adobestock-338903738",
@@ -366,7 +684,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 40,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-339684863",
@@ -375,7 +700,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 41,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship",
+   "education-learning"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding",
+   "Education guides, seminars, client education and workshops"
+  ]
  },
  {
   "slug": "adobestock-345656831",
@@ -384,7 +718,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 42,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "adobestock-348842855",
@@ -393,7 +734,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 43,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "estate-legacy",
+   "family-moments"
+  ],
+  "people": "d",
+  "useFor": [
+   "Estate, trusts, legacy, generational wealth and gifting",
+   "Family wealth, education funding, gifting, multigenerational planning"
+  ]
  },
  {
   "slug": "adobestock-350625023",
@@ -402,7 +752,16 @@
   "outW": 2400,
   "outH": 1601,
   "i": 44,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "calm-retirement",
+   "lifestyle-leisure"
+  ],
+  "people": "d",
+  "useFor": [
+   "Retirement income, security, social security and Medicare explanations",
+   "Lifestyle goals, retirement leisure, travel"
+  ]
  },
  {
   "slug": "adobestock-357310108",
@@ -411,7 +770,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 45,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "education-learning"
+  ],
+  "people": "f",
+  "useFor": [
+   "Education guides, seminars, client education and workshops"
+  ]
  },
  {
   "slug": "adobestock-364495860",
@@ -420,7 +786,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 46,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments",
+   "estate-legacy"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "adobestock-368816761",
@@ -429,7 +804,16 @@
   "outW": 2400,
   "outH": 1350,
   "i": 47,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "lifestyle-leisure",
+   "calm-retirement"
+  ],
+  "people": "f",
+  "useFor": [
+   "Lifestyle goals, retirement leisure, travel",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "adobestock-368816761-3",
@@ -438,7 +822,16 @@
   "outW": 2400,
   "outH": 1350,
   "i": 48,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "lifestyle-leisure",
+   "calm-retirement"
+  ],
+  "people": "f",
+  "useFor": [
+   "Lifestyle goals, retirement leisure, travel",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "adobestock-373532799",
@@ -447,7 +840,16 @@
   "outW": 2400,
   "outH": 1587,
   "i": 49,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship",
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding",
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-377077751",
@@ -456,7 +858,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 50,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "calm-retirement",
+   "lifestyle-leisure"
+  ],
+  "people": "f",
+  "useFor": [
+   "Retirement income, security, social security and Medicare explanations",
+   "Lifestyle goals, retirement leisure, travel"
+  ]
  },
  {
   "slug": "adobestock-379986381",
@@ -465,7 +876,16 @@
   "outW": 2400,
   "outH": 936,
   "i": 51,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments",
+   "lifestyle-leisure"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning",
+   "Lifestyle goals, retirement leisure, travel"
+  ]
  },
  {
   "slug": "adobestock-391817070",
@@ -474,7 +894,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 52,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "transition-journey"
+  ],
+  "people": "n",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages"
+  ]
  },
  {
   "slug": "adobestock-424387426",
@@ -483,7 +910,14 @@
   "outW": 2400,
   "outH": 1607,
   "i": 53,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-449176950",
@@ -492,7 +926,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 54,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-469621712",
@@ -501,7 +942,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 55,
-  "category": "architecture"
+  "category": "architecture",
+  "themes": [
+   "abstract-calm",
+   "estate-legacy"
+  ],
+  "people": "n",
+  "useFor": [
+   "Neutral backgrounds, section breaks, any topic",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "adobestock-478175910",
@@ -510,7 +960,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 56,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "adobestock-482608533",
@@ -519,7 +976,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 57,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning"
+  ]
  },
  {
   "slug": "adobestock-484667707",
@@ -528,7 +992,16 @@
   "outW": 2400,
   "outH": 1350,
   "i": 58,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments",
+   "home-ownership"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning",
+   "Homes, property, real estate and homeowners insurance"
+  ]
  },
  {
   "slug": "adobestock-491587700",
@@ -537,7 +1010,14 @@
   "outW": 2400,
   "outH": 1363,
   "i": 59,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-491800056",
@@ -546,7 +1026,16 @@
   "outW": 2400,
   "outH": 1601,
   "i": 60,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments",
+   "calm-retirement"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "adobestock-493635171",
@@ -555,7 +1044,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 61,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "calm-retirement",
+   "lifestyle-leisure"
+  ],
+  "people": "f",
+  "useFor": [
+   "Retirement income, security, social security and Medicare explanations",
+   "Lifestyle goals, retirement leisure, travel"
+  ]
  },
  {
   "slug": "adobestock-499042298",
@@ -564,7 +1062,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 62,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "calm-retirement",
+   "abstract-calm"
+  ],
+  "people": "n",
+  "useFor": [
+   "Retirement income, security, social security and Medicare explanations",
+   "Neutral backgrounds, section breaks, any topic"
+  ]
  },
  {
   "slug": "adobestock-499716021",
@@ -573,7 +1080,14 @@
   "outW": 2400,
   "outH": 1681,
   "i": 63,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-517962042",
@@ -582,7 +1096,14 @@
   "outW": 2400,
   "outH": 1602,
   "i": 64,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-524381260",
@@ -591,7 +1112,16 @@
   "outW": 2400,
   "outH": 1611,
   "i": 65,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner",
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace",
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "adobestock-536644334-v1",
@@ -600,7 +1130,16 @@
   "outW": 2400,
   "outH": 1597,
   "i": 66,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship",
+   "education-learning"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding",
+   "Education guides, seminars, client education and workshops"
+  ]
  },
  {
   "slug": "adobestock-537425829",
@@ -609,7 +1148,16 @@
   "outW": 2400,
   "outH": 1379,
   "i": 67,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "education-learning",
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Education guides, seminars, client education and workshops",
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-539970827",
@@ -618,7 +1166,14 @@
   "outW": 1734,
   "outH": 2400,
   "i": 68,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning"
+  ]
  },
  {
   "slug": "adobestock-547151154-preview",
@@ -627,7 +1182,10 @@
   "outW": 1601,
   "outH": 2400,
   "i": 69,
-  "category": "details"
+  "category": "details",
+  "themes": [],
+  "blocked": true,
+  "reason": "Watermarked comp kept for layout parity only; never ship"
  },
  {
   "slug": "adobestock-564900054",
@@ -636,7 +1194,16 @@
   "outW": 2400,
   "outH": 1470,
   "i": 70,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "celebration",
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Milestones, achievements, celebrations",
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-581024359",
@@ -645,7 +1212,16 @@
   "outW": 2400,
   "outH": 1276,
   "i": 71,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments",
+   "portfolio-growth"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning",
+   "Growth and long-horizon covers, portfolio reviews, market outlook"
+  ]
  },
  {
   "slug": "adobestock-585993195",
@@ -654,7 +1230,16 @@
   "outW": 1920,
   "outH": 2400,
   "i": 72,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "transition-journey",
+   "portfolio-growth"
+  ],
+  "people": "n",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages",
+   "Growth and long-horizon covers, portfolio reviews, market outlook"
+  ]
  },
  {
   "slug": "adobestock-595871954-1",
@@ -663,7 +1248,14 @@
   "outW": 2400,
   "outH": 1226,
   "i": 73,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "adobestock-601367607",
@@ -672,7 +1264,16 @@
   "outW": 2400,
   "outH": 1532,
   "i": 74,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "lifestyle-leisure",
+   "calm-retirement"
+  ],
+  "people": "f",
+  "useFor": [
+   "Lifestyle goals, retirement leisure, travel",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "adobestock-607271541",
@@ -681,7 +1282,16 @@
   "outW": 2400,
   "outH": 1554,
   "i": 75,
-  "category": "architecture"
+  "category": "architecture",
+  "themes": [
+   "lifestyle-leisure",
+   "estate-legacy"
+  ],
+  "people": "d",
+  "useFor": [
+   "Lifestyle goals, retirement leisure, travel",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "adobestock-611601616",
@@ -690,7 +1300,16 @@
   "outW": 2400,
   "outH": 1613,
   "i": 76,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "education-learning",
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Education guides, seminars, client education and workshops",
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-624518636",
@@ -699,7 +1318,14 @@
   "outW": 1600,
   "outH": 2400,
   "i": 77,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning"
+  ]
  },
  {
   "slug": "adobestock-627883859",
@@ -708,7 +1334,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 78,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments",
+   "estate-legacy"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "adobestock-635108861",
@@ -717,7 +1352,16 @@
   "outW": 2400,
   "outH": 1355,
   "i": 79,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "transition-journey",
+   "technology-future"
+  ],
+  "people": "d",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages",
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "adobestock-657261759",
@@ -726,7 +1370,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 80,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "adobestock-675010218",
@@ -735,7 +1386,14 @@
   "outW": 2400,
   "outH": 805,
   "i": 81,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "risk-resilience"
+  ],
+  "people": "n",
+  "useFor": [
+   "Risk, protection, resilience, insurance, drawdown and sequence risk"
+  ]
  },
  {
   "slug": "adobestock-72094444",
@@ -744,7 +1402,16 @@
   "outW": 2400,
   "outH": 1714,
   "i": 82,
-  "category": "architecture"
+  "category": "architecture",
+  "themes": [
+   "transition-journey",
+   "markets-cities"
+  ],
+  "people": "n",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages",
+   "Markets, equities, cross-border, city/metro themes"
+  ]
  },
  {
   "slug": "adobestock-74337363",
@@ -753,7 +1420,18 @@
   "outW": 2400,
   "outH": 1412,
   "i": 83,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "reflection",
+   "risk-resilience",
+   "tax-clarity"
+  ],
+  "people": "n",
+  "useFor": [
+   "Behavior, big decisions, thoughtful planning moments",
+   "Risk, protection, resilience, insurance, drawdown and sequence risk",
+   "Tax planning, tax-loss harvesting, Roth conversions, planning rigor"
+  ]
  },
  {
   "slug": "adobestock-759496218",
@@ -762,7 +1440,14 @@
   "outW": 2400,
   "outH": 1622,
   "i": 84,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "reflection"
+  ],
+  "people": "f",
+  "useFor": [
+   "Behavior, big decisions, thoughtful planning moments"
+  ]
  },
  {
   "slug": "adobestock-789907502",
@@ -771,7 +1456,16 @@
   "outW": 2400,
   "outH": 1412,
   "i": 85,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship",
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding",
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "adobestock-846421068",
@@ -780,7 +1474,16 @@
   "outW": 2400,
   "outH": 1266,
   "i": 86,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner",
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace",
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "adobestock-866439969",
@@ -789,7 +1492,16 @@
   "outW": 2400,
   "outH": 1602,
   "i": 87,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "advisory-relationship",
+   "family-moments"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding",
+   "Family wealth, education funding, gifting, multigenerational planning"
+  ]
  },
  {
   "slug": "adobestock-88006141",
@@ -798,7 +1510,16 @@
   "outW": 2400,
   "outH": 1589,
   "i": 88,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "risk-resilience",
+   "reflection"
+  ],
+  "people": "n",
+  "useFor": [
+   "Risk, protection, resilience, insurance, drawdown and sequence risk",
+   "Behavior, big decisions, thoughtful planning moments"
+  ]
  },
  {
   "slug": "adobestock-91501412",
@@ -807,7 +1528,16 @@
   "outW": 2400,
   "outH": 1440,
   "i": 89,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "transition-journey",
+   "abstract-calm"
+  ],
+  "people": "d",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages",
+   "Neutral backgrounds, section breaks, any topic"
+  ]
  },
  {
   "slug": "adobestock-942117029",
@@ -816,7 +1546,14 @@
   "outW": 2400,
   "outH": 1580,
   "i": 90,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "education-learning"
+  ],
+  "people": "f",
+  "useFor": [
+   "Education guides, seminars, client education and workshops"
+  ]
  },
  {
   "slug": "adobestock-950613298",
@@ -825,7 +1562,14 @@
   "outW": 2400,
   "outH": 1350,
   "i": 91,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "transition-journey"
+  ],
+  "people": "d",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages"
+  ]
  },
  {
   "slug": "adobestock-962201778",
@@ -834,7 +1578,14 @@
   "outW": 2400,
   "outH": 1601,
   "i": 92,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "adobestock-967071464",
@@ -843,7 +1594,14 @@
   "outW": 2400,
   "outH": 1601,
   "i": 93,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning"
+  ]
  },
  {
   "slug": "alex-vinogradov-gfxxwgwafkm-unsplash",
@@ -852,7 +1610,14 @@
   "outW": 1800,
   "outH": 2400,
   "i": 94,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "seasonal-holiday"
+  ],
+  "people": "n",
+  "useFor": [
+   "December and seasonal/holiday pieces"
+  ]
  },
  {
   "slug": "anchor-lee-ko1g3nera2o-unsplash",
@@ -861,7 +1626,14 @@
   "outW": 1600,
   "outH": 2400,
   "i": 95,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "abstract-calm"
+  ],
+  "people": "n",
+  "useFor": [
+   "Neutral backgrounds, section breaks, any topic"
+  ]
  },
  {
   "slug": "anita-austvika-vy0fzhyqnpw-unsplash",
@@ -870,7 +1642,14 @@
   "outW": 1600,
   "outH": 2400,
   "i": 96,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "seasonal-holiday"
+  ],
+  "people": "n",
+  "useFor": [
+   "December and seasonal/holiday pieces"
+  ]
  },
  {
   "slug": "annie-spratt-769sjqea-2q-unsplash",
@@ -879,7 +1658,16 @@
   "outW": 1606,
   "outH": 2400,
   "i": 97,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "seasonal-holiday",
+   "abstract-calm"
+  ],
+  "people": "n",
+  "useFor": [
+   "December and seasonal/holiday pieces",
+   "Neutral backgrounds, section breaks, any topic"
+  ]
  },
  {
   "slug": "annie-spratt-qcqo8zwe6ci-unsplash",
@@ -888,7 +1676,14 @@
   "outW": 1726,
   "outH": 2400,
   "i": 98,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "seasonal-holiday"
+  ],
+  "people": "n",
+  "useFor": [
+   "December and seasonal/holiday pieces"
+  ]
  },
  {
   "slug": "artem-bryzgalov-r4qdm8id5wy-unsplash",
@@ -897,7 +1692,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 99,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "bailey-zindel-nrqv-hbf10m-unsplash",
@@ -906,7 +1708,16 @@
   "outW": 2400,
   "outH": 1602,
   "i": 100,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "portfolio-growth",
+   "calm-retirement"
+  ],
+  "people": "n",
+  "useFor": [
+   "Growth and long-horizon covers, portfolio reviews, market outlook",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "bernard-hermant-nm5-ms5ea8i-unsplash-2",
@@ -915,7 +1726,16 @@
   "outW": 1000,
   "outH": 1500,
   "i": 101,
-  "category": "architecture"
+  "category": "architecture",
+  "themes": [
+   "lifestyle-leisure",
+   "calm-retirement"
+  ],
+  "people": "n",
+  "useFor": [
+   "Lifestyle goals, retirement leisure, travel",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "bernard-hermant-nm5-ms5ea8i-unsplash-3",
@@ -924,7 +1744,14 @@
   "outW": 987,
   "outH": 1480,
   "i": 102,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "lifestyle-leisure"
+  ],
+  "people": "n",
+  "useFor": [
+   "Lifestyle goals, retirement leisure, travel"
+  ]
  },
  {
   "slug": "bernard-hermant-nm5-ms5ea8i-unsplash-4",
@@ -933,7 +1760,16 @@
   "outW": 1000,
   "outH": 1500,
   "i": 103,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "lifestyle-leisure",
+   "calm-retirement"
+  ],
+  "people": "n",
+  "useFor": [
+   "Lifestyle goals, retirement leisure, travel",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "bruno-thethe-nzrmbdhpur0-unsplash",
@@ -942,7 +1778,14 @@
   "outW": 1600,
   "outH": 2400,
   "i": 104,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "chad-madden-sutffcahv-a-unsplash",
@@ -951,7 +1794,14 @@
   "outW": 1920,
   "outH": 1281,
   "i": 105,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "seasonal-holiday"
+  ],
+  "people": "n",
+  "useFor": [
+   "December and seasonal/holiday pieces"
+  ]
  },
  {
   "slug": "christian-joudrey-dud5d3lwc3c-unsplash",
@@ -960,7 +1810,16 @@
   "outW": 2400,
   "outH": 1674,
   "i": 106,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "calm-retirement",
+   "lifestyle-leisure"
+  ],
+  "people": "n",
+  "useFor": [
+   "Retirement income, security, social security and Medicare explanations",
+   "Lifestyle goals, retirement leisure, travel"
+  ]
  },
  {
   "slug": "christopher-burns-8kfcr12oeum-unsplash",
@@ -969,7 +1828,16 @@
   "outW": 1920,
   "outH": 1280,
   "i": 107,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future",
+   "giving-philanthropy"
+  ],
+  "people": "d",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides",
+   "Charitable giving, donor-advised funds, philanthropy"
+  ]
  },
  {
   "slug": "christopher-burns-dzejyfcazia-unsplash",
@@ -978,7 +1846,14 @@
   "outW": 1746,
   "outH": 2400,
   "i": 108,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "christopher-burns-kj2sanhg-hg-unsplash",
@@ -987,7 +1862,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 109,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "chuttersnap-8nmjin195p0-unsplash",
@@ -996,7 +1878,16 @@
   "outW": 2400,
   "outH": 1602,
   "i": 110,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future",
+   "abstract-calm"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides",
+   "Neutral backgrounds, section breaks, any topic"
+  ]
  },
  {
   "slug": "clyde-he-ye0uupzxsag-unsplash",
@@ -1005,7 +1896,14 @@
   "outW": 2400,
   "outH": 1350,
   "i": 111,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "cody-hiscox-hp5acad1h0k-unsplash",
@@ -1014,7 +1912,16 @@
   "outW": 1800,
   "outH": 2400,
   "i": 112,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "transition-journey",
+   "portfolio-growth"
+  ],
+  "people": "n",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages",
+   "Growth and long-horizon covers, portfolio reviews, market outlook"
+  ]
  },
  {
   "slug": "corey-fields-ishdah3attc-unsplash-1",
@@ -1023,7 +1930,16 @@
   "outW": 1800,
   "outH": 2400,
   "i": 113,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "estate-legacy",
+   "reflection"
+  ],
+  "people": "n",
+  "useFor": [
+   "Estate, trusts, legacy, generational wealth and gifting",
+   "Behavior, big decisions, thoughtful planning moments"
+  ]
  },
  {
   "slug": "danyu-wang-sr7-imyvt1q-unsplash",
@@ -1032,7 +1948,16 @@
   "outW": 2400,
   "outH": 1350,
   "i": 114,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "portfolio-growth",
+   "calm-retirement"
+  ],
+  "people": "n",
+  "useFor": [
+   "Growth and long-horizon covers, portfolio reviews, market outlook",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "daria-pimkina-dj5hnhmtkh0-unsplash",
@@ -1041,7 +1966,16 @@
   "outW": 1600,
   "outH": 2400,
   "i": 115,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner",
+   "reflection"
+  ],
+  "people": "f",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace",
+   "Behavior, big decisions, thoughtful planning moments"
+  ]
  },
  {
   "slug": "dave-hoefler-tfiklkxlz-c-unsplash",
@@ -1050,7 +1984,16 @@
   "outW": 1714,
   "outH": 2400,
   "i": 116,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "portfolio-growth",
+   "estate-legacy"
+  ],
+  "people": "n",
+  "useFor": [
+   "Growth and long-horizon covers, portfolio reviews, market outlook",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "dave-hoefler-tfiklkxlz-c-unsplash-2",
@@ -1059,7 +2002,16 @@
   "outW": 770,
   "outH": 1078,
   "i": 117,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "portfolio-growth",
+   "estate-legacy"
+  ],
+  "people": "n",
+  "useFor": [
+   "Growth and long-horizon covers, portfolio reviews, market outlook",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "derek-thomson-nqjyq3m-rva-unsplash",
@@ -1068,7 +2020,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 118,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "diego-ph-szyrezsj-fe-unsplash",
@@ -1077,7 +2036,14 @@
   "outW": 1920,
   "outH": 2400,
   "i": 119,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "giving-philanthropy"
+  ],
+  "people": "d",
+  "useFor": [
+   "Charitable giving, donor-advised funds, philanthropy"
+  ]
  },
  {
   "slug": "eleanor-ray-img-8079",
@@ -1086,7 +2052,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 120,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "eleanor-ray-img-8146",
@@ -1095,7 +2068,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 121,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "em-be-khoc-nhe-hnzoqy2ky0m-unsplash",
@@ -1104,7 +2084,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 122,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "abstract-calm",
+   "celebration"
+  ],
+  "people": "n",
+  "useFor": [
+   "Neutral backgrounds, section breaks, any topic",
+   "Milestones, achievements, celebrations"
+  ]
  },
  {
   "slug": "erik-jan-leusink-uqn9kaptei4-unsplash",
@@ -1113,7 +2102,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 123,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "portfolio-growth",
+   "calm-retirement"
+  ],
+  "people": "n",
+  "useFor": [
+   "Growth and long-horizon covers, portfolio reviews, market outlook",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "erin-mckenna-kfbskhukfiq-unsplash",
@@ -1122,7 +2120,14 @@
   "outW": 1920,
   "outH": 1920,
   "i": 124,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "seasonal-holiday"
+  ],
+  "people": "n",
+  "useFor": [
+   "December and seasonal/holiday pieces"
+  ]
  },
  {
   "slug": "fam-ladder",
@@ -1131,7 +2136,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 125,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "transition-journey",
+   "tax-clarity"
+  ],
+  "people": "n",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages",
+   "Tax planning, tax-loss harvesting, Roth conversions, planning rigor"
+  ]
  },
  {
   "slug": "gabriela-cenciarelli-fu01zbguwe0-unsplash",
@@ -1140,7 +2154,14 @@
   "outW": 1737,
   "outH": 2400,
   "i": 126,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "celebration"
+  ],
+  "people": "n",
+  "useFor": [
+   "Milestones, achievements, celebrations"
+  ]
  },
  {
   "slug": "ian-keefe-nbqhcktg-9y-unsplash",
@@ -1149,7 +2170,16 @@
   "outW": 1600,
   "outH": 2400,
   "i": 127,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "calm-retirement",
+   "abstract-calm"
+  ],
+  "people": "n",
+  "useFor": [
+   "Retirement income, security, social security and Medicare explanations",
+   "Neutral backgrounds, section breaks, any topic"
+  ]
  },
  {
   "slug": "ion-fet-2ofqcrcaiuo-unsplash",
@@ -1158,7 +2188,14 @@
   "outW": 1920,
   "outH": 1345,
   "i": 128,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "jakub-kriz-4r-tha3gsuy-unsplash",
@@ -1167,7 +2204,16 @@
   "outW": 1600,
   "outH": 2400,
   "i": 129,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "portfolio-growth",
+   "calm-retirement"
+  ],
+  "people": "n",
+  "useFor": [
+   "Growth and long-horizon covers, portfolio reviews, market outlook",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "jamie-fenn-pevg-cqrivo-unsplash",
@@ -1176,7 +2222,14 @@
   "outW": 2400,
   "outH": 1350,
   "i": 130,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "celebration"
+  ],
+  "people": "n",
+  "useFor": [
+   "Milestones, achievements, celebrations"
+  ]
  },
  {
   "slug": "jc-gellidon-uip163xcv6w-unsplash",
@@ -1185,7 +2238,14 @@
   "outW": 1600,
   "outH": 2400,
   "i": 131,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "health-care"
+  ],
+  "people": "f",
+  "useFor": [
+   "Physician and healthcare professional niches"
+  ]
  },
  {
   "slug": "jean-philippe-delberghe-75xpheqbmva-unsplash",
@@ -1194,7 +2254,14 @@
   "outW": 1600,
   "outH": 2400,
   "i": 132,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "abstract-calm"
+  ],
+  "people": "n",
+  "useFor": [
+   "Neutral backgrounds, section breaks, any topic"
+  ]
  },
  {
   "slug": "jeremy-perkins-ugnjypkphtu-unsplash",
@@ -1203,7 +2270,14 @@
   "outW": 2400,
   "outH": 2207,
   "i": 133,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "joshua-rodriguez-urpg9yqkxq4-unsplash",
@@ -1212,7 +2286,14 @@
   "outW": 1600,
   "outH": 2400,
   "i": 134,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "celebration"
+  ],
+  "people": "n",
+  "useFor": [
+   "Milestones, achievements, celebrations"
+  ]
  },
  {
   "slug": "joshua-sortino-lqkhndzsf-8-unsplash",
@@ -1221,7 +2302,14 @@
   "outW": 1920,
   "outH": 1282,
   "i": 135,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "jussi-hellsten-oibdgngcnuc-unsplash",
@@ -1230,7 +2318,14 @@
   "outW": 1920,
   "outH": 2400,
   "i": 136,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "kari-shea-bc8kllu9vka-unsplash",
@@ -1239,7 +2334,14 @@
   "outW": 2400,
   "outH": 1604,
   "i": 137,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "seasonal-holiday"
+  ],
+  "people": "n",
+  "useFor": [
+   "December and seasonal/holiday pieces"
+  ]
  },
  {
   "slug": "kasper-rasmussen-ecrypq45-g-unsplash",
@@ -1248,7 +2350,16 @@
   "outW": 1920,
   "outH": 2400,
   "i": 138,
-  "category": "architecture"
+  "category": "architecture",
+  "themes": [
+   "markets-cities",
+   "transition-journey"
+  ],
+  "people": "n",
+  "useFor": [
+   "Markets, equities, cross-border, city/metro themes",
+   "Transitions, decisions, rollovers, life events, moving between stages"
+  ]
  },
  {
   "slug": "kitty-mogul-i5rs9vlrhgk-unsplash",
@@ -1257,7 +2368,16 @@
   "outW": 1799,
   "outH": 2400,
   "i": 139,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "abstract-calm",
+   "calm-retirement"
+  ],
+  "people": "n",
+  "useFor": [
+   "Neutral backgrounds, section breaks, any topic",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "kuaileqie-re-m-zbtd-tklc-unsplash",
@@ -1266,7 +2386,16 @@
   "outW": 2400,
   "outH": 1594,
   "i": 140,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "tax-clarity",
+   "estate-legacy"
+  ],
+  "people": "n",
+  "useFor": [
+   "Tax planning, tax-loss harvesting, Roth conversions, planning rigor",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "kyan-tijhuis-ojsq0cxj7sm-unsplash",
@@ -1275,7 +2404,14 @@
   "outW": 2400,
   "outH": 2400,
   "i": 141,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "celebration"
+  ],
+  "people": "n",
+  "useFor": [
+   "Milestones, achievements, celebrations"
+  ]
  },
  {
   "slug": "laura-nyhuis-sntgfk-hh2w-unsplash",
@@ -1284,7 +2420,16 @@
   "outW": 1600,
   "outH": 2400,
   "i": 142,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "seasonal-holiday",
+   "reflection"
+  ],
+  "people": "n",
+  "useFor": [
+   "December and seasonal/holiday pieces",
+   "Behavior, big decisions, thoughtful planning moments"
+  ]
  },
  {
   "slug": "leon-contreras-wu3pkvoimjk-unsplash-1",
@@ -1293,7 +2438,16 @@
   "outW": 1920,
   "outH": 1278,
   "i": 143,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "celebration",
+   "giving-philanthropy"
+  ],
+  "people": "n",
+  "useFor": [
+   "Milestones, achievements, celebrations",
+   "Charitable giving, donor-advised funds, philanthropy"
+  ]
  },
  {
   "slug": "lionello-delpiccolo-aqny0za7x0k-unsplash",
@@ -1302,7 +2456,16 @@
   "outW": 1920,
   "outH": 1280,
   "i": 144,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "seasonal-holiday",
+   "calm-retirement"
+  ],
+  "people": "n",
+  "useFor": [
+   "December and seasonal/holiday pieces",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "luca-bravo-o453m2liufs-unsplash",
@@ -1311,7 +2474,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 145,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "calm-retirement",
+   "lifestyle-leisure"
+  ],
+  "people": "n",
+  "useFor": [
+   "Retirement income, security, social security and Medicare explanations",
+   "Lifestyle goals, retirement leisure, travel"
+  ]
  },
  {
   "slug": "luca-bravo-zajdgnxsmeg-unsplash",
@@ -1320,7 +2492,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 146,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "calm-retirement"
+  ],
+  "people": "n",
+  "useFor": [
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "luke-besley-mdz-epiep3a-unsplash",
@@ -1329,7 +2508,16 @@
   "outW": 1600,
   "outH": 2400,
   "i": 147,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "abstract-calm",
+   "celebration"
+  ],
+  "people": "n",
+  "useFor": [
+   "Neutral backgrounds, section breaks, any topic",
+   "Milestones, achievements, celebrations"
+  ]
  },
  {
   "slug": "maarten-van-den-heuvel-pc8ambi9uq-unsplash",
@@ -1338,7 +2526,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 148,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "tax-clarity",
+   "risk-resilience"
+  ],
+  "people": "n",
+  "useFor": [
+   "Tax planning, tax-loss harvesting, Roth conversions, planning rigor",
+   "Risk, protection, resilience, insurance, drawdown and sequence risk"
+  ]
  },
  {
   "slug": "malcolm-mittendrin-rqduqkzxicw-unsplash",
@@ -1347,7 +2544,16 @@
   "outW": 1133,
   "outH": 2400,
   "i": 149,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "seasonal-holiday",
+   "calm-retirement"
+  ],
+  "people": "n",
+  "useFor": [
+   "December and seasonal/holiday pieces",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "mar-bustos-arvfsi-32uk-unsplash",
@@ -1356,7 +2562,16 @@
   "outW": 2400,
   "outH": 1245,
   "i": 150,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "portfolio-growth",
+   "calm-retirement"
+  ],
+  "people": "n",
+  "useFor": [
+   "Growth and long-horizon covers, portfolio reviews, market outlook",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "marcus-urbenz-gygdccyob-s-unsplash",
@@ -1365,7 +2580,14 @@
   "outW": 1920,
   "outH": 1278,
   "i": 151,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "transition-journey"
+  ],
+  "people": "n",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages"
+  ]
  },
  {
   "slug": "mariana-rascao-s4goledakw4-unsplash",
@@ -1374,7 +2596,14 @@
   "outW": 1800,
   "outH": 2400,
   "i": 152,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "seasonal-holiday"
+  ],
+  "people": "n",
+  "useFor": [
+   "December and seasonal/holiday pieces"
+  ]
  },
  {
   "slug": "martin-katler-5pwrgvwcesi-unsplash",
@@ -1383,7 +2612,14 @@
   "outW": 1350,
   "outH": 2400,
   "i": 153,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "transition-journey"
+  ],
+  "people": "n",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages"
+  ]
  },
  {
   "slug": "meghna-r-naf-gaslr0a-unsplash",
@@ -1392,7 +2628,16 @@
   "outW": 1600,
   "outH": 2400,
   "i": 154,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "reflection",
+   "estate-legacy"
+  ],
+  "people": "n",
+  "useFor": [
+   "Behavior, big decisions, thoughtful planning moments",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "melbin-jacob-r28l78gxgum-unsplash",
@@ -1401,7 +2646,14 @@
   "outW": 1625,
   "outH": 2400,
   "i": 155,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning"
+  ]
  },
  {
   "slug": "mick-haupt-tjefy-vu7po-unsplash",
@@ -1410,7 +2662,16 @@
   "outW": 2400,
   "outH": 1800,
   "i": 156,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "tax-clarity",
+   "transition-journey"
+  ],
+  "people": "n",
+  "useFor": [
+   "Tax planning, tax-loss harvesting, Roth conversions, planning rigor",
+   "Transitions, decisions, rollovers, life events, moving between stages"
+  ]
  },
  {
   "slug": "mickey-o-neil-xl66l-msxu-unsplash",
@@ -1419,7 +2680,14 @@
   "outW": 2400,
   "outH": 1800,
   "i": 157,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "calm-retirement"
+  ],
+  "people": "n",
+  "useFor": [
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "muhammad-shaheer-2bk-gsqglgg-unsplash",
@@ -1428,7 +2696,16 @@
   "outW": 1800,
   "outH": 2400,
   "i": 158,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "estate-legacy",
+   "reflection"
+  ],
+  "people": "n",
+  "useFor": [
+   "Estate, trusts, legacy, generational wealth and gifting",
+   "Behavior, big decisions, thoughtful planning moments"
+  ]
  },
  {
   "slug": "natalia-gusakova-zbxpj2sp8og-unsplash",
@@ -1437,7 +2714,14 @@
   "outW": 1920,
   "outH": 1499,
   "i": 159,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "seasonal-holiday"
+  ],
+  "people": "n",
+  "useFor": [
+   "December and seasonal/holiday pieces"
+  ]
  },
  {
   "slug": "nick-perez-duvq92-vcz4-unsplash",
@@ -1446,7 +2730,16 @@
   "outW": 2400,
   "outH": 1800,
   "i": 160,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "portfolio-growth",
+   "calm-retirement"
+  ],
+  "people": "n",
+  "useFor": [
+   "Growth and long-horizon covers, portfolio reviews, market outlook",
+   "Retirement income, security, social security and Medicare explanations"
+  ]
  },
  {
   "slug": "olga-stalska-qawryedlffy-unsplash",
@@ -1455,7 +2748,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 161,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "portfolio-growth"
+  ],
+  "people": "n",
+  "useFor": [
+   "Growth and long-horizon covers, portfolio reviews, market outlook"
+  ]
  },
  {
   "slug": "olga-zhuravleva-a3mlea0jtoe-unsplash",
@@ -1464,7 +2764,14 @@
   "outW": 1800,
   "outH": 2400,
   "i": 162,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "osman-rana-g7vn8nadjo0-unsplash",
@@ -1473,7 +2780,16 @@
   "outW": 1920,
   "outH": 1280,
   "i": 163,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "transition-journey",
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages",
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "pawel-czerwinski-2xllyrispco-unsplash",
@@ -1482,7 +2798,16 @@
   "outW": 1600,
   "outH": 2400,
   "i": 164,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "abstract-calm",
+   "estate-legacy"
+  ],
+  "people": "n",
+  "useFor": [
+   "Neutral backgrounds, section breaks, any topic",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "pawel-czerwinski-9-1doepprzq-unsplash",
@@ -1491,7 +2816,16 @@
   "outW": 1600,
   "outH": 2400,
   "i": 165,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "abstract-calm",
+   "estate-legacy"
+  ],
+  "people": "n",
+  "useFor": [
+   "Neutral backgrounds, section breaks, any topic",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "pawel-czerwinski-dsskotbnwim-unsplash",
@@ -1500,7 +2834,16 @@
   "outW": 1920,
   "outH": 1280,
   "i": 166,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "abstract-calm",
+   "estate-legacy"
+  ],
+  "people": "n",
+  "useFor": [
+   "Neutral backgrounds, section breaks, any topic",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "pawel-czerwinski-xhohlcdwyuk-unsplash",
@@ -1509,7 +2852,16 @@
   "outW": 1600,
   "outH": 2400,
   "i": 167,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "abstract-calm",
+   "estate-legacy"
+  ],
+  "people": "n",
+  "useFor": [
+   "Neutral backgrounds, section breaks, any topic",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "pexels-photo-by-josh-hild",
@@ -1518,7 +2870,14 @@
   "outW": 1040,
   "outH": 1300,
   "i": 168,
-  "category": "architecture"
+  "category": "architecture",
+  "themes": [
+   "markets-cities"
+  ],
+  "people": "n",
+  "useFor": [
+   "Markets, equities, cross-border, city/metro themes"
+  ]
  },
  {
   "slug": "razvan-chisu-ua-agenjmi4-unsplash",
@@ -1527,7 +2886,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 169,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner",
+   "celebration"
+  ],
+  "people": "f",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace",
+   "Milestones, achievements, celebrations"
+  ]
  },
  {
   "slug": "rene-bohmer-yeuvdkzwsz4-unsplash",
@@ -1536,7 +2904,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 170,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "ricardo-l-2bcehntw324-unsplash",
@@ -1545,7 +2920,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 171,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future",
+   "transition-journey"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides",
+   "Transitions, decisions, rollovers, life events, moving between stages"
+  ]
  },
  {
   "slug": "roberto-cortese-ejhjszkteeg-unsplash",
@@ -1554,7 +2938,16 @@
   "outW": 1600,
   "outH": 2400,
   "i": 172,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "business-owner",
+   "technology-future"
+  ],
+  "people": "d",
+  "useFor": [
+   "Business owners, executives, equity compensation, workplace",
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "roland-larsson-k9e4kxs6agq-unsplash",
@@ -1563,7 +2956,14 @@
   "outW": 1920,
   "outH": 1371,
   "i": 173,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "romain-dancre-qdg3k0mk1w8-unsplash",
@@ -1572,7 +2972,14 @@
   "outW": 1600,
   "outH": 2400,
   "i": 174,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "abstract-calm"
+  ],
+  "people": "n",
+  "useFor": [
+   "Neutral backgrounds, section breaks, any topic"
+  ]
  },
  {
   "slug": "sean-sinclair-nxqtzt7ynsw-unsplash",
@@ -1581,7 +2988,16 @@
   "outW": 2400,
   "outH": 1600,
   "i": 175,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future",
+   "abstract-calm"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides",
+   "Neutral backgrounds, section breaks, any topic"
+  ]
  },
  {
   "slug": "shutterstock-1937758900",
@@ -1590,7 +3006,10 @@
   "outW": 987,
   "outH": 1481,
   "i": 176,
-  "category": "details"
+  "category": "details",
+  "themes": [],
+  "blocked": true,
+  "reason": "Watermarked comp kept for layout parity only; never ship"
  },
  {
   "slug": "shutterstock-offset-1872337492",
@@ -1599,7 +3018,10 @@
   "outW": 2250,
   "outH": 1500,
   "i": 177,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [],
+  "blocked": true,
+  "reason": "Watermarked comp kept for layout parity only; never ship"
  },
  {
   "slug": "shutterstock-offset-1872337492-2",
@@ -1608,7 +3030,10 @@
   "outW": 844,
   "outH": 1500,
   "i": 178,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [],
+  "blocked": true,
+  "reason": "Watermarked comp kept for layout parity only; never ship"
  },
  {
   "slug": "steven-ramon-odbodeqvf2q-unsplash",
@@ -1617,7 +3042,14 @@
   "outW": 1800,
   "outH": 2400,
   "i": 179,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "d",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "stocksy-comp-watermarked-525767",
@@ -1626,7 +3058,10 @@
   "outW": 1000,
   "outH": 1500,
   "i": 180,
-  "category": "families"
+  "category": "families",
+  "themes": [],
+  "blocked": true,
+  "reason": "Watermarked comp kept for layout parity only; never ship"
  },
  {
   "slug": "stocksy-comp-watermarked-525767-2",
@@ -1635,7 +3070,10 @@
   "outW": 1000,
   "outH": 1500,
   "i": 181,
-  "category": "families"
+  "category": "families",
+  "themes": [],
+  "blocked": true,
+  "reason": "Watermarked comp kept for layout parity only; never ship"
  },
  {
   "slug": "stocksy-comp-watermarked-525767-3",
@@ -1644,7 +3082,10 @@
   "outW": 1000,
   "outH": 1500,
   "i": 182,
-  "category": "families"
+  "category": "families",
+  "themes": [],
+  "blocked": true,
+  "reason": "Watermarked comp kept for layout parity only; never ship"
  },
  {
   "slug": "superkitina-2wahuw8qdro-unsplash",
@@ -1653,7 +3094,16 @@
   "outW": 1600,
   "outH": 2400,
   "i": 183,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "abstract-calm",
+   "seasonal-holiday"
+  ],
+  "people": "n",
+  "useFor": [
+   "Neutral backgrounds, section breaks, any topic",
+   "December and seasonal/holiday pieces"
+  ]
  },
  {
   "slug": "taylor-heery-ysux9o1w1l8-unsplash",
@@ -1662,7 +3112,16 @@
   "outW": 1600,
   "outH": 2400,
   "i": 184,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "tax-clarity",
+   "estate-legacy"
+  ],
+  "people": "n",
+  "useFor": [
+   "Tax planning, tax-loss harvesting, Roth conversions, planning rigor",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "thisisengineering-txxifuqlbkq-unsplash",
@@ -1671,7 +3130,16 @@
   "outW": 2400,
   "outH": 1601,
   "i": 185,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "education-learning",
+   "business-owner"
+  ],
+  "people": "f",
+  "useFor": [
+   "Education guides, seminars, client education and workshops",
+   "Business owners, executives, equity compensation, workplace"
+  ]
  },
  {
   "slug": "thomas-griggs-8ylzxjzqkjq-unsplash",
@@ -1680,7 +3148,16 @@
   "outW": 2400,
   "outH": 1350,
   "i": 186,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "tax-clarity",
+   "estate-legacy"
+  ],
+  "people": "n",
+  "useFor": [
+   "Tax planning, tax-loss harvesting, Roth conversions, planning rigor",
+   "Estate, trusts, legacy, generational wealth and gifting"
+  ]
  },
  {
   "slug": "tim-swaan-eopewngf68w-unsplash",
@@ -1689,7 +3166,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 187,
-  "category": "landscapes"
+  "category": "landscapes",
+  "themes": [
+   "transition-journey"
+  ],
+  "people": "n",
+  "useFor": [
+   "Transitions, decisions, rollovers, life events, moving between stages"
+  ]
  },
  {
   "slug": "trevor-hayes-ia8fr0ryjde-unsplash",
@@ -1698,7 +3182,16 @@
   "outW": 1600,
   "outH": 2400,
   "i": 188,
-  "category": "architecture"
+  "category": "architecture",
+  "themes": [
+   "markets-cities",
+   "transition-journey"
+  ],
+  "people": "n",
+  "useFor": [
+   "Markets, equities, cross-border, city/metro themes",
+   "Transitions, decisions, rollovers, life events, moving between stages"
+  ]
  },
  {
   "slug": "umberto-fewhpo4vc9y-unsplash",
@@ -1707,7 +3200,14 @@
   "outW": 1594,
   "outH": 2400,
   "i": 189,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "vitaly-gariev-ek9vjwunna4-unsplash",
@@ -1716,7 +3216,14 @@
   "outW": 2400,
   "outH": 1350,
   "i": 190,
-  "category": "advisors"
+  "category": "advisors",
+  "themes": [
+   "advisory-relationship"
+  ],
+  "people": "f",
+  "useFor": [
+   "Client-advisor relationship, service overviews, onboarding"
+  ]
  },
  {
   "slug": "worachat-sodsri-ncz-zgnbtae-unsplash",
@@ -1725,7 +3232,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 191,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "abstract-calm"
+  ],
+  "people": "n",
+  "useFor": [
+   "Neutral backgrounds, section breaks, any topic"
+  ]
  },
  {
   "slug": "xavier-mouton-photographie-mrwhskimbjk-unsplash",
@@ -1734,7 +3248,14 @@
   "outW": 2400,
   "outH": 1600,
   "i": 192,
-  "category": "families"
+  "category": "families",
+  "themes": [
+   "family-moments"
+  ],
+  "people": "f",
+  "useFor": [
+   "Family wealth, education funding, gifting, multigenerational planning"
+  ]
  },
  {
   "slug": "yanmin-yang-fmtpbmoxnzq-unsplash-1",
@@ -1743,7 +3264,16 @@
   "outW": 2400,
   "outH": 2011,
   "i": 193,
-  "category": "details"
+  "category": "details",
+  "themes": [
+   "estate-legacy",
+   "reflection"
+  ],
+  "people": "n",
+  "useFor": [
+   "Estate, trusts, legacy, generational wealth and gifting",
+   "Behavior, big decisions, thoughtful planning moments"
+  ]
  },
  {
   "slug": "yiran-yang-lo-pwir9u1k-unsplash",
@@ -1752,7 +3282,16 @@
   "outW": 1600,
   "outH": 2400,
   "i": 194,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "celebration",
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Milestones, achievements, celebrations",
+   "Alternatives, technology, innovation, signal slides"
+  ]
  },
  {
   "slug": "zak-7wbfshwqdlk-unsplash",
@@ -1761,6 +3300,13 @@
   "outW": 1600,
   "outH": 2400,
   "i": 195,
-  "category": "abstract"
+  "category": "abstract",
+  "themes": [
+   "technology-future"
+  ],
+  "people": "n",
+  "useFor": [
+   "Alternatives, technology, innovation, signal slides"
+  ]
  }
 ]

@@ -1,0 +1,4536 @@
+{
+ "v": 1,
+ "source": "https://api.logo.dev/v2/brands (Logo.dev Brand API, free Community tier)",
+ "license": "Company logos are the respective companies' trademarks; identify only. Retain Logo.dev attribution on public/client-facing work.",
+ "generated": "2026-12-11T20:25:43.531846+00:00",
+ "count": 502,
+ "total": 503,
+ "pattern": "assets/company-logos/{TICKER}.{ext}",
+ "fields": "ticker, name, sector, file, ext, bytes, status",
+ "companies": [
+  {
+   "ticker": "A",
+   "name": "Agilent Technologies",
+   "sector": "Health Care",
+   "file": "A.jpg",
+   "ext": "jpg",
+   "bytes": 11204,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "sector": "Information Technology",
+   "file": "AAPL.jpg",
+   "ext": "jpg",
+   "bytes": 5477,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ABBV",
+   "name": "AbbVie",
+   "sector": "Health Care",
+   "file": "ABBV.jpg",
+   "ext": "jpg",
+   "bytes": 8025,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ABNB",
+   "name": "Airbnb",
+   "sector": "Consumer Discretionary",
+   "file": "ABNB.jpg",
+   "ext": "jpg",
+   "bytes": 14032,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ABT",
+   "name": "Abbott Laboratories",
+   "sector": "Health Care",
+   "file": "ABT.jpg",
+   "ext": "jpg",
+   "bytes": 5455,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ACGL",
+   "name": "Arch Capital Group",
+   "sector": "Financials",
+   "file": "ACGL.jpg",
+   "ext": "jpg",
+   "bytes": 6504,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ACN",
+   "name": "Accenture",
+   "sector": "Information Technology",
+   "file": "ACN.jpg",
+   "ext": "jpg",
+   "bytes": 8295,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ADBE",
+   "name": "Adobe Inc.",
+   "sector": "Information Technology",
+   "file": "ADBE.jpg",
+   "ext": "jpg",
+   "bytes": 6775,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ADI",
+   "name": "Analog Devices",
+   "sector": "Information Technology",
+   "file": "ADI.jpg",
+   "ext": "jpg",
+   "bytes": 5668,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ADM",
+   "name": "Archer Daniels Midland",
+   "sector": "Consumer Staples",
+   "file": "ADM.jpg",
+   "ext": "jpg",
+   "bytes": 11458,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ADP",
+   "name": "Automatic Data Processing",
+   "sector": "Industrials",
+   "file": "ADP.jpg",
+   "ext": "jpg",
+   "bytes": 9209,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ADSK",
+   "name": "Autodesk",
+   "sector": "Information Technology",
+   "file": "ADSK.jpg",
+   "ext": "jpg",
+   "bytes": 4447,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AEE",
+   "name": "Ameren",
+   "sector": "Utilities",
+   "file": "AEE.jpg",
+   "ext": "jpg",
+   "bytes": 16621,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AEP",
+   "name": "American Electric Power",
+   "sector": "Utilities",
+   "file": "AEP.jpg",
+   "ext": "jpg",
+   "bytes": 8104,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AFL",
+   "name": "Aflac",
+   "sector": "Financials",
+   "file": "AFL.jpg",
+   "ext": "jpg",
+   "bytes": 9708,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AIG",
+   "name": "American International Group",
+   "sector": "Financials",
+   "file": "AIG.jpg",
+   "ext": "jpg",
+   "bytes": 6410,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AIZ",
+   "name": "Assurant",
+   "sector": "Financials",
+   "file": "AIZ.jpg",
+   "ext": "jpg",
+   "bytes": 13522,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AJG",
+   "name": "Arthur J. Gallagher & Co.",
+   "sector": "Financials",
+   "file": "AJG.jpg",
+   "ext": "jpg",
+   "bytes": 8685,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AKAM",
+   "name": "Akamai Technologies",
+   "sector": "Information Technology",
+   "file": "AKAM.jpg",
+   "ext": "jpg",
+   "bytes": 6948,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ALB",
+   "name": "Albemarle Corporation",
+   "sector": "Materials",
+   "file": "ALB.jpg",
+   "ext": "jpg",
+   "bytes": 5402,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ALGN",
+   "name": "Align Technology",
+   "sector": "Health Care",
+   "file": "ALGN.jpg",
+   "ext": "jpg",
+   "bytes": 5200,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ALL",
+   "name": "Allstate",
+   "sector": "Financials",
+   "file": "ALL.jpg",
+   "ext": "jpg",
+   "bytes": 9752,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ALLE",
+   "name": "Allegion",
+   "sector": "Industrials",
+   "file": "ALLE.jpg",
+   "ext": "jpg",
+   "bytes": 8987,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AMAT",
+   "name": "Applied Materials",
+   "sector": "Information Technology",
+   "file": "AMAT.jpg",
+   "ext": "jpg",
+   "bytes": 9670,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AMCR",
+   "name": "Amcor",
+   "sector": "Materials",
+   "file": "AMCR.jpg",
+   "ext": "jpg",
+   "bytes": 10559,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices",
+   "sector": "Information Technology",
+   "file": "AMD.jpg",
+   "ext": "jpg",
+   "bytes": 10265,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AME",
+   "name": "Ametek",
+   "sector": "Industrials",
+   "file": "AME.jpg",
+   "ext": "jpg",
+   "bytes": 3740,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AMGN",
+   "name": "Amgen",
+   "sector": "Health Care",
+   "file": "AMGN.jpg",
+   "ext": "jpg",
+   "bytes": 6573,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AMP",
+   "name": "Ameriprise Financial",
+   "sector": "Financials",
+   "file": "AMP.jpg",
+   "ext": "jpg",
+   "bytes": 16089,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AMT",
+   "name": "American Tower",
+   "sector": "Real Estate",
+   "file": "AMT.jpg",
+   "ext": "jpg",
+   "bytes": 5368,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "sector": "Consumer Discretionary",
+   "file": "AMZN.jpg",
+   "ext": "jpg",
+   "bytes": 4590,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ANET",
+   "name": "Arista Networks",
+   "sector": "Information Technology",
+   "file": "ANET.jpg",
+   "ext": "jpg",
+   "bytes": 8323,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AON",
+   "name": "Aon plc",
+   "sector": "Financials",
+   "file": "AON.jpg",
+   "ext": "jpg",
+   "bytes": 8835,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AOS",
+   "name": "A. O. Smith",
+   "sector": "Industrials",
+   "file": "AOS.jpg",
+   "ext": "jpg",
+   "bytes": 6346,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "APA",
+   "name": "APA Corporation",
+   "sector": "Energy",
+   "file": "APA.jpg",
+   "ext": "jpg",
+   "bytes": 5781,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "APD",
+   "name": "Air Products",
+   "sector": "Materials",
+   "file": "APD.jpg",
+   "ext": "jpg",
+   "bytes": 5340,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "APH",
+   "name": "Amphenol",
+   "sector": "Information Technology",
+   "file": "APH.jpg",
+   "ext": "jpg",
+   "bytes": 6244,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "APO",
+   "name": "Apollo Global Management",
+   "sector": "Financials",
+   "file": "APO.jpg",
+   "ext": "jpg",
+   "bytes": 5641,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "APP",
+   "name": "AppLovin",
+   "sector": "Communication Services",
+   "file": "APP.jpg",
+   "ext": "jpg",
+   "bytes": 4216,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "APTV",
+   "name": "Aptiv",
+   "sector": "Consumer Discretionary",
+   "file": "APTV.jpg",
+   "ext": "jpg",
+   "bytes": 7323,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ARE",
+   "name": "Alexandria Real Estate Equities",
+   "sector": "Real Estate",
+   "file": "ARE.jpg",
+   "ext": "jpg",
+   "bytes": 8476,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ARES",
+   "name": "Ares Management",
+   "sector": "Financials",
+   "file": "ARES.jpg",
+   "ext": "jpg",
+   "bytes": 5421,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ATO",
+   "name": "Atmos Energy",
+   "sector": "Utilities",
+   "file": "ATO.jpg",
+   "ext": "jpg",
+   "bytes": 10386,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "sector": "Information Technology",
+   "file": "AVGO.jpg",
+   "ext": "jpg",
+   "bytes": 10787,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AVY",
+   "name": "Avery Dennison",
+   "sector": "Materials",
+   "file": "AVY.jpg",
+   "ext": "jpg",
+   "bytes": 9121,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "sector": "Utilities",
+   "file": "AWK.jpg",
+   "ext": "jpg",
+   "bytes": 6000,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AXON",
+   "name": "Axon Enterprise",
+   "sector": "Industrials",
+   "file": "AXON.jpg",
+   "ext": "jpg",
+   "bytes": 7918,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AXP",
+   "name": "American Express",
+   "sector": "Financials",
+   "file": "AXP.jpg",
+   "ext": "jpg",
+   "bytes": 11192,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "AZO",
+   "name": "AutoZone",
+   "sector": "Consumer Discretionary",
+   "file": "AZO.jpg",
+   "ext": "jpg",
+   "bytes": 10308,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BA",
+   "name": "Boeing",
+   "sector": "Industrials",
+   "file": "BA.jpg",
+   "ext": "jpg",
+   "bytes": 12340,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BAC",
+   "name": "Bank of America",
+   "sector": "Financials",
+   "file": "BAC.jpg",
+   "ext": "jpg",
+   "bytes": 8463,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BALL",
+   "name": "Ball Corporation",
+   "sector": "Materials",
+   "file": "BALL.jpg",
+   "ext": "jpg",
+   "bytes": 9620,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BAX",
+   "name": "Baxter International",
+   "sector": "Health Care",
+   "file": "BAX.jpg",
+   "ext": "jpg",
+   "bytes": 5290,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BBY",
+   "name": "Best Buy",
+   "sector": "Consumer Discretionary",
+   "file": "BBY.jpg",
+   "ext": "jpg",
+   "bytes": 12934,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BDX",
+   "name": "Becton Dickinson",
+   "sector": "Health Care",
+   "file": "BDX.jpg",
+   "ext": "jpg",
+   "bytes": 14515,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "sector": "Industrials",
+   "file": "BE.jpg",
+   "ext": "jpg",
+   "bytes": 6417,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BEN",
+   "name": "Franklin Resources",
+   "sector": "Financials",
+   "file": "BEN.jpg",
+   "ext": "jpg",
+   "bytes": 16081,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BF.B",
+   "name": "Brown\u2013Forman",
+   "sector": "Consumer Staples",
+   "file": "BF.B.jpg",
+   "ext": "jpg",
+   "bytes": 9340,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BG",
+   "name": "Bunge Global",
+   "sector": "Consumer Staples",
+   "file": "BG.jpg",
+   "ext": "jpg",
+   "bytes": 5877,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BIIB",
+   "name": "Biogen",
+   "sector": "Health Care",
+   "file": "BIIB.jpg",
+   "ext": "jpg",
+   "bytes": 6457,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BKNG",
+   "name": "Booking Holdings",
+   "sector": "Consumer Discretionary",
+   "file": "BKNG.jpg",
+   "ext": "jpg",
+   "bytes": 10651,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BKR",
+   "name": "Baker Hughes",
+   "sector": "Energy",
+   "file": "BKR.jpg",
+   "ext": "jpg",
+   "bytes": 8243,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BLK",
+   "name": "BlackRock",
+   "sector": "Financials",
+   "file": "BLK.jpg",
+   "ext": "jpg",
+   "bytes": 3961,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BMY",
+   "name": "Bristol Myers Squibb",
+   "sector": "Health Care",
+   "file": "BMY.jpg",
+   "ext": "jpg",
+   "bytes": 7713,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BNY",
+   "name": "BNY Mellon",
+   "sector": "Financials",
+   "file": "BNY.jpg",
+   "ext": "jpg",
+   "bytes": 5753,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BR",
+   "name": "Broadridge Financial Solutions",
+   "sector": "Industrials",
+   "file": "BR.jpg",
+   "ext": "jpg",
+   "bytes": 5974,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BRK.B",
+   "name": "Berkshire Hathaway",
+   "sector": "Financials",
+   "file": "BRK.B.jpg",
+   "ext": "jpg",
+   "bytes": 7548,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BRO",
+   "name": "Brown & Brown",
+   "sector": "Financials",
+   "file": "BRO.jpg",
+   "ext": "jpg",
+   "bytes": 10072,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BSX",
+   "name": "Boston Scientific",
+   "sector": "Health Care",
+   "file": "BSX.jpg",
+   "ext": "jpg",
+   "bytes": 9730,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BX",
+   "name": "Blackstone Inc.",
+   "sector": "Financials",
+   "file": "BX.jpg",
+   "ext": "jpg",
+   "bytes": 5300,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "BXP",
+   "name": "BXP, Inc.",
+   "sector": "Real Estate",
+   "file": "BXP.jpg",
+   "ext": "jpg",
+   "bytes": 11011,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "C",
+   "name": "Citigroup",
+   "sector": "Financials",
+   "file": "C.jpg",
+   "ext": "jpg",
+   "bytes": 7152,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CAH",
+   "name": "Cardinal Health",
+   "sector": "Health Care",
+   "file": "CAH.jpg",
+   "ext": "jpg",
+   "bytes": 12395,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CARR",
+   "name": "Carrier Global",
+   "sector": "Industrials",
+   "file": "CARR.jpg",
+   "ext": "jpg",
+   "bytes": 7269,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CASY",
+   "name": "Casey's",
+   "sector": "Consumer Staples",
+   "file": "CASY.jpg",
+   "ext": "jpg",
+   "bytes": 8846,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CAT",
+   "name": "Caterpillar Inc.",
+   "sector": "Industrials",
+   "file": "CAT.jpg",
+   "ext": "jpg",
+   "bytes": 5542,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CB",
+   "name": "Chubb Limited",
+   "sector": "Financials",
+   "file": "CB.jpg",
+   "ext": "jpg",
+   "bytes": 2786,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CBOE",
+   "name": "Cboe Global Markets",
+   "sector": "Financials",
+   "file": "CBOE.jpg",
+   "ext": "jpg",
+   "bytes": 6876,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CBRE",
+   "name": "CBRE Group",
+   "sector": "Real Estate",
+   "file": "CBRE.jpg",
+   "ext": "jpg",
+   "bytes": 4998,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CCI",
+   "name": "Crown Castle",
+   "sector": "Real Estate",
+   "file": "CCI.jpg",
+   "ext": "jpg",
+   "bytes": 7907,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CCL",
+   "name": "Carnival Corporation",
+   "sector": "Consumer Discretionary",
+   "file": "CCL.jpg",
+   "ext": "jpg",
+   "bytes": 5901,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CDNS",
+   "name": "Cadence Design Systems",
+   "sector": "Information Technology",
+   "file": "CDNS.jpg",
+   "ext": "jpg",
+   "bytes": 4620,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CDW",
+   "name": "CDW Corporation",
+   "sector": "Information Technology",
+   "file": "CDW.jpg",
+   "ext": "jpg",
+   "bytes": 8691,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CEG",
+   "name": "Constellation Energy",
+   "sector": "Utilities",
+   "file": "CEG.jpg",
+   "ext": "jpg",
+   "bytes": 7128,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CF",
+   "name": "CF Industries",
+   "sector": "Materials",
+   "file": "CF.jpg",
+   "ext": "jpg",
+   "bytes": 7029,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CFG",
+   "name": "Citizens Financial Group",
+   "sector": "Financials",
+   "file": "CFG.jpg",
+   "ext": "jpg",
+   "bytes": 4994,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CHD",
+   "name": "Church & Dwight",
+   "sector": "Consumer Staples",
+   "file": "CHD.jpg",
+   "ext": "jpg",
+   "bytes": 24910,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CHRW",
+   "name": "C.H. Robinson",
+   "sector": "Industrials",
+   "file": "CHRW.jpg",
+   "ext": "jpg",
+   "bytes": 15660,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CHTR",
+   "name": "Charter Communications",
+   "sector": "Communication Services",
+   "file": "CHTR.jpg",
+   "ext": "jpg",
+   "bytes": 5896,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CI",
+   "name": "Cigna",
+   "sector": "Health Care",
+   "file": "CI.jpg",
+   "ext": "jpg",
+   "bytes": 11250,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CIEN",
+   "name": "Ciena",
+   "sector": "Information Technology",
+   "file": "CIEN.jpg",
+   "ext": "jpg",
+   "bytes": 6190,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CINF",
+   "name": "Cincinnati Financial",
+   "sector": "Financials",
+   "file": "CINF.jpg",
+   "ext": "jpg",
+   "bytes": 13629,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CL",
+   "name": "Colgate-Palmolive",
+   "sector": "Consumer Staples",
+   "file": "CL.jpg",
+   "ext": "jpg",
+   "bytes": 8238,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CLX",
+   "name": "Clorox",
+   "sector": "Consumer Staples",
+   "file": "CLX.jpg",
+   "ext": "jpg",
+   "bytes": 10649,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CMCSA",
+   "name": "Comcast",
+   "sector": "Communication Services",
+   "file": "CMCSA.jpg",
+   "ext": "jpg",
+   "bytes": 5842,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CME",
+   "name": "CME Group",
+   "sector": "Financials",
+   "file": "CME.jpg",
+   "ext": "jpg",
+   "bytes": 10642,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CMG",
+   "name": "Chipotle Mexican Grill",
+   "sector": "Consumer Discretionary",
+   "file": "CMG.jpg",
+   "ext": "jpg",
+   "bytes": 14930,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CMI",
+   "name": "Cummins",
+   "sector": "Industrials",
+   "file": "CMI.jpg",
+   "ext": "jpg",
+   "bytes": 6759,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CMS",
+   "name": "CMS Energy",
+   "sector": "Utilities",
+   "file": "CMS.jpg",
+   "ext": "jpg",
+   "bytes": 11663,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CNC",
+   "name": "Centene Corporation",
+   "sector": "Health Care",
+   "file": "CNC.jpg",
+   "ext": "jpg",
+   "bytes": 4956,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CNP",
+   "name": "CenterPoint Energy",
+   "sector": "Utilities",
+   "file": "CNP.jpg",
+   "ext": "jpg",
+   "bytes": 8409,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "COF",
+   "name": "Capital One",
+   "sector": "Financials",
+   "file": "COF.jpg",
+   "ext": "jpg",
+   "bytes": 7473,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "COHR",
+   "name": "Coherent Corp.",
+   "sector": "Information Technology",
+   "file": "COHR.jpg",
+   "ext": "jpg",
+   "bytes": 10160,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "sector": "Financials",
+   "file": "COIN.jpg",
+   "ext": "jpg",
+   "bytes": 10423,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "COO",
+   "name": "Cooper Companies (The)",
+   "sector": "Health Care",
+   "file": "COO.jpg",
+   "ext": "jpg",
+   "bytes": 13637,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "COP",
+   "name": "ConocoPhillips",
+   "sector": "Energy",
+   "file": "COP.jpg",
+   "ext": "jpg",
+   "bytes": 5153,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "COR",
+   "name": "Cencora",
+   "sector": "Health Care",
+   "file": "COR.jpg",
+   "ext": "jpg",
+   "bytes": 11893,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "COST",
+   "name": "Costco",
+   "sector": "Consumer Staples",
+   "file": "COST.jpg",
+   "ext": "jpg",
+   "bytes": 8085,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CPAY",
+   "name": "Corpay",
+   "sector": "Financials",
+   "file": "CPAY.jpg",
+   "ext": "jpg",
+   "bytes": 6031,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CPRT",
+   "name": "Copart",
+   "sector": "Industrials",
+   "file": "CPRT.jpg",
+   "ext": "jpg",
+   "bytes": 10249,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CPT",
+   "name": "Camden Property Trust",
+   "sector": "Real Estate",
+   "file": "CPT.jpg",
+   "ext": "jpg",
+   "bytes": 7102,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CRH",
+   "name": "CRH plc",
+   "sector": "Materials",
+   "file": "CRH.jpg",
+   "ext": "jpg",
+   "bytes": 8419,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CRL",
+   "name": "Charles River Laboratories",
+   "sector": "Health Care",
+   "file": "CRL.jpg",
+   "ext": "jpg",
+   "bytes": 7660,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CRM",
+   "name": "Salesforce",
+   "sector": "Information Technology",
+   "file": "CRM.jpg",
+   "ext": "jpg",
+   "bytes": 10361,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "sector": "Information Technology",
+   "file": "CRWD.jpg",
+   "ext": "jpg",
+   "bytes": 9944,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CSCO",
+   "name": "Cisco",
+   "sector": "Information Technology",
+   "file": "CSCO.jpg",
+   "ext": "jpg",
+   "bytes": 7372,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CSGP",
+   "name": "CoStar Group",
+   "sector": "Real Estate",
+   "file": "CSGP.jpg",
+   "ext": "jpg",
+   "bytes": 8636,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CSX",
+   "name": "CSX Corporation",
+   "sector": "Industrials",
+   "file": "CSX.jpg",
+   "ext": "jpg",
+   "bytes": 9244,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CTAS",
+   "name": "Cintas",
+   "sector": "Industrials",
+   "file": "CTAS.jpg",
+   "ext": "jpg",
+   "bytes": 8918,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CTSH",
+   "name": "Cognizant",
+   "sector": "Information Technology",
+   "file": "CTSH.jpg",
+   "ext": "jpg",
+   "bytes": 8526,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CVNA",
+   "name": "Carvana",
+   "sector": "Consumer Discretionary",
+   "file": "CVNA.jpg",
+   "ext": "jpg",
+   "bytes": 7284,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CVS",
+   "name": "CVS Health",
+   "sector": "Health Care",
+   "file": "CVS.jpg",
+   "ext": "jpg",
+   "bytes": 4840,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "CVX",
+   "name": "Chevron Corporation",
+   "sector": "Energy",
+   "file": "CVX.jpg",
+   "ext": "jpg",
+   "bytes": 9046,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "D",
+   "name": "Dominion Energy",
+   "sector": "Utilities",
+   "file": "D.jpg",
+   "ext": "jpg",
+   "bytes": 9487,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DAL",
+   "name": "Delta Air Lines",
+   "sector": "Industrials",
+   "file": "DAL.jpg",
+   "ext": "jpg",
+   "bytes": 4296,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DASH",
+   "name": "DoorDash",
+   "sector": "Consumer Discretionary",
+   "file": "DASH.jpg",
+   "ext": "jpg",
+   "bytes": 5883,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DD",
+   "name": "DuPont",
+   "sector": "Industrials",
+   "file": "DD.jpg",
+   "ext": "jpg",
+   "bytes": 6665,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DDOG",
+   "name": "Datadog",
+   "sector": "Information Technology",
+   "file": "DDOG.jpg",
+   "ext": "jpg",
+   "bytes": 11878,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DE",
+   "name": "Deere & Company",
+   "sector": "Industrials",
+   "file": "DE.jpg",
+   "ext": "jpg",
+   "bytes": 12000,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DECK",
+   "name": "Deckers Brands",
+   "sector": "Consumer Discretionary",
+   "file": "DECK.jpg",
+   "ext": "jpg",
+   "bytes": 7956,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DELL",
+   "name": "Dell Technologies",
+   "sector": "Information Technology",
+   "file": "DELL.jpg",
+   "ext": "jpg",
+   "bytes": 5227,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DG",
+   "name": "Dollar General",
+   "sector": "Consumer Staples",
+   "file": "DG.jpg",
+   "ext": "jpg",
+   "bytes": 7986,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DGX",
+   "name": "Quest Diagnostics",
+   "sector": "Health Care",
+   "file": "DGX.jpg",
+   "ext": "jpg",
+   "bytes": 8881,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DHI",
+   "name": "D. R. Horton",
+   "sector": "Consumer Discretionary",
+   "file": "DHI.jpg",
+   "ext": "jpg",
+   "bytes": 7520,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DHR",
+   "name": "Danaher Corporation",
+   "sector": "Health Care",
+   "file": "DHR.jpg",
+   "ext": "jpg",
+   "bytes": 7590,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DIS",
+   "name": "Walt Disney Company (The)",
+   "sector": "Communication Services",
+   "file": "DIS.jpg",
+   "ext": "jpg",
+   "bytes": 10071,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DLR",
+   "name": "Digital Realty",
+   "sector": "Real Estate",
+   "file": "DLR.jpg",
+   "ext": "jpg",
+   "bytes": 4496,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DLTR",
+   "name": "Dollar Tree",
+   "sector": "Consumer Staples",
+   "file": "DLTR.jpg",
+   "ext": "jpg",
+   "bytes": 19495,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DOC",
+   "name": "Healthpeak Properties",
+   "sector": "Real Estate",
+   "file": "DOC.jpg",
+   "ext": "jpg",
+   "bytes": 18076,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DOV",
+   "name": "Dover Corporation",
+   "sector": "Industrials",
+   "file": "DOV.jpg",
+   "ext": "jpg",
+   "bytes": 7965,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DOW",
+   "name": "Dow Inc.",
+   "sector": "Materials",
+   "file": "DOW.jpg",
+   "ext": "jpg",
+   "bytes": 7460,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DPZ",
+   "name": "Domino's",
+   "sector": "Consumer Discretionary",
+   "file": "DPZ.jpg",
+   "ext": "jpg",
+   "bytes": 11009,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DRI",
+   "name": "Darden Restaurants",
+   "sector": "Consumer Discretionary",
+   "file": "DRI.jpg",
+   "ext": "jpg",
+   "bytes": 7883,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DTE",
+   "name": "DTE Energy",
+   "sector": "Utilities",
+   "file": "DTE.jpg",
+   "ext": "jpg",
+   "bytes": 5181,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DUK",
+   "name": "Duke Energy",
+   "sector": "Utilities",
+   "file": "DUK.jpg",
+   "ext": "jpg",
+   "bytes": 11177,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DVA",
+   "name": "DaVita",
+   "sector": "Health Care",
+   "file": "DVA.jpg",
+   "ext": "jpg",
+   "bytes": 7701,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DVN",
+   "name": "Devon Energy",
+   "sector": "Energy",
+   "file": "DVN.jpg",
+   "ext": "jpg",
+   "bytes": 4214,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "DXCM",
+   "name": "Dexcom",
+   "sector": "Health Care",
+   "file": "DXCM.jpg",
+   "ext": "jpg",
+   "bytes": 7640,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EBAY",
+   "name": "eBay Inc.",
+   "sector": "Consumer Discretionary",
+   "file": "EBAY.jpg",
+   "ext": "jpg",
+   "bytes": 6000,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ECHO",
+   "name": "EchoStar",
+   "sector": "Communication Services",
+   "file": "ECHO.jpg",
+   "ext": "jpg",
+   "bytes": 17368,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "sector": "Materials",
+   "file": "ECL.jpg",
+   "ext": "jpg",
+   "bytes": 7219,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ED",
+   "name": "Consolidated Edison",
+   "sector": "Utilities",
+   "file": "ED.jpg",
+   "ext": "jpg",
+   "bytes": 8308,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EFX",
+   "name": "Equifax",
+   "sector": "Industrials",
+   "file": "EFX.jpg",
+   "ext": "jpg",
+   "bytes": 11101,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EG",
+   "name": "Everest Group",
+   "sector": "Financials",
+   "file": "EG.jpg",
+   "ext": "jpg",
+   "bytes": 7102,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EIX",
+   "name": "Edison International",
+   "sector": "Utilities",
+   "file": "EIX.jpg",
+   "ext": "jpg",
+   "bytes": 9137,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EL",
+   "name": "Est\u00e9e Lauder Companies (The)",
+   "sector": "Consumer Staples",
+   "file": "EL.jpg",
+   "ext": "jpg",
+   "bytes": 10254,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ELV",
+   "name": "Elevance Health",
+   "sector": "Health Care",
+   "file": "ELV.jpg",
+   "ext": "jpg",
+   "bytes": 5081,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EME",
+   "name": "Emcor",
+   "sector": "Industrials",
+   "file": "EME.jpg",
+   "ext": "jpg",
+   "bytes": 11400,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EMR",
+   "name": "Emerson Electric",
+   "sector": "Industrials",
+   "file": "EMR.jpg",
+   "ext": "jpg",
+   "bytes": 6600,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EOG",
+   "name": "EOG Resources",
+   "sector": "Energy",
+   "file": "EOG.jpg",
+   "ext": "jpg",
+   "bytes": 6482,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EQIX",
+   "name": "Equinix",
+   "sector": "Real Estate",
+   "file": "EQIX.jpg",
+   "ext": "jpg",
+   "bytes": 6443,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EQT",
+   "name": "EQT Corporation",
+   "sector": "Energy",
+   "file": "EQT.jpg",
+   "ext": "jpg",
+   "bytes": 5028,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ERIE",
+   "name": "Erie Indemnity",
+   "sector": "Financials",
+   "file": "ERIE.jpg",
+   "ext": "jpg",
+   "bytes": 12310,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ES",
+   "name": "Eversource Energy",
+   "sector": "Utilities",
+   "file": "ES.jpg",
+   "ext": "jpg",
+   "bytes": 8971,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ESS",
+   "name": "Essex Property Trust",
+   "sector": "Real Estate",
+   "file": "ESS.jpg",
+   "ext": "jpg",
+   "bytes": 5255,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ETN",
+   "name": "Eaton Corporation",
+   "sector": "Industrials",
+   "file": "ETN.jpg",
+   "ext": "jpg",
+   "bytes": 6538,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ETR",
+   "name": "Entergy",
+   "sector": "Utilities",
+   "file": "ETR.jpg",
+   "ext": "jpg",
+   "bytes": 11383,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EVRG",
+   "name": "Evergy",
+   "sector": "Utilities",
+   "file": "EVRG.jpg",
+   "ext": "jpg",
+   "bytes": 7419,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EW",
+   "name": "Edwards Lifesciences",
+   "sector": "Health Care",
+   "file": "EW.jpg",
+   "ext": "jpg",
+   "bytes": 4269,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EXC",
+   "name": "Exelon",
+   "sector": "Utilities",
+   "file": "EXC.jpg",
+   "ext": "jpg",
+   "bytes": 8940,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EXE",
+   "name": "Expand Energy",
+   "sector": "Energy",
+   "file": "EXE.jpg",
+   "ext": "jpg",
+   "bytes": 9937,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EXPD",
+   "name": "Expeditors International",
+   "sector": "Industrials",
+   "file": "EXPD.jpg",
+   "ext": "jpg",
+   "bytes": 5372,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EXPE",
+   "name": "Expedia Group",
+   "sector": "Consumer Discretionary",
+   "file": "EXPE.jpg",
+   "ext": "jpg",
+   "bytes": 9474,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "EXR",
+   "name": "Extra Space Storage",
+   "sector": "Real Estate",
+   "file": "EXR.jpg",
+   "ext": "jpg",
+   "bytes": 9110,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "F",
+   "name": "Ford Motor Company",
+   "sector": "Consumer Discretionary",
+   "file": "F.jpg",
+   "ext": "jpg",
+   "bytes": 8430,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FANG",
+   "name": "Diamondback Energy",
+   "sector": "Energy",
+   "file": "FANG.jpg",
+   "ext": "jpg",
+   "bytes": 10884,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FAST",
+   "name": "Fastenal",
+   "sector": "Industrials",
+   "file": "FAST.jpg",
+   "ext": "jpg",
+   "bytes": 6509,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FCX",
+   "name": "Freeport-McMoRan",
+   "sector": "Materials",
+   "file": "FCX.jpg",
+   "ext": "jpg",
+   "bytes": 6684,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FDS",
+   "name": "FactSet",
+   "sector": "Financials",
+   "file": "FDS.jpg",
+   "ext": "jpg",
+   "bytes": 4124,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FDX",
+   "name": "FedEx",
+   "sector": "Industrials",
+   "file": "FDX.jpg",
+   "ext": "jpg",
+   "bytes": 7230,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FDXF",
+   "name": "FedEx Freight",
+   "sector": "Industrials",
+   "file": "FDXF.jpg",
+   "ext": "jpg",
+   "bytes": 5264,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FE",
+   "name": "FirstEnergy",
+   "sector": "Utilities",
+   "file": "FE.jpg",
+   "ext": "jpg",
+   "bytes": 5168,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FERG",
+   "name": "Ferguson Enterprises",
+   "sector": "Industrials",
+   "file": "FERG.jpg",
+   "ext": "jpg",
+   "bytes": 9873,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FFIV",
+   "name": "F5, Inc.",
+   "sector": "Information Technology",
+   "file": "FFIV.jpg",
+   "ext": "jpg",
+   "bytes": 15178,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FICO",
+   "name": "Fair Isaac",
+   "sector": "Information Technology",
+   "file": "FICO.jpg",
+   "ext": "jpg",
+   "bytes": 5289,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FIS",
+   "name": "Fidelity National Information Services",
+   "sector": "Financials",
+   "file": "FIS.jpg",
+   "ext": "jpg",
+   "bytes": 4513,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FISV",
+   "name": "Fiserv",
+   "sector": "Financials",
+   "file": "FISV.jpg",
+   "ext": "jpg",
+   "bytes": 6080,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FITB",
+   "name": "Fifth Third Bancorp",
+   "sector": "Financials",
+   "file": "FITB.jpg",
+   "ext": "jpg",
+   "bytes": 10004,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FIX",
+   "name": "Comfort Systems USA",
+   "sector": "Industrials",
+   "file": "FIX.jpg",
+   "ext": "jpg",
+   "bytes": 7271,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FLEX",
+   "name": "Flex Ltd.",
+   "sector": "Information Technology",
+   "file": "FLEX.jpg",
+   "ext": "jpg",
+   "bytes": 10790,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FOX",
+   "name": "Fox Corporation",
+   "sector": "Communication Services",
+   "file": "FOX.jpg",
+   "ext": "jpg",
+   "bytes": 6944,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FOXA",
+   "name": "Fox Corporation",
+   "sector": "Communication Services",
+   "file": "FOXA.jpg",
+   "ext": "jpg",
+   "bytes": 6944,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FRT",
+   "name": "Federal Realty Investment Trust",
+   "sector": "Real Estate",
+   "file": "FRT.jpg",
+   "ext": "jpg",
+   "bytes": 8329,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FSLR",
+   "name": "First Solar",
+   "sector": "Information Technology",
+   "file": "FSLR.jpg",
+   "ext": "jpg",
+   "bytes": 8631,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "sector": "Information Technology",
+   "file": "FTNT.jpg",
+   "ext": "jpg",
+   "bytes": 7707,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "FTV",
+   "name": "Fortive",
+   "sector": "Industrials",
+   "file": "FTV.jpg",
+   "ext": "jpg",
+   "bytes": 7159,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GD",
+   "name": "General Dynamics",
+   "sector": "Industrials",
+   "file": "GD.jpg",
+   "ext": "jpg",
+   "bytes": 7156,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GDDY",
+   "name": "GoDaddy",
+   "sector": "Information Technology",
+   "file": "GDDY.jpg",
+   "ext": "jpg",
+   "bytes": 8284,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GE",
+   "name": "GE Aerospace",
+   "sector": "Industrials",
+   "file": "GE.jpg",
+   "ext": "jpg",
+   "bytes": 18865,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GEHC",
+   "name": "GE HealthCare",
+   "sector": "Health Care",
+   "file": "GEHC.jpg",
+   "ext": "jpg",
+   "bytes": 17900,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GEN",
+   "name": "Gen Digital",
+   "sector": "Information Technology",
+   "file": "GEN.jpg",
+   "ext": "jpg",
+   "bytes": 13995,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GEV",
+   "name": "GE Vernova",
+   "sector": "Industrials",
+   "file": "GEV.jpg",
+   "ext": "jpg",
+   "bytes": 19209,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GILD",
+   "name": "Gilead Sciences",
+   "sector": "Health Care",
+   "file": "GILD.jpg",
+   "ext": "jpg",
+   "bytes": 10070,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GIS",
+   "name": "General Mills",
+   "sector": "Consumer Staples",
+   "file": "GIS.jpg",
+   "ext": "jpg",
+   "bytes": 10637,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GL",
+   "name": "Globe Life",
+   "sector": "Financials",
+   "file": "GL.jpg",
+   "ext": "jpg",
+   "bytes": 9343,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GLW",
+   "name": "Corning Inc.",
+   "sector": "Information Technology",
+   "file": "GLW.jpg",
+   "ext": "jpg",
+   "bytes": 5660,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GM",
+   "name": "General Motors",
+   "sector": "Consumer Discretionary",
+   "file": "GM.jpg",
+   "ext": "jpg",
+   "bytes": 8487,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GNRC",
+   "name": "Generac",
+   "sector": "Industrials",
+   "file": "GNRC.jpg",
+   "ext": "jpg",
+   "bytes": 11729,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GOOG",
+   "name": "Alphabet Inc.",
+   "sector": "Communication Services",
+   "file": "GOOG.jpg",
+   "ext": "jpg",
+   "bytes": 10687,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet Inc.",
+   "sector": "Communication Services",
+   "file": "GOOGL.jpg",
+   "ext": "jpg",
+   "bytes": 10687,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GPC",
+   "name": "Genuine Parts Company",
+   "sector": "Consumer Discretionary",
+   "file": "GPC.jpg",
+   "ext": "jpg",
+   "bytes": 8986,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GPN",
+   "name": "Global Payments",
+   "sector": "Financials",
+   "file": "GPN.jpg",
+   "ext": "jpg",
+   "bytes": 11046,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GRMN",
+   "name": "Garmin",
+   "sector": "Consumer Discretionary",
+   "file": "GRMN.jpg",
+   "ext": "jpg",
+   "bytes": 4518,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GS",
+   "name": "Goldman Sachs",
+   "sector": "Financials",
+   "file": "GS.jpg",
+   "ext": "jpg",
+   "bytes": 9049,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "GWW",
+   "name": "W. W. Grainger",
+   "sector": "Industrials",
+   "file": "GWW.jpg",
+   "ext": "jpg",
+   "bytes": 10009,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HAL",
+   "name": "Halliburton",
+   "sector": "Energy",
+   "file": "HAL.jpg",
+   "ext": "jpg",
+   "bytes": 4981,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HAS",
+   "name": "Hasbro",
+   "sector": "Consumer Discretionary",
+   "file": "HAS.jpg",
+   "ext": "jpg",
+   "bytes": 12855,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HBAN",
+   "name": "Huntington Bancshares",
+   "sector": "Financials",
+   "file": "HBAN.jpg",
+   "ext": "jpg",
+   "bytes": 10484,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HCA",
+   "name": "HCA Healthcare",
+   "sector": "Health Care",
+   "file": "HCA.jpg",
+   "ext": "jpg",
+   "bytes": 6523,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HD",
+   "name": "Home Depot (The)",
+   "sector": "Consumer Discretionary",
+   "file": "HD.jpg",
+   "ext": "jpg",
+   "bytes": 20774,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HIG",
+   "name": "Hartford (The)",
+   "sector": "Financials",
+   "file": "HIG.jpg",
+   "ext": "jpg",
+   "bytes": 8244,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HII",
+   "name": "Huntington Ingalls Industries",
+   "sector": "Industrials",
+   "file": "HII.jpg",
+   "ext": "jpg",
+   "bytes": 5516,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HLT",
+   "name": "Hilton Worldwide",
+   "sector": "Consumer Discretionary",
+   "file": "HLT.jpg",
+   "ext": "jpg",
+   "bytes": 5811,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HON",
+   "name": "Honeywell Technologies",
+   "sector": "Industrials",
+   "file": "HON.jpg",
+   "ext": "jpg",
+   "bytes": 4711,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HONA",
+   "name": "Honeywell Aerospace",
+   "sector": "Industrials",
+   "file": "HONA.jpg",
+   "ext": "jpg",
+   "bytes": 10906,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HOOD",
+   "name": "Robinhood Markets",
+   "sector": "Financials",
+   "file": "HOOD.jpg",
+   "ext": "jpg",
+   "bytes": 4234,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HPE",
+   "name": "Hewlett Packard Enterprise",
+   "sector": "Information Technology",
+   "file": "HPE.jpg",
+   "ext": "jpg",
+   "bytes": 4500,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HPQ",
+   "name": "HP Inc.",
+   "sector": "Information Technology",
+   "file": "HPQ.jpg",
+   "ext": "jpg",
+   "bytes": 15257,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HRL",
+   "name": "Hormel Foods",
+   "sector": "Consumer Staples",
+   "file": "HRL.jpg",
+   "ext": "jpg",
+   "bytes": 11473,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HSIC",
+   "name": "Henry Schein",
+   "sector": "Health Care",
+   "file": "HSIC.jpg",
+   "ext": "jpg",
+   "bytes": 7234,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HST",
+   "name": "Host Hotels & Resorts",
+   "sector": "Real Estate",
+   "file": "HST.jpg",
+   "ext": "jpg",
+   "bytes": 6136,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HSY",
+   "name": "Hershey Company (The)",
+   "sector": "Consumer Staples",
+   "file": "HSY.jpg",
+   "ext": "jpg",
+   "bytes": 4822,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HUBB",
+   "name": "Hubbell Incorporated",
+   "sector": "Industrials",
+   "file": "HUBB.jpg",
+   "ext": "jpg",
+   "bytes": 9666,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HUM",
+   "name": "Humana",
+   "sector": "Health Care",
+   "file": "HUM.jpg",
+   "ext": "jpg",
+   "bytes": 4444,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "HWM",
+   "name": "Howmet Aerospace",
+   "sector": "Industrials",
+   "file": "HWM.jpg",
+   "ext": "jpg",
+   "bytes": 6390,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "IBKR",
+   "name": "Interactive Brokers",
+   "sector": "Financials",
+   "file": "IBKR.jpg",
+   "ext": "jpg",
+   "bytes": 6822,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "IBM",
+   "name": "IBM",
+   "sector": "Information Technology",
+   "file": "IBM.jpg",
+   "ext": "jpg",
+   "bytes": 7749,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ICE",
+   "name": "Intercontinental Exchange",
+   "sector": "Financials",
+   "file": "ICE.jpg",
+   "ext": "jpg",
+   "bytes": 3016,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "IDXX",
+   "name": "Idexx Laboratories",
+   "sector": "Health Care",
+   "file": "IDXX.jpg",
+   "ext": "jpg",
+   "bytes": 14280,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "IEX",
+   "name": "IDEX Corporation",
+   "sector": "Industrials",
+   "file": "IEX.jpg",
+   "ext": "jpg",
+   "bytes": 7769,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "IFF",
+   "name": "International Flavors & Fragrances",
+   "sector": "Materials",
+   "file": "IFF.jpg",
+   "ext": "jpg",
+   "bytes": 7713,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ILMN",
+   "name": "Illumina, Inc.",
+   "sector": "Health Care",
+   "file": "ILMN.jpg",
+   "ext": "jpg",
+   "bytes": 4338,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "INCY",
+   "name": "Incyte",
+   "sector": "Health Care",
+   "file": "INCY.jpg",
+   "ext": "jpg",
+   "bytes": 12039,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "INTC",
+   "name": "Intel",
+   "sector": "Information Technology",
+   "file": "INTC.jpg",
+   "ext": "jpg",
+   "bytes": 6507,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "INTU",
+   "name": "Intuit",
+   "sector": "Information Technology",
+   "file": "INTU.jpg",
+   "ext": "jpg",
+   "bytes": 5526,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "INVH",
+   "name": "Invitation Homes",
+   "sector": "Real Estate",
+   "file": "INVH.jpg",
+   "ext": "jpg",
+   "bytes": 12042,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "IP",
+   "name": "International Paper",
+   "sector": "Materials",
+   "file": "IP.jpg",
+   "ext": "jpg",
+   "bytes": 8725,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "IQV",
+   "name": "IQVIA",
+   "sector": "Health Care",
+   "file": "IQV.jpg",
+   "ext": "jpg",
+   "bytes": 13170,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "IR",
+   "name": "Ingersoll Rand",
+   "sector": "Industrials",
+   "file": "IR.jpg",
+   "ext": "jpg",
+   "bytes": 17106,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "IRM",
+   "name": "Iron Mountain",
+   "sector": "Real Estate",
+   "file": "IRM.jpg",
+   "ext": "jpg",
+   "bytes": 4756,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ISRG",
+   "name": "Intuitive Surgical",
+   "sector": "Health Care",
+   "file": "ISRG.jpg",
+   "ext": "jpg",
+   "bytes": 4225,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "IT",
+   "name": "Gartner",
+   "sector": "Information Technology",
+   "file": "IT.jpg",
+   "ext": "jpg",
+   "bytes": 5981,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ITW",
+   "name": "Illinois Tool Works",
+   "sector": "Industrials",
+   "file": "ITW.jpg",
+   "ext": "jpg",
+   "bytes": 6526,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "IVZ",
+   "name": "Invesco",
+   "sector": "Financials",
+   "file": "IVZ.jpg",
+   "ext": "jpg",
+   "bytes": 9486,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "J",
+   "name": "Jacobs Solutions",
+   "sector": "Industrials",
+   "file": "J.jpg",
+   "ext": "jpg",
+   "bytes": 3014,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "JBHT",
+   "name": "J.B. Hunt",
+   "sector": "Industrials",
+   "file": "JBHT.jpg",
+   "ext": "jpg",
+   "bytes": 5477,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "JBL",
+   "name": "Jabil",
+   "sector": "Information Technology",
+   "file": "JBL.jpg",
+   "ext": "jpg",
+   "bytes": 2522,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "JCI",
+   "name": "Johnson Controls",
+   "sector": "Industrials",
+   "file": "JCI.jpg",
+   "ext": "jpg",
+   "bytes": 18500,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "JKHY",
+   "name": "Jack Henry & Associates",
+   "sector": "Financials",
+   "file": "JKHY.jpg",
+   "ext": "jpg",
+   "bytes": 5166,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "JNJ",
+   "name": "Johnson & Johnson",
+   "sector": "Health Care",
+   "file": "JNJ.jpg",
+   "ext": "jpg",
+   "bytes": 8715,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "sector": "Financials",
+   "file": "JPM.jpg",
+   "ext": "jpg",
+   "bytes": 9319,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "KDP",
+   "name": "Keurig Dr Pepper",
+   "sector": "Consumer Staples",
+   "file": "KDP.jpg",
+   "ext": "jpg",
+   "bytes": 6534,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "KEY",
+   "name": "KeyCorp",
+   "sector": "Financials",
+   "file": "KEY.jpg",
+   "ext": "jpg",
+   "bytes": 8276,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "KEYS",
+   "name": "Keysight Technologies",
+   "sector": "Information Technology",
+   "file": "KEYS.jpg",
+   "ext": "jpg",
+   "bytes": 8763,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "KHC",
+   "name": "Kraft Heinz",
+   "sector": "Consumer Staples",
+   "file": "KHC.jpg",
+   "ext": "jpg",
+   "bytes": 6127,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "KIM",
+   "name": "Kimco Realty",
+   "sector": "Real Estate",
+   "file": "KIM.jpg",
+   "ext": "jpg",
+   "bytes": 6054,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "KKR",
+   "name": "KKR & Co.",
+   "sector": "Financials",
+   "file": "KKR.jpg",
+   "ext": "jpg",
+   "bytes": 6231,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "KLAC",
+   "name": "KLA Corporation",
+   "sector": "Information Technology",
+   "file": "KLAC.jpg",
+   "ext": "jpg",
+   "bytes": 4220,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "KMB",
+   "name": "Kimberly-Clark",
+   "sector": "Consumer Staples",
+   "file": "KMB.jpg",
+   "ext": "jpg",
+   "bytes": 8474,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "KMI",
+   "name": "Kinder Morgan",
+   "sector": "Energy",
+   "file": "KMI.jpg",
+   "ext": "jpg",
+   "bytes": 4227,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "KO",
+   "name": "Coca-Cola Company (The)",
+   "sector": "Consumer Staples",
+   "file": "KO.jpg",
+   "ext": "jpg",
+   "bytes": 3295,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "KR",
+   "name": "Kroger",
+   "sector": "Consumer Staples",
+   "file": "KR.jpg",
+   "ext": "jpg",
+   "bytes": 10141,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "L",
+   "name": "Loews Corporation",
+   "sector": "Financials",
+   "file": "L.jpg",
+   "ext": "jpg",
+   "bytes": 7824,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LDOS",
+   "name": "Leidos",
+   "sector": "Industrials",
+   "file": "LDOS.jpg",
+   "ext": "jpg",
+   "bytes": 6140,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LEN",
+   "name": "Lennar",
+   "sector": "Consumer Discretionary",
+   "file": "LEN.jpg",
+   "ext": "jpg",
+   "bytes": 4990,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LH",
+   "name": "Labcorp",
+   "sector": "Health Care",
+   "file": "LH.jpg",
+   "ext": "jpg",
+   "bytes": 10435,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LHX",
+   "name": "L3Harris",
+   "sector": "Industrials",
+   "file": "LHX.jpg",
+   "ext": "jpg",
+   "bytes": 11772,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LII",
+   "name": "Lennox International",
+   "sector": "Industrials",
+   "file": "LII.jpg",
+   "ext": "jpg",
+   "bytes": 5659,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LIN",
+   "name": "Linde plc",
+   "sector": "Materials",
+   "file": "LIN.jpg",
+   "ext": "jpg",
+   "bytes": 7089,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LITE",
+   "name": "Lumentum",
+   "sector": "Information Technology",
+   "file": "LITE.jpg",
+   "ext": "jpg",
+   "bytes": 4337,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LLY",
+   "name": "Lilly (Eli)",
+   "sector": "Health Care",
+   "file": "LLY.jpg",
+   "ext": "jpg",
+   "bytes": 6648,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LMT",
+   "name": "Lockheed Martin",
+   "sector": "Industrials",
+   "file": "LMT.jpg",
+   "ext": "jpg",
+   "bytes": 7462,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LNT",
+   "name": "Alliant Energy",
+   "sector": "Utilities",
+   "file": "LNT.jpg",
+   "ext": "jpg",
+   "bytes": 7191,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LOW",
+   "name": "Lowe's",
+   "sector": "Consumer Discretionary",
+   "file": "LOW.jpg",
+   "ext": "jpg",
+   "bytes": 6230,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LRCX",
+   "name": "Lam Research",
+   "sector": "Information Technology",
+   "file": "LRCX.jpg",
+   "ext": "jpg",
+   "bytes": 5794,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LULU",
+   "name": "Lululemon Athletica",
+   "sector": "Consumer Discretionary",
+   "file": "LULU.jpg",
+   "ext": "jpg",
+   "bytes": 14304,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LUV",
+   "name": "Southwest Airlines",
+   "sector": "Industrials",
+   "file": "LUV.jpg",
+   "ext": "jpg",
+   "bytes": 7594,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LVS",
+   "name": "Las Vegas Sands",
+   "sector": "Consumer Discretionary",
+   "file": "LVS.jpg",
+   "ext": "jpg",
+   "bytes": 9318,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LYB",
+   "name": "LyondellBasell",
+   "sector": "Materials",
+   "file": "LYB.jpg",
+   "ext": "jpg",
+   "bytes": 9463,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "LYV",
+   "name": "Live Nation Entertainment",
+   "sector": "Communication Services",
+   "file": "LYV.jpg",
+   "ext": "jpg",
+   "bytes": 10679,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MA",
+   "name": "Mastercard",
+   "sector": "Financials",
+   "file": "MA.jpg",
+   "ext": "jpg",
+   "bytes": 7464,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MAA",
+   "name": "Mid-America Apartment Communities",
+   "sector": "Real Estate",
+   "file": "MAA.jpg",
+   "ext": "jpg",
+   "bytes": 8828,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MAR",
+   "name": "Marriott International",
+   "sector": "Consumer Discretionary",
+   "file": "MAR.jpg",
+   "ext": "jpg",
+   "bytes": 7377,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MAS",
+   "name": "Masco",
+   "sector": "Industrials",
+   "file": "MAS.jpg",
+   "ext": "jpg",
+   "bytes": 5621,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MCD",
+   "name": "McDonald's",
+   "sector": "Consumer Discretionary",
+   "file": "MCD.jpg",
+   "ext": "jpg",
+   "bytes": 8652,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MCHP",
+   "name": "Microchip Technology",
+   "sector": "Information Technology",
+   "file": "MCHP.jpg",
+   "ext": "jpg",
+   "bytes": 5744,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MCK",
+   "name": "McKesson",
+   "sector": "Health Care",
+   "file": "MCK.jpg",
+   "ext": "jpg",
+   "bytes": 12893,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MCO",
+   "name": "Moody's Corporation",
+   "sector": "Financials",
+   "file": "MCO.jpg",
+   "ext": "jpg",
+   "bytes": 7272,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MDLZ",
+   "name": "Mondelez International",
+   "sector": "Consumer Staples",
+   "file": "MDLZ.jpg",
+   "ext": "jpg",
+   "bytes": 5749,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MDT",
+   "name": "Medtronic",
+   "sector": "Health Care",
+   "file": "MDT.jpg",
+   "ext": "jpg",
+   "bytes": 8796,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MET",
+   "name": "MetLife",
+   "sector": "Financials",
+   "file": "MET.jpg",
+   "ext": "jpg",
+   "bytes": 4296,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "sector": "Communication Services",
+   "file": "META.jpg",
+   "ext": "jpg",
+   "bytes": 8495,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MGM",
+   "name": "MGM Resorts",
+   "sector": "Consumer Discretionary",
+   "file": "MGM.jpg",
+   "ext": "jpg",
+   "bytes": 14882,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MKC",
+   "name": "McCormick & Company",
+   "sector": "Consumer Staples",
+   "file": "MKC.jpg",
+   "ext": "jpg",
+   "bytes": 10580,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MLM",
+   "name": "Martin Marietta Materials",
+   "sector": "Materials",
+   "file": "MLM.jpg",
+   "ext": "jpg",
+   "bytes": 8791,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MMM",
+   "name": "3M",
+   "sector": "Industrials",
+   "file": "MMM.jpg",
+   "ext": "jpg",
+   "bytes": 9639,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MNST",
+   "name": "Monster Beverage",
+   "sector": "Consumer Staples",
+   "file": "MNST.jpg",
+   "ext": "jpg",
+   "bytes": 7469,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MO",
+   "name": "Altria",
+   "sector": "Consumer Staples",
+   "file": "MO.jpg",
+   "ext": "jpg",
+   "bytes": 14605,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MOS",
+   "name": "Mosaic Company (The)",
+   "sector": "Materials",
+   "file": "MOS.jpg",
+   "ext": "jpg",
+   "bytes": 9382,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MPC",
+   "name": "Marathon Petroleum",
+   "sector": "Energy",
+   "file": "MPC.jpg",
+   "ext": "jpg",
+   "bytes": 12870,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MPWR",
+   "name": "Monolithic Power Systems",
+   "sector": "Information Technology",
+   "file": "MPWR.jpg",
+   "ext": "jpg",
+   "bytes": 10740,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MRK",
+   "name": "Merck & Co.",
+   "sector": "Health Care",
+   "file": "MRK.jpg",
+   "ext": "jpg",
+   "bytes": 5368,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MRNA",
+   "name": "Moderna",
+   "sector": "Health Care",
+   "file": "MRNA.jpg",
+   "ext": "jpg",
+   "bytes": 6947,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MRSH",
+   "name": "Marsh McLennan",
+   "sector": "Financials",
+   "file": "MRSH.jpg",
+   "ext": "jpg",
+   "bytes": 6169,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MRVL",
+   "name": "Marvell Technology",
+   "sector": "Information Technology",
+   "file": "MRVL.jpg",
+   "ext": "jpg",
+   "bytes": 4231,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MS",
+   "name": "Morgan Stanley",
+   "sector": "Financials",
+   "file": "MS.jpg",
+   "ext": "jpg",
+   "bytes": 9162,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MSCI",
+   "name": "MSCI",
+   "sector": "Financials",
+   "file": "MSCI.jpg",
+   "ext": "jpg",
+   "bytes": 19178,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "sector": "Information Technology",
+   "file": "MSFT.jpg",
+   "ext": "jpg",
+   "bytes": 5737,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MSI",
+   "name": "Motorola Solutions",
+   "sector": "Information Technology",
+   "file": "MSI.jpg",
+   "ext": "jpg",
+   "bytes": 10415,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MTB",
+   "name": "M&T Bank",
+   "sector": "Financials",
+   "file": "MTB.jpg",
+   "ext": "jpg",
+   "bytes": 8237,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MTD",
+   "name": "Mettler Toledo",
+   "sector": "Health Care",
+   "file": "MTD.jpg",
+   "ext": "jpg",
+   "bytes": 15772,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "sector": "Information Technology",
+   "file": "MU.jpg",
+   "ext": "jpg",
+   "bytes": 11508,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NCLH",
+   "name": "Norwegian Cruise Line Holdings",
+   "sector": "Consumer Discretionary",
+   "file": "NCLH.jpg",
+   "ext": "jpg",
+   "bytes": 8706,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NDAQ",
+   "name": "Nasdaq, Inc.",
+   "sector": "Financials",
+   "file": "NDAQ.jpg",
+   "ext": "jpg",
+   "bytes": 8493,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NDSN",
+   "name": "Nordson Corporation",
+   "sector": "Industrials",
+   "file": "NDSN.jpg",
+   "ext": "jpg",
+   "bytes": 9475,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NEE",
+   "name": "NextEra Energy",
+   "sector": "Utilities",
+   "file": "NEE.jpg",
+   "ext": "jpg",
+   "bytes": 9249,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NEM",
+   "name": "Newmont",
+   "sector": "Materials",
+   "file": "NEM.jpg",
+   "ext": "jpg",
+   "bytes": 7504,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NFLX",
+   "name": "Netflix",
+   "sector": "Communication Services",
+   "file": "NFLX.jpg",
+   "ext": "jpg",
+   "bytes": 2710,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NI",
+   "name": "NiSource",
+   "sector": "Utilities",
+   "file": "NI.jpg",
+   "ext": "jpg",
+   "bytes": 6159,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NKE",
+   "name": "Nike, Inc.",
+   "sector": "Consumer Discretionary",
+   "file": "NKE.jpg",
+   "ext": "jpg",
+   "bytes": 2917,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NOC",
+   "name": "Northrop Grumman",
+   "sector": "Industrials",
+   "file": "NOC.jpg",
+   "ext": "jpg",
+   "bytes": 5438,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NOW",
+   "name": "ServiceNow",
+   "sector": "Information Technology",
+   "file": "NOW.jpg",
+   "ext": "jpg",
+   "bytes": 5228,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NRG",
+   "name": "NRG Energy",
+   "sector": "Utilities",
+   "file": "NRG.jpg",
+   "ext": "jpg",
+   "bytes": 7920,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NSC",
+   "name": "Norfolk Southern",
+   "sector": "Industrials",
+   "file": "NSC.jpg",
+   "ext": "jpg",
+   "bytes": 4086,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NTAP",
+   "name": "NetApp",
+   "sector": "Information Technology",
+   "file": "NTAP.jpg",
+   "ext": "jpg",
+   "bytes": 8127,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NTRS",
+   "name": "Northern Trust",
+   "sector": "Financials",
+   "file": "NTRS.jpg",
+   "ext": "jpg",
+   "bytes": 6046,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NUE",
+   "name": "Nucor",
+   "sector": "Materials",
+   "file": "NUE.jpg",
+   "ext": "jpg",
+   "bytes": 4964,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "sector": "Information Technology",
+   "file": "NVDA.jpg",
+   "ext": "jpg",
+   "bytes": 7289,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NVR",
+   "name": "NVR, Inc.",
+   "sector": "Consumer Discretionary",
+   "file": "NVR.jpg",
+   "ext": "jpg",
+   "bytes": 8831,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NWS",
+   "name": "News Corp",
+   "sector": "Communication Services",
+   "file": "NWS.jpg",
+   "ext": "jpg",
+   "bytes": 12449,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NWSA",
+   "name": "News Corp",
+   "sector": "Communication Services",
+   "file": "NWSA.jpg",
+   "ext": "jpg",
+   "bytes": 12449,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "NXPI",
+   "name": "NXP Semiconductors",
+   "sector": "Information Technology",
+   "file": "NXPI.jpg",
+   "ext": "jpg",
+   "bytes": 5121,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "O",
+   "name": "Realty Income",
+   "sector": "Real Estate",
+   "file": "O.jpg",
+   "ext": "jpg",
+   "bytes": 11619,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ODFL",
+   "name": "Old Dominion",
+   "sector": "Industrials",
+   "file": "ODFL.jpg",
+   "ext": "jpg",
+   "bytes": 18419,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "OKE",
+   "name": "Oneok",
+   "sector": "Energy",
+   "file": "OKE.jpg",
+   "ext": "jpg",
+   "bytes": 13853,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "OKTA",
+   "name": "Okta, Inc.",
+   "sector": "Information Technology",
+   "file": "OKTA.jpg",
+   "ext": "jpg",
+   "bytes": 849,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "OMC",
+   "name": "Omnicom Group",
+   "sector": "Communication Services",
+   "file": "OMC.jpg",
+   "ext": "jpg",
+   "bytes": 3792,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ON",
+   "name": "ON Semiconductor",
+   "sector": "Information Technology",
+   "file": "ON.jpg",
+   "ext": "jpg",
+   "bytes": 5815,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle Corporation",
+   "sector": "Information Technology",
+   "file": "ORCL.jpg",
+   "ext": "jpg",
+   "bytes": 6613,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ORLY",
+   "name": "O'Reilly Automotive",
+   "sector": "Consumer Discretionary",
+   "file": "ORLY.jpg",
+   "ext": "jpg",
+   "bytes": 13487,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "OTIS",
+   "name": "Otis Worldwide",
+   "sector": "Industrials",
+   "file": "OTIS.jpg",
+   "ext": "jpg",
+   "bytes": 7366,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "OXY",
+   "name": "Occidental Petroleum",
+   "sector": "Energy",
+   "file": "OXY.jpg",
+   "ext": "jpg",
+   "bytes": 10242,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "P",
+   "name": "Everpure",
+   "sector": "Information Technology",
+   "file": "P.jpg",
+   "ext": "jpg",
+   "bytes": 9649,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "sector": "Information Technology",
+   "file": "PANW.jpg",
+   "ext": "jpg",
+   "bytes": 10917,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PAYX",
+   "name": "Paychex",
+   "sector": "Industrials",
+   "file": "PAYX.jpg",
+   "ext": "jpg",
+   "bytes": 6261,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PCAR",
+   "name": "Paccar",
+   "sector": "Industrials",
+   "file": "PCAR.jpg",
+   "ext": "jpg",
+   "bytes": 5545,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PCG",
+   "name": "PG&E Corporation",
+   "sector": "Utilities",
+   "file": "PCG.jpg",
+   "ext": "jpg",
+   "bytes": 10366,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PEG",
+   "name": "Public Service Enterprise Group",
+   "sector": "Utilities",
+   "file": "PEG.jpg",
+   "ext": "jpg",
+   "bytes": 20352,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PEP",
+   "name": "PepsiCo",
+   "sector": "Consumer Staples",
+   "file": "PEP.jpg",
+   "ext": "jpg",
+   "bytes": 8915,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PFE",
+   "name": "Pfizer",
+   "sector": "Health Care",
+   "file": "PFE.jpg",
+   "ext": "jpg",
+   "bytes": 6036,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PFG",
+   "name": "Principal Financial Group",
+   "sector": "Financials",
+   "file": "PFG.jpg",
+   "ext": "jpg",
+   "bytes": 8591,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PG",
+   "name": "Procter & Gamble",
+   "sector": "Consumer Staples",
+   "file": "PG.jpg",
+   "ext": "jpg",
+   "bytes": 15603,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PGR",
+   "name": "Progressive Corporation",
+   "sector": "Financials",
+   "file": "PGR.jpg",
+   "ext": "jpg",
+   "bytes": 5039,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PH",
+   "name": "Parker Hannifin",
+   "sector": "Industrials",
+   "file": "PH.jpg",
+   "ext": "jpg",
+   "bytes": 6051,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PHM",
+   "name": "PulteGroup",
+   "sector": "Consumer Discretionary",
+   "file": "PHM.jpg",
+   "ext": "jpg",
+   "bytes": 12490,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PKG",
+   "name": "Packaging Corporation of America",
+   "sector": "Materials",
+   "file": "PKG.jpg",
+   "ext": "jpg",
+   "bytes": 8550,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PLD",
+   "name": "Prologis",
+   "sector": "Real Estate",
+   "file": "PLD.jpg",
+   "ext": "jpg",
+   "bytes": 9291,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PLTR",
+   "name": "Palantir Technologies",
+   "sector": "Information Technology",
+   "file": "PLTR.jpg",
+   "ext": "jpg",
+   "bytes": 9656,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PM",
+   "name": "Philip Morris International",
+   "sector": "Consumer Staples",
+   "file": "PM.jpg",
+   "ext": "jpg",
+   "bytes": 20073,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PNC",
+   "name": "PNC Financial Services",
+   "sector": "Financials",
+   "file": "PNC.jpg",
+   "ext": "jpg",
+   "bytes": 5787,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "sector": "Industrials",
+   "file": "PNR.jpg",
+   "ext": "jpg",
+   "bytes": 5509,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PNW",
+   "name": "Pinnacle West Capital",
+   "sector": "Utilities",
+   "file": "PNW.jpg",
+   "ext": "jpg",
+   "bytes": 6019,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PODD",
+   "name": "Insulet Corporation",
+   "sector": "Health Care",
+   "file": "PODD.jpg",
+   "ext": "jpg",
+   "bytes": 2743,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PPG",
+   "name": "PPG Industries",
+   "sector": "Materials",
+   "file": "PPG.jpg",
+   "ext": "jpg",
+   "bytes": 10666,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PPL",
+   "name": "PPL Corporation",
+   "sector": "Utilities",
+   "file": "PPL.jpg",
+   "ext": "jpg",
+   "bytes": 7990,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PRU",
+   "name": "Prudential Financial",
+   "sector": "Financials",
+   "file": "PRU.jpg",
+   "ext": "jpg",
+   "bytes": 17807,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PSA",
+   "name": "Public Storage",
+   "sector": "Real Estate",
+   "file": "PSA.jpg",
+   "ext": "jpg",
+   "bytes": 10323,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PSX",
+   "name": "Phillips 66",
+   "sector": "Energy",
+   "file": "PSX.jpg",
+   "ext": "jpg",
+   "bytes": 12279,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PTC",
+   "name": "PTC Inc.",
+   "sector": "Information Technology",
+   "file": "PTC.jpg",
+   "ext": "jpg",
+   "bytes": 10362,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PWR",
+   "name": "Quanta Services",
+   "sector": "Industrials",
+   "file": "PWR.jpg",
+   "ext": "jpg",
+   "bytes": 6539,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "PYPL",
+   "name": "PayPal",
+   "sector": "Financials",
+   "file": "PYPL.jpg",
+   "ext": "jpg",
+   "bytes": 5911,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "Q",
+   "name": "Qnity Electronics",
+   "sector": "Information Technology",
+   "file": "Q.jpg",
+   "ext": "jpg",
+   "bytes": 6342,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "QCOM",
+   "name": "Qualcomm",
+   "sector": "Information Technology",
+   "file": "QCOM.jpg",
+   "ext": "jpg",
+   "bytes": 7502,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "RCL",
+   "name": "Royal Caribbean Group",
+   "sector": "Consumer Discretionary",
+   "file": "RCL.jpg",
+   "ext": "jpg",
+   "bytes": 17458,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "RDDT",
+   "name": "Reddit",
+   "sector": "Communication Services",
+   "file": "RDDT.jpg",
+   "ext": "jpg",
+   "bytes": 10774,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "REG",
+   "name": "Regency Centers",
+   "sector": "Real Estate",
+   "file": "REG.jpg",
+   "ext": "jpg",
+   "bytes": 6397,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "REGN",
+   "name": "Regeneron Pharmaceuticals",
+   "sector": "Health Care",
+   "file": "REGN.jpg",
+   "ext": "jpg",
+   "bytes": 7406,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "RF",
+   "name": "Regions Financial Corporation",
+   "sector": "Financials",
+   "file": "RF.jpg",
+   "ext": "jpg",
+   "bytes": 5264,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "RJF",
+   "name": "Raymond James Financial",
+   "sector": "Financials",
+   "file": "RJF.jpg",
+   "ext": "jpg",
+   "bytes": 7462,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "RKT",
+   "name": "Rocket Companies",
+   "sector": "Financials",
+   "file": "RKT.jpg",
+   "ext": "jpg",
+   "bytes": 8342,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "RL",
+   "name": "Ralph Lauren Corporation",
+   "sector": "Consumer Discretionary",
+   "file": "RL.jpg",
+   "ext": "jpg",
+   "bytes": 7681,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "RMD",
+   "name": "ResMed",
+   "sector": "Health Care",
+   "file": "RMD.jpg",
+   "ext": "jpg",
+   "bytes": 8020,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ROK",
+   "name": "Rockwell Automation",
+   "sector": "Industrials",
+   "file": "ROK.jpg",
+   "ext": "jpg",
+   "bytes": 14463,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ROL",
+   "name": "Rollins, Inc.",
+   "sector": "Industrials",
+   "file": "ROL.jpg",
+   "ext": "jpg",
+   "bytes": 9081,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ROP",
+   "name": "Roper Technologies",
+   "sector": "Information Technology",
+   "file": "ROP.jpg",
+   "ext": "jpg",
+   "bytes": 9955,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ROST",
+   "name": "Ross Stores",
+   "sector": "Consumer Discretionary",
+   "file": "ROST.jpg",
+   "ext": "jpg",
+   "bytes": 6447,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "RSG",
+   "name": "Republic Services",
+   "sector": "Industrials",
+   "file": "RSG.jpg",
+   "ext": "jpg",
+   "bytes": 16379,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "RTX",
+   "name": "RTX Corporation",
+   "sector": "Industrials",
+   "file": "RTX.jpg",
+   "ext": "jpg",
+   "bytes": 13602,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "RVTY",
+   "name": "Revvity",
+   "sector": "Health Care",
+   "file": "RVTY.jpg",
+   "ext": "jpg",
+   "bytes": 6717,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SBAC",
+   "name": "SBA Communications",
+   "sector": "Real Estate",
+   "file": "SBAC.jpg",
+   "ext": "jpg",
+   "bytes": 8159,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SBUX",
+   "name": "Starbucks",
+   "sector": "Consumer Discretionary",
+   "file": "SBUX.jpg",
+   "ext": "jpg",
+   "bytes": 19991,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SCHW",
+   "name": "Charles Schwab Corporation",
+   "sector": "Financials",
+   "file": "SCHW.jpg",
+   "ext": "jpg",
+   "bytes": 10392,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SHW",
+   "name": "Sherwin-Williams",
+   "sector": "Materials",
+   "file": "SHW.jpg",
+   "ext": "jpg",
+   "bytes": 13867,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SJM",
+   "name": "J.M. Smucker Company (The)",
+   "sector": "Consumer Staples",
+   "file": "SJM.jpg",
+   "ext": "jpg",
+   "bytes": 9765,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SKYD",
+   "name": "Skydance",
+   "sector": "Communication Services",
+   "file": "SKYD.jpg",
+   "ext": "jpg",
+   "bytes": 5688,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SLB",
+   "name": "Schlumberger",
+   "sector": "Energy",
+   "file": "SLB.jpg",
+   "ext": "jpg",
+   "bytes": 8571,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SMCI",
+   "name": "Supermicro",
+   "sector": "Information Technology",
+   "file": "SMCI.jpg",
+   "ext": "jpg",
+   "bytes": 9629,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SN",
+   "name": "SharkNinja",
+   "sector": "Consumer Discretionary",
+   "file": "SN.jpg",
+   "ext": "jpg",
+   "bytes": 8836,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SNA",
+   "name": "Snap-on",
+   "sector": "Industrials",
+   "file": "SNA.jpg",
+   "ext": "jpg",
+   "bytes": 8964,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "sector": "Information Technology",
+   "file": "SNDK.jpg",
+   "ext": "jpg",
+   "bytes": 5004,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SNPS",
+   "name": "Synopsys",
+   "sector": "Information Technology",
+   "file": "SNPS.jpg",
+   "ext": "jpg",
+   "bytes": 6267,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SO",
+   "name": "Southern Company",
+   "sector": "Utilities",
+   "file": "SO.jpg",
+   "ext": "jpg",
+   "bytes": 8776,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SOLV",
+   "name": "Solventum",
+   "sector": "Health Care",
+   "file": "SOLV.jpg",
+   "ext": "jpg",
+   "bytes": 9668,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SPG",
+   "name": "Simon Property Group",
+   "sector": "Real Estate",
+   "file": "SPG.jpg",
+   "ext": "jpg",
+   "bytes": 5224,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SPGI",
+   "name": "S&P Global",
+   "sector": "Financials",
+   "file": "SPGI.jpg",
+   "ext": "jpg",
+   "bytes": 7693,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SRE",
+   "name": "Sempra",
+   "sector": "Utilities",
+   "file": "SRE.jpg",
+   "ext": "jpg",
+   "bytes": 14433,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "STE",
+   "name": "Steris",
+   "sector": "Health Care",
+   "file": "STE.jpg",
+   "ext": "jpg",
+   "bytes": 6554,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "STLD",
+   "name": "Steel Dynamics",
+   "sector": "Materials",
+   "file": "STLD.jpg",
+   "ext": "jpg",
+   "bytes": 9537,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "STT",
+   "name": "State Street Corporation",
+   "sector": "Financials",
+   "file": "STT.jpg",
+   "ext": "jpg",
+   "bytes": 8584,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "STX",
+   "name": "Seagate Technology",
+   "sector": "Information Technology",
+   "file": "STX.jpg",
+   "ext": "jpg",
+   "bytes": 12818,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "STZ",
+   "name": "Constellation Brands",
+   "sector": "Consumer Staples",
+   "file": "STZ.jpg",
+   "ext": "jpg",
+   "bytes": 9737,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SW",
+   "name": "Smurfit Westrock",
+   "sector": "Materials",
+   "file": "SW.jpg",
+   "ext": "jpg",
+   "bytes": 5171,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SWK",
+   "name": "Stanley Black & Decker",
+   "sector": "Industrials",
+   "file": "SWK.jpg",
+   "ext": "jpg",
+   "bytes": 18381,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SWKS",
+   "name": "Skyworks Solutions",
+   "sector": "Information Technology",
+   "file": "SWKS.jpg",
+   "ext": "jpg",
+   "bytes": 9316,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SYF",
+   "name": "Synchrony Financial",
+   "sector": "Financials",
+   "file": "SYF.jpg",
+   "ext": "jpg",
+   "bytes": 3639,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SYK",
+   "name": "Stryker Corporation",
+   "sector": "Health Care",
+   "file": "SYK.jpg",
+   "ext": "jpg",
+   "bytes": 14637,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "SYY",
+   "name": "Sysco",
+   "sector": "Consumer Staples",
+   "file": "SYY.jpg",
+   "ext": "jpg",
+   "bytes": 6141,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "T",
+   "name": "AT&T",
+   "sector": "Communication Services",
+   "file": "T.jpg",
+   "ext": "jpg",
+   "bytes": 12898,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TDG",
+   "name": "TransDigm Group",
+   "sector": "Industrials",
+   "file": "TDG.jpg",
+   "ext": "jpg",
+   "bytes": 5521,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TDY",
+   "name": "Teledyne Technologies",
+   "sector": "Information Technology",
+   "file": "TDY.jpg",
+   "ext": "jpg",
+   "bytes": 5965,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TEL",
+   "name": "TE Connectivity",
+   "sector": "Information Technology",
+   "file": "TEL.jpg",
+   "ext": "jpg",
+   "bytes": 9797,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TER",
+   "name": "Teradyne",
+   "sector": "Information Technology",
+   "file": "TER.jpg",
+   "ext": "jpg",
+   "bytes": 8442,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TFC",
+   "name": "Truist Financial",
+   "sector": "Financials",
+   "file": "TFC.jpg",
+   "ext": "jpg",
+   "bytes": 5512,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TGT",
+   "name": "Target Corporation",
+   "sector": "Consumer Staples",
+   "file": "TGT.jpg",
+   "ext": "jpg",
+   "bytes": 14432,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TJX",
+   "name": "TJX Companies",
+   "sector": "Consumer Discretionary",
+   "file": "TJX.jpg",
+   "ext": "jpg",
+   "bytes": 7835,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TKO",
+   "name": "TKO Group Holdings",
+   "sector": "Communication Services",
+   "file": "TKO.jpg",
+   "ext": "jpg",
+   "bytes": 6090,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TMO",
+   "name": "Thermo Fisher Scientific",
+   "sector": "Health Care",
+   "file": "TMO.jpg",
+   "ext": "jpg",
+   "bytes": 5257,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TMUS",
+   "name": "T-Mobile US",
+   "sector": "Communication Services",
+   "file": "TMUS.jpg",
+   "ext": "jpg",
+   "bytes": 6182,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TPL",
+   "name": "Texas Pacific Land Corporation",
+   "sector": "Energy",
+   "file": "TPL.jpg",
+   "ext": "jpg",
+   "bytes": 17235,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TPR",
+   "name": "Tapestry, Inc.",
+   "sector": "Consumer Discretionary",
+   "file": "TPR.jpg",
+   "ext": "jpg",
+   "bytes": 5975,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TRGP",
+   "name": "Targa Resources",
+   "sector": "Energy",
+   "file": "TRGP.jpg",
+   "ext": "jpg",
+   "bytes": 11385,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TRMB",
+   "name": "Trimble Inc.",
+   "sector": "Information Technology",
+   "file": "TRMB.jpg",
+   "ext": "jpg",
+   "bytes": 10911,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TROW",
+   "name": "T. Rowe Price",
+   "sector": "Financials",
+   "file": "TROW.jpg",
+   "ext": "jpg",
+   "bytes": 13264,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TRV",
+   "name": "Travelers Companies (The)",
+   "sector": "Financials",
+   "file": "TRV.jpg",
+   "ext": "jpg",
+   "bytes": 7115,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TSCO",
+   "name": "Tractor Supply",
+   "sector": "Consumer Discretionary",
+   "file": "TSCO.jpg",
+   "ext": "jpg",
+   "bytes": 10815,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "sector": "Consumer Discretionary",
+   "file": "TSLA.jpg",
+   "ext": "jpg",
+   "bytes": 5500,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TSN",
+   "name": "Tyson Foods",
+   "sector": "Consumer Staples",
+   "file": "TSN.jpg",
+   "ext": "jpg",
+   "bytes": 10839,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TT",
+   "name": "Trane Technologies",
+   "sector": "Industrials",
+   "file": "TT.jpg",
+   "ext": "jpg",
+   "bytes": 9243,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TTWO",
+   "name": "Take-Two Interactive",
+   "sector": "Communication Services",
+   "file": "TTWO.jpg",
+   "ext": "jpg",
+   "bytes": 6119,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TWLO",
+   "name": "Twilio",
+   "sector": "Information Technology",
+   "file": "TWLO.jpg",
+   "ext": "jpg",
+   "bytes": 15556,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TXN",
+   "name": "Texas Instruments",
+   "sector": "Information Technology",
+   "file": "TXN.jpg",
+   "ext": "jpg",
+   "bytes": 10488,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TXT",
+   "name": "Textron",
+   "sector": "Industrials",
+   "file": "TXT.jpg",
+   "ext": "jpg",
+   "bytes": 15228,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "TYL",
+   "name": "Tyler Technologies",
+   "sector": "Information Technology",
+   "file": "TYL.jpg",
+   "ext": "jpg",
+   "bytes": 10487,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "UAL",
+   "name": "United Airlines Holdings",
+   "sector": "Industrials",
+   "file": "UAL.jpg",
+   "ext": "jpg",
+   "bytes": 18944,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "UBER",
+   "name": "Uber",
+   "sector": "Industrials",
+   "file": "UBER.jpg",
+   "ext": "jpg",
+   "bytes": 4390,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "UDR",
+   "name": "UDR, Inc.",
+   "sector": "Real Estate",
+   "file": "UDR.jpg",
+   "ext": "jpg",
+   "bytes": 11209,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "UHS",
+   "name": "Universal Health Services",
+   "sector": "Health Care",
+   "file": "UHS.jpg",
+   "ext": "jpg",
+   "bytes": 10910,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ULTA",
+   "name": "Ulta Beauty",
+   "sector": "Consumer Discretionary",
+   "file": "ULTA.jpg",
+   "ext": "jpg",
+   "bytes": 8040,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "UNH",
+   "name": "UnitedHealth Group",
+   "sector": "Health Care",
+   "file": "UNH.jpg",
+   "ext": "jpg",
+   "bytes": 5830,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "UNP",
+   "name": "Union Pacific Corporation",
+   "sector": "Industrials",
+   "file": "UNP.jpg",
+   "ext": "jpg",
+   "bytes": 11402,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "UPS",
+   "name": "United Parcel Service",
+   "sector": "Industrials",
+   "file": "UPS.jpg",
+   "ext": "jpg",
+   "bytes": 13322,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "URI",
+   "name": "United Rentals",
+   "sector": "Industrials",
+   "file": "URI.jpg",
+   "ext": "jpg",
+   "bytes": 5368,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "USB",
+   "name": "U.S. Bancorp",
+   "sector": "Financials",
+   "file": "USB.jpg",
+   "ext": "jpg",
+   "bytes": 7238,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "V",
+   "name": "Visa Inc.",
+   "sector": "Financials",
+   "file": "V.jpg",
+   "ext": "jpg",
+   "bytes": 6169,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "VEEV",
+   "name": "Veeva Systems",
+   "sector": "Health Care",
+   "file": "VEEV.jpg",
+   "ext": "jpg",
+   "bytes": 7268,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "VICI",
+   "name": "Vici Properties",
+   "sector": "Real Estate",
+   "file": "VICI.jpg",
+   "ext": "jpg",
+   "bytes": 4366,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "VLO",
+   "name": "Valero Energy",
+   "sector": "Energy",
+   "file": "VLO.jpg",
+   "ext": "jpg",
+   "bytes": 12765,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "sector": "Industrials",
+   "file": "VLTO.jpg",
+   "ext": "jpg",
+   "bytes": 6009,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "VMC",
+   "name": "Vulcan Materials Company",
+   "sector": "Materials",
+   "file": "VMC.jpg",
+   "ext": "jpg",
+   "bytes": 10243,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "VMRK",
+   "name": "Vivmark Residential",
+   "sector": "Real Estate",
+   "file": "VMRK.jpg",
+   "ext": "jpg",
+   "bytes": 849,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "VRSK",
+   "name": "Verisk Analytics",
+   "sector": "Industrials",
+   "file": "VRSK.jpg",
+   "ext": "jpg",
+   "bytes": 13607,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "VRSN",
+   "name": "Verisign",
+   "sector": "Information Technology",
+   "file": "VRSN.jpg",
+   "ext": "jpg",
+   "bytes": 10480,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "VRT",
+   "name": "Vertiv",
+   "sector": "Industrials",
+   "file": "VRT.jpg",
+   "ext": "jpg",
+   "bytes": 4889,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "VRTX",
+   "name": "Vertex Pharmaceuticals",
+   "sector": "Health Care",
+   "file": "VRTX.jpg",
+   "ext": "jpg",
+   "bytes": 14902,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "VST",
+   "name": "Vistra Corp",
+   "sector": "Utilities",
+   "file": "VST.jpg",
+   "ext": "jpg",
+   "bytes": 8438,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "VTR",
+   "name": "Ventas",
+   "sector": "Real Estate",
+   "file": "VTR.jpg",
+   "ext": "jpg",
+   "bytes": 4887,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "VTRS",
+   "name": "Viatris",
+   "sector": "Health Care",
+   "file": "VTRS.jpg",
+   "ext": "jpg",
+   "bytes": 18310,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "VYLR",
+   "name": "Vylor",
+   "sector": "Consumer Staples",
+   "status": "not_found"
+  },
+  {
+   "ticker": "VZ",
+   "name": "Verizon",
+   "sector": "Communication Services",
+   "file": "VZ.jpg",
+   "ext": "jpg",
+   "bytes": 5775,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WAB",
+   "name": "Wabtec",
+   "sector": "Industrials",
+   "file": "WAB.jpg",
+   "ext": "jpg",
+   "bytes": 14297,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WAT",
+   "name": "Waters Corporation",
+   "sector": "Health Care",
+   "file": "WAT.jpg",
+   "ext": "jpg",
+   "bytes": 7680,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WDAY",
+   "name": "Workday, Inc.",
+   "sector": "Information Technology",
+   "file": "WDAY.jpg",
+   "ext": "jpg",
+   "bytes": 9792,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WDC",
+   "name": "Western Digital",
+   "sector": "Information Technology",
+   "file": "WDC.jpg",
+   "ext": "jpg",
+   "bytes": 5782,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WEC",
+   "name": "WEC Energy Group",
+   "sector": "Utilities",
+   "file": "WEC.jpg",
+   "ext": "jpg",
+   "bytes": 7091,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WELL",
+   "name": "Welltower",
+   "sector": "Real Estate",
+   "file": "WELL.jpg",
+   "ext": "jpg",
+   "bytes": 4888,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WFC",
+   "name": "Wells Fargo",
+   "sector": "Financials",
+   "file": "WFC.jpg",
+   "ext": "jpg",
+   "bytes": 6949,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WM",
+   "name": "Waste Management",
+   "sector": "Industrials",
+   "file": "WM.jpg",
+   "ext": "jpg",
+   "bytes": 5632,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WMB",
+   "name": "Williams Companies",
+   "sector": "Energy",
+   "file": "WMB.jpg",
+   "ext": "jpg",
+   "bytes": 6810,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WMT",
+   "name": "Walmart",
+   "sector": "Consumer Staples",
+   "file": "WMT.jpg",
+   "ext": "jpg",
+   "bytes": 9951,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WRB",
+   "name": "W. R. Berkley Corporation",
+   "sector": "Financials",
+   "file": "WRB.jpg",
+   "ext": "jpg",
+   "bytes": 7555,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WSM",
+   "name": "Williams-Sonoma, Inc.",
+   "sector": "Consumer Discretionary",
+   "file": "WSM.jpg",
+   "ext": "jpg",
+   "bytes": 6359,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WST",
+   "name": "West Pharmaceutical Services",
+   "sector": "Health Care",
+   "file": "WST.jpg",
+   "ext": "jpg",
+   "bytes": 10577,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WTW",
+   "name": "Willis Towers Watson",
+   "sector": "Financials",
+   "file": "WTW.jpg",
+   "ext": "jpg",
+   "bytes": 6152,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WY",
+   "name": "Weyerhaeuser",
+   "sector": "Real Estate",
+   "file": "WY.jpg",
+   "ext": "jpg",
+   "bytes": 7979,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "WYNN",
+   "name": "Wynn Resorts",
+   "sector": "Consumer Discretionary",
+   "file": "WYNN.jpg",
+   "ext": "jpg",
+   "bytes": 15681,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "XEL",
+   "name": "Xcel Energy",
+   "sector": "Utilities",
+   "file": "XEL.jpg",
+   "ext": "jpg",
+   "bytes": 13263,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "XOM",
+   "name": "ExxonMobil",
+   "sector": "Energy",
+   "file": "XOM.jpg",
+   "ext": "jpg",
+   "bytes": 6283,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "XYL",
+   "name": "Xylem Inc.",
+   "sector": "Industrials",
+   "file": "XYL.jpg",
+   "ext": "jpg",
+   "bytes": 7545,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "XYZ",
+   "name": "Block, Inc.",
+   "sector": "Financials",
+   "file": "XYZ.jpg",
+   "ext": "jpg",
+   "bytes": 8094,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "YUM",
+   "name": "Yum! Brands",
+   "sector": "Consumer Discretionary",
+   "file": "YUM.jpg",
+   "ext": "jpg",
+   "bytes": 12943,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ZBH",
+   "name": "Zimmer Biomet",
+   "sector": "Health Care",
+   "file": "ZBH.jpg",
+   "ext": "jpg",
+   "bytes": 13947,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ZBRA",
+   "name": "Zebra Technologies",
+   "sector": "Information Technology",
+   "file": "ZBRA.jpg",
+   "ext": "jpg",
+   "bytes": 4790,
+   "status": "downloaded"
+  },
+  {
+   "ticker": "ZTS",
+   "name": "Zoetis",
+   "sector": "Health Care",
+   "file": "ZTS.jpg",
+   "ext": "jpg",
+   "bytes": 5735,
+   "status": "downloaded"
+  }
+ ]
+}

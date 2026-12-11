@@ -7,6 +7,7 @@
 - Do NOT ask the advisor to type or upload their own name, title, phone, or photo. Ask for their email only, then fill everything from the roster.
 - If there is no match, stop and say so. Never invent advisor names, credentials, contact details, or headshots.
 - If the design system is not attached or the roster can't be read, tell the user to attach "Farther Design + Images + Advisor Data" instead of improvising.
+- **How to brand an advisor** (exact rendering rules — name, designations, title, contact, headshot, and the "Your Farther advisor" block) live in `guidelines/advisor-branding/ADVISOR-BRANDING.md` (+ `advisor-branding.json`). That is the single source of truth; this header and `data/README.md` describe the roster, not the rendering.
 
 # Farther logo (hard rule)
 

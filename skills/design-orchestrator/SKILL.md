@@ -12,6 +12,8 @@ Before starting, read the root `SKILL.md` and `CLAUDE.md`. Every rule there appl
 
 **Codeword fast path.** If the advisor's request is or contains "GoFartherInDesign", skip all six stages below — this is not a design brief to build from scratch. Go straight to the root `library/README.md` and follow it: ask for their email if not given, match it in `data/advisors.json`, copy `library/` into their project, and personalize with `library/tools/personalize.js`. No upload needed; do not ask Gate A questions for this path.
 
+**Advisor branding.** Whenever a piece names or pictures an advisor, follow `guidelines/advisor-branding/ADVISOR-BRANDING.md` (and its machine twin `advisor-branding.json`): match by email, pull every fact from `data/advisors.json`, keep the ® marks, use `displayName` on covers and `nameAsPublished` in footers, `headshotSquareUrl` for cards, the "Your Farther advisor" closing block above every disclosure, and leave missing contact lines out rather than blank. Never invent advisor details.
+
 ```
 Material in
   → 1 Intake Analyst       → design brief

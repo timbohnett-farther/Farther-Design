@@ -55,6 +55,8 @@ Never use Garamond or Avenir on-screen — those are the internal "house" fonts,
 
 All advisor headshots and contact information are sourced from the roster vendored in this design system: `data/advisors.json` / `data/advisors.csv` (every active Farther advisor), refreshed nightly by `.github/workflows/refresh-advisors.yml` from the Sanity CMS behind farther.com. Read `data/advisors.json` (`advisors` array; field guide `data/README.md`) whenever a flow below says `data/advisors.json`. When a design names or pictures an advisor, pull `displayName`, `designations` (keep the ® marks), `title`, `city`/`state`, `phoneDisplay`, and `headshotSquareUrl` from it. Never invent advisor names or credentials.
 
+**How to brand an advisor** (single source of truth): `guidelines/advisor-branding/ADVISOR-BRANDING.md` + machine twin `advisor-branding.json`. Match by email, `displayName` on covers and `nameAsPublished` in footers, `headshotSquareUrl` for cards/`headshotJpgUrl` for print, the "Your Farther advisor" closing block (" `guidelines/client-report/advisor-closing.html`") above every disclosure, and omit blank contact lines.
+
 ## Components — what to reach for
 
 - **Buttons:** primary = Steel 700 pill, secondary = charcoal outline, ghost = text + hover wash. Pill shape always.
@@ -77,6 +79,9 @@ Visionary not idealistic · precise not cold · candid not combative · accessib
 - `assets/icons/` — brand F-symbol SVG variants (decorative only)
 - `assets/waves/` — six "Waves of Wealth" tonal background panels
 - Finance/diagram icons → load `assets/icons/farther-icons.js` and write `<span data-farther-icon="bank" style="color:#B68A4C;width:40px;height:40px"></span>` (or `FartherIcons.svg(name,{size,color})`). There are 30 icons (names in `preview/icons-farther.html`), and they're the default for callouts, stat tiles, icon lists and section markers in reports, decks and one-pagers (patterns: `preview/icons-callouts.html`). Raw SVGs live in `assets/icons/diagrams/`.
+- **62 more financial icons** (`commodity-*`, `money-*`, `trade-*`) → load `assets/icons/farther-icons-financial.js` after `farther-icons.js`; names are in `assets/icons/financial-icons.json`. Same 50×50 / currentColor / Bronze-or-Steel treatment. Reach for `money-*` on fees, cash-flow and banking pages, `commodity-*` on portfolios that name commodities, `trade-*` on shipping/logistics.
+- **Country flags** → `assets/flags/{style}/{CODE}.png` (239 countries, flat + shiny); map code → name via `assets/flags/manifest.json`, or call the `get_country_flag` / `search_countries` MCP tools. Live hotlink: `flagsapi.com/{code}/{style}/{size}.png`.
+- **Company logos** → `assets/company-logos/{TICKER}.{ext}` with `assets/company-logos/manifest.json` mapping ticker → company name, GICS sector, logo URL and file; live lookups via the `get_brand_by_ticker` / `get_brand_by_domain` MCP tools.
 - Small UI icons (≤24px) or concepts not in that set → Lucide at stroke-width 1.5, rounded caps.
 - `assets/chart-samples/` — reference renders from the guidelines
 - `assets/charts/sankey.js` — Sankey flow diagram (`FartherSankey.mount(el, {nodes, links})`) for income, estate and asset-distribution flows. Color conventions: sources Steel, taxes Pomegranate, spending Clay, savings Aqua, giving Bronze, heirs/trusts Granite and Sky. See `preview/chart-sankey-*.html`.

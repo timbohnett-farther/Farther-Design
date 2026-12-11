@@ -1,6 +1,10 @@
 // Fill every [data-advisor-slot] with one advisor's roster record.
 //   eval(await readFile(PATH_TO('library/tools/personalize.js')));
 //   html = personalize(html, advisor)   // advisor = one record from data/advisors.json
+//
+// Rendering rules (which field maps where, ® marks, headshot sizes, the
+// "Your Farther advisor" closing block) are the single source of truth in
+// guidelines/advisor-branding/ADVISOR-BRANDING.md + advisor-branding.json.
 function personalize(html, A) {
   const esc = t => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const set = (h, k, v) => h.replace(new RegExp('(<[^>]*data-advisor="' + k + '"[^>]*>)[^<]*(</)', 'g'), (m, a, b) => a + esc(v) + b);
