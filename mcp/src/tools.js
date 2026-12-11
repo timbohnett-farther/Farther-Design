@@ -5,6 +5,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import * as z from "zod";
 import * as ds from "./ds.js";
 import { getBrandByDomain, getBrandByTicker } from "./logos.js";
+import { getCountryFlag, searchCountries } from "./flags.js";
 
 const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true };
 
@@ -212,6 +213,42 @@ export function buildServer(config = {}) {
     },
     async (args) => {
       const r = await getBrandByTicker(args.symbol, config.logoDevSecretKey);
+      return { content: [{ type: "text", text: JSON.stringify(r) }] };
+    }
+  );
+
+  // ----- Country flags (FlagsAPI) -----
+  server.registerTool(
+    "get_country_flag",
+    {
+      title: "Country flag",
+      description: "Build a country flag image URL via FlagsAPI (https://flagsapi.com/{code}/{style}/{size}.png). No API key needed. Use for any report or deck that references a country. Style 'flat' or 'shiny'; sizes 16/24/32/48/64 px.",
+      inputSchema: {
+        code: z.string().min(2).max(2).describe("ISO 3166-1 alpha-2 country code, e.g. 'US', 'GB', 'BE'."),
+        style: z.enum(["flat", "shiny"]).optional().describe("Flag style. Default 'flat'."),
+        size: z.number().int().refine((n) => [16, 24, 32, 48, 64].includes(n)).optional().describe("Width in px (16/24/32/48/64). Default 64."),
+        verify: z.boolean().optional().describe("HEAD-check the URL and report whether the flag image actually resolves (default false)."),
+      },
+      annotations: READ_ONLY,
+    },
+    async (args) => {
+      const r = await getCountryFlag({ code: args.code, style: args.style, size: args.size, verify: args.verify });
+      return { content: [{ type: "text", text: JSON.stringify(r) }] };
+    }
+  );
+
+  server.registerTool(
+    "search_countries",
+    {
+      title: "Search countries",
+      description: "Search the country-code lookup table by name (or code) to find the ISO 3166-1 alpha-2 code for a country, region or territory that FlagsAPI serves.",
+      inputSchema: {
+        query: z.string().min(1).max(60).optional().describe("Country name fragment or a 2-letter code, e.g. 'united', 'kingdom', 'GB'."),
+      },
+      annotations: READ_ONLY,
+    },
+    async (args) => {
+      const r = searchCountries(args.query || "");
       return { content: [{ type: "text", text: JSON.stringify(r) }] };
     }
   );

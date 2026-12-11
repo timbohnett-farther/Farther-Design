@@ -47,6 +47,8 @@ stateless, so no session is kept between calls.
 | `read_design_file` | Read a bound, text-only file by path (build rules, routing.json, etc.). |
 | `get_brand_by_domain` | Company brand profile (name, description, colors, socials, logo/brandmark URLs) by website domain. |
 | `get_brand_by_ticker` | Company brand profile by stock/ETF ticker or ISIN. |
+| `get_country_flag` | Country flag image URL (FlagsAPI) by ISO-3166-1 alpha-2 code, with style/size options. |
+| `search_countries` | Look up a country code by name. |
 
 ## Deploy (Railway)
 
