@@ -1,0 +1,1454 @@
+{
+ "v": 1,
+ "updated": "2026-10-21",
+ "kind": "farther-design-routing",
+ "purpose": "Turns what the advisor hands over (documents, data, a few words) into the right template, without the advisor naming one.",
+ "plain_names": {
+  "MonthlyClientReport": "monthly client report",
+  "QuarterlyClientReport": "quarterly client report",
+  "AnnualClientReport": "annual client report",
+  "ComprehensiveFinancialOverview": "comprehensive financial overview",
+  "ClientReviewTemplate": "client review package (report, appendix and your meeting brief)",
+  "ClientDecisionDeckTemplate": "decision deck for one household",
+  "DataReportTemplate": "one-page data report",
+  "EducationGuideTemplate": "four-page client education guide",
+  "GroupEducationDeckTemplate": "seminar or webinar deck",
+  "IPSTemplate": "Investment Policy Statement",
+  "TaxReturnAnalysisTemplate": "detailed tax return analysis",
+  "TaxReturnWorkingHouseholdTemplate": "detailed tax analysis for a working family or business owner",
+  "TaxLetterTemplate": "tax-season letter",
+  "TaxSnapshotTemplate": "one-page tax snapshot",
+  "BenefitsGuideTemplate": "employer benefits and equity guide",
+  "WhyFartherDeck": "Why Farther prospect deck",
+  "OnePagerTemplate": "one-page advisor reference",
+  "FactSheetTemplate": "fund or strategy fact sheet",
+  "TaxReportSingleFiler": "tax report (single filer)",
+  "TaxReportHeadOfHousehold": "tax report (head of household)",
+  "TaxReportFamily": "tax report (working family)",
+  "TaxReportBusinessOwner": "tax report (business owner)",
+  "TaxReportRetiree": "tax report (retirees)",
+  "TaxReportHighEarner": "tax report (high earners)",
+  "PropertyCasualtyReview": "property and casualty insurance review",
+  "InsuranceAgentQuestions": "questions for the insurance agent",
+  "PlanningBriefResponse": "written response to their planning brief",
+  "EstatePlanSummary": "estate plan summary",
+  "LifeAnnuityReview": "life insurance and annuity review",
+  "ClientLetterTemplate": "client letter",
+  "MeetingRecapTemplate": "meeting recap",
+  "RolloverAnalysis": "rollover analysis",
+  "InvestmentProposal": "investment proposal",
+  "RetirementIncomePlan": "retirement income plan",
+  "SocialSecurityMedicare": "Social Security and Medicare report",
+  "EquityCompPlan": "equity compensation plan",
+  "ConcentratedStockPlan": "concentrated stock plan",
+  "LifeTransitionGuide": "life transition guide",
+  "BusinessExitPlan": "business exit plan",
+  "PracticeDashboard": "practice dashboard (internal)",
+  "AdvisorTransitionPlan": "advisor transition plan (internal)",
+  "CharitableGivingPlan": "charitable giving plan",
+  "RothConversionPlan": "Roth conversion plan",
+  "LTCDisabilityReview": "long-term care and disability review",
+  "EducationFundingPlan": "education funding plan",
+  "CashFlowDebtPlan": "cash flow and debt strategy",
+  "RealEstatePortfolioReview": "real estate portfolio review",
+  "CrossBorderSummary": "cross-border planning summary",
+  "FamilyGovernancePack": "family governance pack",
+  "DiscoverySummary": "discovery summary (what we heard)",
+  "ClientBillingStatement": "advisory fee statement",
+  "ComplianceCalendar": "compliance calendar (internal)",
+  "InvestmentCommitteeMemo": "investment committee memo (internal)"
+ },
+ "materials": [
+  {
+   "id": "tax_return",
+   "label": "Filed tax return (Form 1040 and schedules)",
+   "cues_text": [
+    "Form 1040",
+    "U.S. Individual Income Tax Return",
+    "Adjusted gross income",
+    "Filing status",
+    "Schedule A",
+    "Schedule B",
+    "Schedule C",
+    "Schedule D",
+    "Schedule E",
+    "Form 8606",
+    "SSA-1099",
+    "Taxable income"
+   ],
+   "cues_file": [
+    "1040",
+    "tax return",
+    "TY20"
+   ],
+   "extract": [
+    "filing status",
+    "income lines",
+    "schedules present",
+    "deductions",
+    "credits",
+    "total tax",
+    "payments",
+    "ages if shown"
+   ],
+   "route": "decide:tax_persona",
+   "alt": {
+    "ask:one_page": "TaxSnapshotTemplate",
+    "ask:deep_analysis": "TaxReturnAnalysisTemplate",
+    "ask:letter": "TaxLetterTemplate"
+   },
+   "pairs": [
+    "TaxLetterTemplate (January to April)"
+   ]
+  },
+  {
+   "id": "tax_analysis_report",
+   "label": "Third-party tax analysis report (tax planning software output)",
+   "cues_text": [
+    "Key figures",
+    "Tax breakdown",
+    "Marginal tax brackets",
+    "Observations",
+    "Safe harbor",
+    "Net Investment Income Tax Summary"
+   ],
+   "cues_file": [
+    "Tax Report"
+   ],
+   "extract": [
+    "the same fields as a 1040; keep the observations as source notes only"
+   ],
+   "route": "decide:tax_persona",
+   "note": "Rebuild in the Farther tax report; never copy another firm's branding or wording."
+  },
+  {
+   "id": "pc_insurance",
+   "label": "Property and casualty policies or declarations pages",
+   "cues_text": [
+    "Declarations",
+    "Dwelling",
+    "Coverage A",
+    "Other structures",
+    "Loss of use",
+    "Personal liability",
+    "Bodily injury",
+    "Property damage",
+    "Uninsured motorist",
+    "Umbrella",
+    "Deductible",
+    "Policy period",
+    "HO-3",
+    "DP-3"
+   ],
+   "cues_file": [
+    "dec page",
+    "declarations",
+    "policy",
+    "P&C",
+    "insurance review"
+   ],
+   "extract": [
+    "carrier",
+    "premium",
+    "form",
+    "renewal date",
+    "limits",
+    "deductibles",
+    "endorsements",
+    "exclusions"
+   ],
+   "route": "PropertyCasualtyReview",
+   "pairs": [
+    "InsuranceAgentQuestions"
+   ]
+  },
+  {
+   "id": "life_annuity_policy",
+   "label": "Life insurance, annuity or long-term care contracts",
+   "cues_text": [
+    "Death benefit",
+    "Cash surrender value",
+    "In-force illustration",
+    "Annuitant",
+    "Surrender charge",
+    "Rider",
+    "Long-term care"
+   ],
+   "cues_file": [
+    "illustration",
+    "in-force",
+    "annuity statement",
+    "policy statement"
+   ],
+   "extract": [
+    "owner, insured, beneficiary",
+    "death benefit",
+    "premium",
+    "cash and surrender value",
+    "loans",
+    "current vs guaranteed projections",
+    "annuity contract value, income base, surrender schedule, fees"
+   ],
+   "route": "LifeAnnuityReview",
+   "note": "Pair with the insurance-annuity-review skill for the analysis."
+  },
+  {
+   "id": "statements_or_holdings",
+   "label": "Custodial statements, holdings export or a Farther Ontology pull",
+   "cues_text": [
+    "Statement period",
+    "Beginning value",
+    "Ending value",
+    "Account number ending",
+    "Holdings",
+    "Market value",
+    "Cost basis",
+    "Unrealized gain",
+    "Realized gain",
+    "Dividends and interest"
+   ],
+   "cues_file": [
+    "statement",
+    "holdings",
+    "positions",
+    "export",
+    ".csv",
+    ".xlsx"
+   ],
+   "extract": [
+    "period start and end",
+    "accounts and registrations",
+    "balances",
+    "positions",
+    "flows",
+    "fees"
+   ],
+   "route": "decide:cadence"
+  },
+  {
+   "id": "financial_plan",
+   "label": "Financial plan export (RightCapital, eMoney, MoneyGuide or similar)",
+   "cues_text": [
+    "Probability of success",
+    "Monte Carlo",
+    "Retirement projection",
+    "Goals",
+    "Net worth",
+    "Cash flow projection",
+    "Assumptions"
+   ],
+   "cues_file": [
+    "plan",
+    "RightCapital",
+    "eMoney",
+    "MoneyGuide"
+   ],
+   "route": "ComprehensiveFinancialOverview",
+   "alt": {
+    "ask:review_meeting": "ClientReviewTemplate",
+    "ask:decision": "ClientDecisionDeckTemplate"
+   }
+  },
+  {
+   "id": "planning_brief",
+   "label": "A household's planning brief, questionnaire or list of questions",
+   "cues_text": [
+    "our goals",
+    "we would like",
+    "I'd like",
+    "questions for you",
+    "what would you do",
+    "how would you",
+    "planning brief",
+    "questionnaire",
+    "intake"
+   ],
+   "structure": [
+    "first-person goals",
+    "numbered questions addressed to the advisor"
+   ],
+   "route": "PlanningBriefResponse",
+   "pairs": [
+    "WhyFartherDeck when it is a prospect first meeting"
+   ]
+  },
+  {
+   "id": "meeting_transcript",
+   "label": "Meeting transcript or notes",
+   "cues_text": [
+    "Speaker 1",
+    "Transcript",
+    "Action items",
+    "Next steps",
+    "Meeting notes"
+   ],
+   "cues_file": [
+    "transcript",
+    "Zoom",
+    "Jump",
+    "notes"
+   ],
+   "structure": [
+    "speaker labels",
+    "timestamps"
+   ],
+   "route": "decide:transcript"
+  },
+  {
+   "id": "employer_benefits",
+   "label": "Employer benefits, equity plan or SEC filings about an employer",
+   "cues_text": [
+    "Employee Stock Purchase Plan",
+    "Restricted stock units",
+    "Vesting schedule",
+    "Summary Plan Description",
+    "401(k) match",
+    "DEF 14A",
+    "Form 10-K",
+    "Grant date",
+    "Strike price"
+   ],
+   "route": "BenefitsGuideTemplate",
+   "note": "Pull filings with employer-benefits-analyzer when only a company name or ticker is given."
+  },
+  {
+   "id": "fund_documents",
+   "label": "Fund, ETF or SMA documents",
+   "cues_text": [
+    "Expense ratio",
+    "Inception date",
+    "Top 10 holdings",
+    "Benchmark",
+    "Net asset value",
+    "Prospectus",
+    "Fact sheet"
+   ],
+   "route": "FactSheetTemplate"
+  },
+  {
+   "id": "ips_inputs",
+   "label": "An existing IPS or the inputs for one",
+   "cues_text": [
+    "Investment Policy Statement",
+    "Risk tolerance",
+    "Time horizon",
+    "Target allocation",
+    "Rebalancing",
+    "Restrictions"
+   ],
+   "route": "IPSTemplate",
+   "note": "Run ips-data-extractor first."
+  },
+  {
+   "id": "estate_documents",
+   "label": "Trusts, wills or estate summaries",
+   "cues_text": [
+    "Revocable trust",
+    "Trustee",
+    "Grantor",
+    "Last will and testament",
+    "Power of attorney",
+    "Beneficiary designation"
+   ],
+   "cues_file": [
+    "trust",
+    "will",
+    "estate",
+    "POA"
+   ],
+   "extract": [
+    "documents and dates",
+    "fiduciaries and backups",
+    "dispositive terms",
+    "beneficiaries",
+    "titling"
+   ],
+   "route": "EstatePlanSummary",
+   "note": "The estate-advisory-orchestrator skill writes the content; never state what a document legally does."
+  },
+  {
+   "id": "single_dataset",
+   "label": "A spreadsheet or table on one topic",
+   "cues_text": [],
+   "structure": [
+    "one table or time series",
+    "no household narrative"
+   ],
+   "route": "DataReportTemplate",
+   "alt": {
+    "audience:internal": "OnePagerTemplate"
+   }
+  },
+  {
+   "id": "topic_only",
+   "label": "No documents, just a topic",
+   "structure": [
+    "a strategy or concept named with no client data"
+   ],
+   "route": "library_first",
+   "fallback": "EducationGuideTemplate",
+   "alt": {
+    "audience:group": "GroupEducationDeckTemplate"
+   }
+  },
+  {
+   "id": "prospect_profile",
+   "label": "Prospect information without a brief (CRM record, referral note, family structure)",
+   "cues_text": [
+    "prospect",
+    "referral",
+    "first meeting"
+   ],
+   "route": "WhyFartherDeck",
+   "alt": {
+    "has:planning_brief": "PlanningBriefResponse"
+   }
+  },
+  {
+   "id": "finished_document_to_restyle",
+   "label": "A finished document to rebrand (another firm, software output or an old Farther style)",
+   "structure": [
+    "complete pages with their own branding",
+    "the ask says rebrand, redesign, clean up, make it look like Farther"
+   ],
+   "route": "decide:restyle"
+  },
+  {
+   "id": "retirement_plan_docs",
+   "label": "Employer retirement plan statement or fee disclosure",
+   "cues_text": [
+    "404a-5",
+    "Participant fee disclosure",
+    "Form 5500",
+    "Summary plan description",
+    "Vested balance",
+    "Plan administrator",
+    "Company stock fund"
+   ],
+   "route": "RolloverAnalysis",
+   "note": "Route here when the client is leaving or has left the employer; otherwise note it as held away."
+  },
+  {
+   "id": "ss_statement",
+   "label": "Social Security statement",
+   "cues_text": [
+    "Your Social Security Statement",
+    "Estimated benefits",
+    "full retirement age",
+    "Earnings record",
+    "my Social Security"
+   ],
+   "route": "SocialSecurityMedicare",
+   "alt": {
+    "ask:retirement_income": "RetirementIncomePlan"
+   }
+  },
+  {
+   "id": "equity_grants",
+   "label": "An individual's equity grant statements",
+   "cues_text": [
+    "Grant date",
+    "Vest date",
+    "Shares vesting",
+    "Exercise price",
+    "Award ID",
+    "Incentive stock option",
+    "Restricted stock unit",
+    "Shareworks",
+    "Carta",
+    "E*TRADE Stock Plan"
+   ],
+   "route": "EquityCompPlan",
+   "note": "Company-level benefits documents (10-K, proxy, plan summary) still go to BenefitsGuideTemplate."
+  },
+  {
+   "id": "business_financials",
+   "label": "Business financials or a deal document",
+   "cues_text": [
+    "Profit and loss",
+    "EBITDA",
+    "Balance sheet",
+    "Letter of intent",
+    "Indication of interest",
+    "Purchase agreement",
+    "Valuation report"
+   ],
+   "route": "BusinessExitPlan",
+   "alt": {
+    "ask:taxes": "TaxReportBusinessOwner"
+   }
+  },
+  {
+   "id": "giving_records",
+   "label": "Charitable giving records",
+   "cues_text": [
+    "Donation receipt",
+    "Donor-advised fund",
+    "Grant recommendation",
+    "Form 8283",
+    "Charitable contribution",
+    "Pledge"
+   ],
+   "route": "CharitableGivingPlan"
+  },
+  {
+   "id": "life_event_documents",
+   "label": "Documents from a life event",
+   "cues_text": [
+    "Death certificate",
+    "Divorce decree",
+    "Marital settlement agreement",
+    "Letters testamentary",
+    "Separation agreement",
+    "Severance"
+   ],
+   "route": "LifeTransitionGuide",
+   "note": "Sensitive: no people on the cover, plain calm language."
+  },
+  {
+   "id": "book_export",
+   "label": "An advisor's book of business export",
+   "cues_text": [
+    "Book of business",
+    "Rep code",
+    "AUM by household",
+    "Households",
+    "Advisor production",
+    "Account list"
+   ],
+   "route": "decide:book"
+  },
+  {
+   "id": "education_accounts",
+   "label": "529 or education account statements, college cost letters",
+   "cues_text": [
+    "529",
+    "Coverdell",
+    "Qualified tuition program",
+    "Cost of attendance",
+    "Financial aid award",
+    "FAFSA"
+   ],
+   "route": "EducationFundingPlan"
+  },
+  {
+   "id": "budget_or_debt",
+   "label": "Budget, bank and card statements or loan documents",
+   "cues_text": [
+    "Minimum payment",
+    "APR",
+    "Statement balance",
+    "Loan balance",
+    "Amortization",
+    "HELOC",
+    "Budget"
+   ],
+   "route": "CashFlowDebtPlan"
+  },
+  {
+   "id": "property_docs",
+   "label": "Rental property records",
+   "cues_text": [
+    "Rent roll",
+    "Schedule E",
+    "Lease",
+    "Closing disclosure",
+    "Property tax",
+    "Cap rate",
+    "Net operating income"
+   ],
+   "route": "RealEstatePortfolioReview"
+  },
+  {
+   "id": "foreign_docs",
+   "label": "Foreign accounts, pensions or residency documents",
+   "cues_text": [
+    "FBAR",
+    "FinCEN 114",
+    "Form 8938",
+    "PFIC",
+    "Form 8621",
+    "Green card",
+    "IBAN",
+    "Foreign pension"
+   ],
+   "route": "CrossBorderSummary"
+  },
+  {
+   "id": "ltc_disability_policy",
+   "label": "Long-term care or disability policy",
+   "cues_text": [
+    "Benefit period",
+    "Elimination period",
+    "Daily benefit",
+    "Long-term disability",
+    "Own occupation",
+    "Benefit pool"
+   ],
+   "route": "LTCDisabilityReview"
+  },
+  {
+   "id": "billing_output",
+   "label": "Billing system output or a fee invoice",
+   "cues_text": [
+    "Billable value",
+    "Fee schedule",
+    "Billing period",
+    "Householding",
+    "Advisory fee",
+    "Breakpoint"
+   ],
+   "route": "ClientBillingStatement",
+   "alt": {
+    "audience:internal": "PracticeDashboard"
+   }
+  },
+  {
+   "id": "manager_data",
+   "label": "Manager or fund due diligence for a model change",
+   "cues_text": [
+    "Tracking error",
+    "Information ratio",
+    "Composite",
+    "Due diligence",
+    "Manager research",
+    "Excess return"
+   ],
+   "route": "InvestmentCommitteeMemo",
+   "alt": {
+    "audience:client": "FactSheetTemplate"
+   }
+  }
+ ],
+ "asks": [
+  {
+   "id": "review_meeting",
+   "phrases": [
+    "get me ready for my meeting",
+    "prep for",
+    "review meeting",
+    "annual review",
+    "quarterly review",
+    "sit down with"
+   ],
+   "route_existing_client": "ClientReviewTemplate",
+   "route_prospect": "decide:prospect"
+  },
+  {
+   "id": "performance_update",
+   "phrases": [
+    "how did they do",
+    "how is the portfolio doing",
+    "update for",
+    "recap",
+    "performance",
+    "quarter end",
+    "year end",
+    "month end"
+   ],
+   "route": "decide:cadence"
+  },
+  {
+   "id": "full_picture",
+   "phrases": [
+    "everything",
+    "full picture",
+    "big picture",
+    "comprehensive",
+    "where they stand overall",
+    "net worth"
+   ],
+   "route": "ComprehensiveFinancialOverview"
+  },
+  {
+   "id": "decision",
+   "phrases": [
+    "should they",
+    "A or B",
+    "which option",
+    "help them decide",
+    "compare options",
+    "tradeoffs"
+   ],
+   "route": "ClientDecisionDeckTemplate"
+  },
+  {
+   "id": "explain_topic",
+   "phrases": [
+    "explain",
+    "help them understand",
+    "what is",
+    "walk them through",
+    "educate"
+   ],
+   "route": "library_first",
+   "fallback": "EducationGuideTemplate"
+  },
+  {
+   "id": "group_event",
+   "phrases": [
+    "seminar",
+    "webinar",
+    "workshop",
+    "lunch and learn",
+    "presentation to a group",
+    "event"
+   ],
+   "route": "GroupEducationDeckTemplate"
+  },
+  {
+   "id": "taxes",
+   "phrases": [
+    "their taxes",
+    "tax return",
+    "tax picture",
+    "what does the return say",
+    "tax review",
+    "brackets"
+   ],
+   "route": "decide:tax_persona"
+  },
+  {
+   "id": "one_page",
+   "phrases": [
+    "one page",
+    "one-pager",
+    "quick summary",
+    "snapshot",
+    "leave-behind"
+   ],
+   "route": "format:one_page"
+  },
+  {
+   "id": "deep_analysis",
+   "phrases": [
+    "deep dive",
+    "detailed",
+    "full analysis",
+    "line by line"
+   ],
+   "route": "format:long"
+  },
+  {
+   "id": "letter",
+   "phrases": [
+    "letter",
+    "email them",
+    "note to the client",
+    "annual letter",
+    "market update",
+    "welcome letter"
+   ],
+   "route": "ClientLetterTemplate",
+   "note": "Forms-to-expect letters in tax season go to TaxLetterTemplate."
+  },
+  {
+   "id": "recap",
+   "phrases": [
+    "recap",
+    "meeting summary",
+    "follow up after the meeting",
+    "send them notes",
+    "what we decided"
+   ],
+   "route": "MeetingRecapTemplate"
+  },
+  {
+   "id": "estate",
+   "phrases": [
+    "estate plan",
+    "trust",
+    "who gets what",
+    "how does their estate work",
+    "beneficiaries and titling"
+   ],
+   "route": "EstatePlanSummary"
+  },
+  {
+   "id": "life_insurance",
+   "phrases": [
+    "life insurance",
+    "policy review",
+    "annuity",
+    "cash value",
+    "1035",
+    "is their coverage enough"
+   ],
+   "route": "LifeAnnuityReview"
+  },
+  {
+   "id": "insurance",
+   "phrases": [
+    "homeowners",
+    "auto policy",
+    "umbrella",
+    "property and casualty",
+    "are they covered for liability"
+   ],
+   "route": "PropertyCasualtyReview",
+   "note": "Life insurance and annuities route to LifeAnnuityReview."
+  },
+  {
+   "id": "respond_to_client",
+   "phrases": [
+    "respond to",
+    "answer their questions",
+    "they sent me",
+    "their brief",
+    "their list of questions",
+    "follow up to their email"
+   ],
+   "route": "PlanningBriefResponse"
+  },
+  {
+   "id": "prospect_pitch",
+   "phrases": [
+    "prospect",
+    "win them",
+    "why Farther",
+    "pitch",
+    "first meeting",
+    "they are thinking of moving"
+   ],
+   "route": "decide:prospect"
+  },
+  {
+   "id": "policy_document",
+   "phrases": [
+    "IPS",
+    "investment policy",
+    "policy statement"
+   ],
+   "route": "IPSTemplate"
+  },
+  {
+   "id": "employer",
+   "phrases": [
+    "company benefits",
+    "RSUs at",
+    "ESPP",
+    "stock options at",
+    "works at"
+   ],
+   "route": "BenefitsGuideTemplate"
+  },
+  {
+   "id": "fund",
+   "phrases": [
+    "fact sheet",
+    "fund",
+    "SMA",
+    "model portfolio"
+   ],
+   "route": "FactSheetTemplate"
+  },
+  {
+   "id": "restyle",
+   "phrases": [
+    "rebrand",
+    "redesign",
+    "make it look nicer",
+    "put this on our brand",
+    "make it Farther",
+    "clean this up",
+    "make it look like the design system"
+   ],
+   "route": "decide:restyle"
+  },
+  {
+   "id": "internal_reference",
+   "phrases": [
+    "for me",
+    "cheat sheet",
+    "reference for advisors",
+    "internal"
+   ],
+   "route": "OnePagerTemplate"
+  },
+  {
+   "id": "rollover",
+   "phrases": [
+    "rollover",
+    "roll over",
+    "old 401(k)",
+    "leaving the company",
+    "what to do with their 401(k)",
+    "pension lump sum"
+   ],
+   "route": "RolloverAnalysis"
+  },
+  {
+   "id": "proposal",
+   "phrases": [
+    "proposal",
+    "what would you invest in",
+    "proposed portfolio",
+    "rebuild their portfolio",
+    "how would you manage it"
+   ],
+   "route": "InvestmentProposal"
+  },
+  {
+   "id": "retirement_income",
+   "phrases": [
+    "can they retire",
+    "retirement income",
+    "how much can they spend",
+    "retirement paycheck",
+    "withdrawal order",
+    "income plan"
+   ],
+   "route": "RetirementIncomePlan"
+  },
+  {
+   "id": "social_security",
+   "phrases": [
+    "social security",
+    "when should they claim",
+    "medicare",
+    "IRMAA",
+    "survivor benefit"
+   ],
+   "route": "SocialSecurityMedicare"
+  },
+  {
+   "id": "equity_comp",
+   "phrases": [
+    "RSUs",
+    "stock options",
+    "ISOs",
+    "ESPP",
+    "vesting",
+    "AMT on options",
+    "should they sell their company stock"
+   ],
+   "route": "EquityCompPlan"
+  },
+  {
+   "id": "concentration",
+   "phrases": [
+    "too much in one stock",
+    "concentrated",
+    "single stock",
+    "low basis",
+    "exchange fund",
+    "collar"
+   ],
+   "route": "ConcentratedStockPlan"
+  },
+  {
+   "id": "life_event",
+   "phrases": [
+    "passed away",
+    "lost her husband",
+    "lost his wife",
+    "divorce",
+    "inheritance",
+    "inherited",
+    "laid off",
+    "what do they do first"
+   ],
+   "route": "LifeTransitionGuide"
+  },
+  {
+   "id": "business_exit",
+   "phrases": [
+    "sell the business",
+    "exit plan",
+    "succession",
+    "what is the business worth",
+    "private equity offer",
+    "ESOP"
+   ],
+   "route": "BusinessExitPlan"
+  },
+  {
+   "id": "practice",
+   "phrases": [
+    "my practice",
+    "my book",
+    "KPIs",
+    "team scorecard",
+    "how is the team doing",
+    "capacity"
+   ],
+   "route": "PracticeDashboard",
+   "audience": "internal"
+  },
+  {
+   "id": "advisor_recruit",
+   "phrases": [
+    "recruit",
+    "joining Farther",
+    "transitioning advisor",
+    "breakaway",
+    "move their book"
+   ],
+   "route": "AdvisorTransitionPlan",
+   "audience": "internal"
+  },
+  {
+   "id": "giving",
+   "phrases": [
+    "charitable",
+    "donate",
+    "giving plan",
+    "donor-advised fund",
+    "QCD",
+    "foundation"
+   ],
+   "route": "CharitableGivingPlan"
+  },
+  {
+   "id": "roth",
+   "phrases": [
+    "roth conversion",
+    "convert to roth",
+    "fill the bracket",
+    "tax-free for the kids"
+   ],
+   "route": "RothConversionPlan"
+  },
+  {
+   "id": "ltc",
+   "phrases": [
+    "long-term care",
+    "nursing home",
+    "assisted living",
+    "disability insurance",
+    "if they can't work"
+   ],
+   "route": "LTCDisabilityReview"
+  },
+  {
+   "id": "education",
+   "phrases": [
+    "college",
+    "529",
+    "tuition",
+    "save for the kids",
+    "financial aid"
+   ],
+   "route": "EducationFundingPlan"
+  },
+  {
+   "id": "cashflow",
+   "phrases": [
+    "budget",
+    "cash flow",
+    "spending",
+    "emergency fund",
+    "pay off debt",
+    "pay off the mortgage"
+   ],
+   "route": "CashFlowDebtPlan"
+  },
+  {
+   "id": "realestate",
+   "phrases": [
+    "rental",
+    "rental property",
+    "real estate",
+    "1031",
+    "their properties"
+   ],
+   "route": "RealEstatePortfolioReview"
+  },
+  {
+   "id": "crossborder",
+   "phrases": [
+    "expat",
+    "moving abroad",
+    "foreign accounts",
+    "green card",
+    "non-citizen spouse",
+    "dual citizen"
+   ],
+   "route": "CrossBorderSummary"
+  },
+  {
+   "id": "governance",
+   "phrases": [
+    "family meeting",
+    "family mission",
+    "next generation",
+    "prepare the kids for wealth",
+    "family council"
+   ],
+   "route": "FamilyGovernancePack"
+  },
+  {
+   "id": "discovery",
+   "phrases": [
+    "what we heard",
+    "discovery summary",
+    "summary of our first meeting",
+    "intake summary"
+   ],
+   "route": "DiscoverySummary"
+  },
+  {
+   "id": "billing",
+   "phrases": [
+    "fee statement",
+    "invoice",
+    "how was the fee calculated",
+    "billing statement"
+   ],
+   "route": "ClientBillingStatement"
+  },
+  {
+   "id": "compliance",
+   "phrases": [
+    "compliance calendar",
+    "what is due",
+    "exam prep",
+    "ADV deadline"
+   ],
+   "route": "ComplianceCalendar",
+   "audience": "internal"
+  },
+  {
+   "id": "ic",
+   "phrases": [
+    "investment committee",
+    "IC memo",
+    "replace the manager",
+    "model change"
+   ],
+   "route": "InvestmentCommitteeMemo",
+   "audience": "internal"
+  }
+ ],
+ "formats": {
+  "deck": {
+   "cues": [
+    "deck",
+    "slides",
+    "presentation",
+    "PowerPoint",
+    "screen share"
+   ],
+   "templates": [
+    "ClientDecisionDeckTemplate",
+    "GroupEducationDeckTemplate",
+    "WhyFartherDeck"
+   ]
+  },
+  "one_page": {
+   "cues": [
+    "one page",
+    "one-pager",
+    "snapshot",
+    "leave-behind",
+    "flyer"
+   ],
+   "templates": [
+    "DataReportTemplate",
+    "OnePagerTemplate",
+    "TaxSnapshotTemplate",
+    "FactSheetTemplate",
+    "BenefitsGuideTemplate"
+   ]
+  },
+  "letter": {
+   "cues": [
+    "letter",
+    "email",
+    "note"
+   ],
+   "templates": [
+    "ClientLetterTemplate",
+    "TaxLetterTemplate",
+    "InsuranceAgentQuestions",
+    "MeetingRecapTemplate"
+   ]
+  },
+  "long": {
+   "cues": [
+    "report",
+    "deep dive",
+    "full",
+    "detailed",
+    "package"
+   ],
+   "templates": [
+    "ClientReviewTemplate",
+    "ComprehensiveFinancialOverview",
+    "AnnualClientReport",
+    "TaxReturnAnalysisTemplate",
+    "PlanningBriefResponse"
+   ]
+  }
+ },
+ "decisions": {
+  "tax_persona": {
+   "about": "Pick the tax report library template from the return. Test in order; the first match wins.",
+   "tests": [
+    {
+     "if": "filing status is married filing jointly AND (Social Security benefits are reported OR both spouses are 65 or older OR IRA and pension distributions exceed wages)",
+     "then": "TaxReportRetiree"
+    },
+    {
+     "if": "filing status is head of household",
+     "then": "TaxReportHeadOfHousehold"
+    },
+    {
+     "if": "filing status is married filing jointly AND Schedule C, E or K-1 business income is at least 25% of total income",
+     "then": "TaxReportBusinessOwner"
+    },
+    {
+     "if": "filing status is married filing jointly AND (AGI is at least 200,000 OR deductions are itemized OR investment income is within 10% of the NIIT threshold)",
+     "then": "TaxReportHighEarner"
+    },
+    {
+     "if": "filing status is married filing jointly",
+     "then": "TaxReportFamily"
+    },
+    {
+     "if": "filing status is single (add the business income module when Schedule C is present)",
+     "then": "TaxReportSingleFiler"
+    }
+   ],
+   "overrides": {
+    "ask:one_page": "TaxSnapshotTemplate",
+    "ask:deep_analysis (retiree or investor)": "TaxReturnAnalysisTemplate",
+    "ask:deep_analysis (working family or business owner)": "TaxReturnWorkingHouseholdTemplate",
+    "ask:letter or January to April and the ask is about forms to expect": "TaxLetterTemplate"
+   }
+  },
+  "cadence": {
+   "about": "Pick the client report by the period the figures cover, or by the period the advisor names.",
+   "tests": [
+    {
+     "if": "the advisor asks for everything, the full picture, or supplies statements plus a plan or tax return",
+     "then": "ComprehensiveFinancialOverview"
+    },
+    {
+     "if": "the advisor is preparing for a review meeting and wants talking points or an appendix",
+     "then": "ClientReviewTemplate"
+    },
+    {
+     "if": "the period is a calendar year, or the statement is dated December, or the ask says annual or year end",
+     "then": "AnnualClientReport"
+    },
+    {
+     "if": "the period is about three months or ends at a quarter end, or the ask says quarter",
+     "then": "QuarterlyClientReport"
+    },
+    {
+     "if": "the period is about one month, or the ask says monthly",
+     "then": "MonthlyClientReport"
+    },
+    {
+     "if": "no period is clear",
+     "then": "QuarterlyClientReport",
+     "note": "Say so in the route note."
+    }
+   ],
+   "offers": [
+    "ConcentratedStockPlan when one stock is above 25% of the household",
+    "RetirementIncomePlan when retirement is within five years"
+   ]
+  },
+  "transcript": {
+   "about": "Read the meeting for what happens next.",
+   "tests": [
+    {
+     "if": "the household must choose between options (Roth or not, pay off or invest, sell or hold)",
+     "then": "ClientDecisionDeckTemplate"
+    },
+    {
+     "if": "it is a prospect discovery meeting where the household laid out goals and questions",
+     "then": "PlanningBriefResponse"
+    },
+    {
+     "if": "it is a prospect meeting with no specific questions yet",
+     "then": "WhyFartherDeck"
+    },
+    {
+     "if": "it is an existing client and a review is coming",
+     "then": "ClientReviewTemplate"
+    },
+    {
+     "if": "the advisor wants a written recap to send, or asks for a summary or follow-up",
+     "then": "MeetingRecapTemplate"
+    }
+   ]
+  },
+  "prospect": {
+   "about": "Prospects get proof and answers, not account reports.",
+   "tests": [
+    {
+     "if": "they sent a brief, questionnaire or list of questions",
+     "then": "PlanningBriefResponse"
+    },
+    {
+     "if": "they sent statements and want to see what Farther would do",
+     "then": "InvestmentProposal"
+    },
+    {
+     "if": "otherwise",
+     "then": "WhyFartherDeck"
+    }
+   ]
+  },
+  "book": {
+   "about": "A book of business export is internal.",
+   "tests": [
+    {
+     "if": "the advisor is joining Farther or being recruited",
+     "then": "AdvisorTransitionPlan"
+    },
+    {
+     "if": "it is the advisor's own Farther book",
+     "then": "PracticeDashboard"
+    }
+   ]
+  },
+  "restyle": {
+   "about": "Rebrand a finished document. Keep the author's wording and figures, change only the design.",
+   "tests": [
+    {
+     "if": "classify the document by the other material fingerprints (tax analysis, statements, plan, brief, insurance) and the closest template wins",
+     "then": "the template that material routes to"
+    },
+    {
+     "if": "nothing matches",
+     "then": "ClientReviewTemplate page archetypes for multi-page, DataReportTemplate for one page"
+    }
+   ],
+   "rules": [
+    "Keep the copy and figures exactly; fix only brand-rule breaks (title case headlines, draft labels) and say what changed.",
+    "If the document holds a real household's data, deliver it as a file, never into this design system.",
+    "When the restyled piece is useful firm-wide, offer to add it as a template with a hypothetical household."
+   ]
+  }
+ },
+ "bundles": [
+  {
+   "when": "PropertyCasualtyReview is chosen",
+   "add": [
+    "InsuranceAgentQuestions"
+   ]
+  },
+  {
+   "when": "a tax report is chosen between January 1 and April 15",
+   "offer": [
+    "TaxLetterTemplate"
+   ]
+  },
+  {
+   "when": "PlanningBriefResponse is chosen for a prospect first meeting",
+   "offer": [
+    "WhyFartherDeck"
+   ]
+  },
+  {
+   "when": "ClientDecisionDeckTemplate is chosen",
+   "add": [
+    "its one-page meeting takeaway"
+   ]
+  },
+  {
+   "when": "an education topic is chosen",
+   "add": [
+    "matching library pieces from piece-tags.json first"
+   ]
+  },
+  {
+   "when": "any client meeting ends",
+   "offer": [
+    "MeetingRecapTemplate"
+   ]
+  },
+  {
+   "when": "RolloverAnalysis is chosen",
+   "offer": [
+    "InvestmentProposal for the rolled assets"
+   ]
+  },
+  {
+   "when": "RetirementIncomePlan is chosen",
+   "offer": [
+    "SocialSecurityMedicare"
+   ]
+  },
+  {
+   "when": "EquityCompPlan shows concentration above 25%",
+   "offer": [
+    "ConcentratedStockPlan"
+   ]
+  },
+  {
+   "when": "ConcentratedStockPlan or BusinessExitPlan is chosen and charitable intent is on",
+   "offer": [
+    "CharitableGivingPlan"
+   ]
+  },
+  {
+   "when": "LifeTransitionGuide is chosen after a death",
+   "offer": [
+    "EstatePlanSummary",
+    "SocialSecurityMedicare"
+   ]
+  },
+  {
+   "when": "RetirementIncomePlan shows large pre-tax balances",
+   "offer": [
+    "RothConversionPlan"
+   ]
+  },
+  {
+   "when": "DiscoverySummary is sent to a prospect",
+   "offer": [
+    "InvestmentProposal",
+    "PlanningBriefResponse"
+   ]
+  },
+  {
+   "when": "EstatePlanSummary is chosen for a multigenerational family",
+   "offer": [
+    "FamilyGovernancePack"
+   ]
+  },
+  {
+   "when": "RealEstatePortfolioReview is chosen",
+   "offer": [
+    "PropertyCasualtyReview"
+   ]
+  },
+  {
+   "when": "LifeAnnuityReview is chosen for clients over 55",
+   "offer": [
+    "LTCDisabilityReview"
+   ]
+  },
+  {
+   "when": "EstatePlanSummary is chosen and policies are present",
+   "offer": [
+    "LifeAnnuityReview"
+   ]
+  }
+ ],
+ "scoring": {
+  "primary_material_routes_here": 60,
+  "secondary_material_routes_here": 20,
+  "ask_family_routes_here": 40,
+  "format_cue_matches": 20,
+  "format_cue_conflicts": -30,
+  "required_material_present": 10,
+  "tier1_material_missing": -20,
+  "audience_mismatch": "excluded",
+  "then_add": "the Smart picker score (signals, calendar, learning weights) from picker.md",
+  "confidence": {
+   "high": "80 and up: build it, show the route note, no question",
+   "medium": "50 to 79: build the top pick, name the runner-up in the route note",
+   "low": "under 50: ask one question with two or three plain-language options; never ask the advisor to name a template"
+  }
+ },
+ "route_note": "Here is what I will make: {plain}, because {why}. It covers {pages}. I will pull {data}. Still needed: {missing}. Reply \"something else\" for {runner_up_plain}.",
+ "gaps": [
+  "All gaps identified in the October 2026 review are filled (53 templates). Add new gaps here as advisors hit them."
+ ]
+}

@@ -1,0 +1,4574 @@
+{
+ "v": 1,
+ "updated": "2026-10-21",
+ "kind": "farther-template-manifest",
+ "purpose": "Machine-readable version of the template picker in templates.md. The picker reads this file, tests signals.json against the household, and ranks templates.",
+ "universal_inputs": {
+  "file": "report-inputs.md",
+  "tier1": [
+   "advisor",
+   "client or subject",
+   "audience",
+   "purpose and one to three messages",
+   "as-of date",
+   "source data"
+  ],
+  "ask_rule": "Ask only for Tier 1 gaps that cannot be fetched. At most five questions, one message. Never invent a figure to fill a gap."
+ },
+ "scoring": {
+  "intent_phrase_match": 50,
+  "purpose_match": 25,
+  "audience_mismatch": "exclude",
+  "signals_any_each": 8,
+  "signals_any_cap": 24,
+  "signals_boost_each": 5,
+  "signals_boost_cap": 10,
+  "signals_avoid_each": -10,
+  "calendar_month_match": 6,
+  "missing_unfetchable_input_each": -5,
+  "learning_adjust": "add the template's adjust from learning/picker-weights.json, range -15 to +15, only after the minimum sample",
+  "decision": {
+   "auto_pick_at_or_above": 60,
+   "offer_top_two_between": [
+    40,
+    59
+   ],
+   "ask_one_question_below": 40
+  },
+  "status": "proposed defaults; tune with learning/events.json once real picks exist",
+  "never_overridden_by_learning": [
+   "audience fit",
+   "Tier 1 inputs",
+   "official disclosure",
+   "compliance chain",
+   "blocked photos",
+   "never-invent rules"
+  ]
+ },
+ "library_first": {
+  "rule": "Before any template that builds a new client explainer, check library/piece-tags.json. Build new only when no piece covers the topic.",
+  "applies_to": [
+   "EducationGuideTemplate",
+   "GroupEducationDeckTemplate",
+   "OnePagerTemplate"
+  ]
+ },
+ "data_bundles": {
+  "household_snapshot": {
+   "source": "ontology",
+   "skill": "farther-secure-ontology",
+   "what": "Standard household snapshot: scope resolution, all four tiers of the account linkage sweep, account valuation order (balance feed, then positions, then NOT AVAILABLE), live data health checks, header status (Complete, Complete with gaps, Incomplete).",
+   "tools": [
+    "secure_search_objects_by_fields",
+    "secure_search_objects_by_index",
+    "secure_get_daily_latest"
+   ]
+  },
+  "performance": {
+   "source": "ontology",
+   "skill": "farther-secure-ontology",
+   "what": "Returns calculated from Ontology balances and flows: monthly Modified Dietz, chain-linked for QTD, YTD, 1-year and since inception, household combined before computing, net of fees by default, dollar gain beside every percent. Label: Calculated from Farther Ontology data. Benchmarks are looked up from a primary source at run time and cited."
+  },
+  "holdings_and_gains": {
+   "source": "ontology",
+   "skill": "farther-secure-ontology",
+   "what": "PositionSummary for owner-linked accounts, Holding for everything else, tax-ready gains from account daily fields 1057 to 1066. Position gain is market_value minus cost_basis, labeled no holding-period split."
+  },
+  "flows_and_fees": {
+   "source": "ontology",
+   "skill": "farther-secure-ontology",
+   "what": "Transaction rows with a settle_date range for contributions, withdrawals and Management Fee; Schedule for fee tiers."
+  },
+  "held_away": {
+   "source": "ontology",
+   "skill": "farther-secure-ontology",
+   "what": "Tier 4 client-linked outside accounts with as-of dates, flagged STALE past 30 days. Own section; never added to managed or household investment totals. Liabilities appear as balances owed and show only in net worth."
+  },
+  "beneficiaries": {
+   "source": "ontology",
+   "skill": "farther-secure-ontology",
+   "what": "Beneficiary rows by custodian_account_id for every linked account."
+  },
+  "documents_index": {
+   "source": "ontology",
+   "skill": "farther-secure-ontology",
+   "what": "Document index only (type, subtype, account, file_key). Contents cannot be opened through the connector. Ask the advisor to upload the file or save it to the household's Drive folder."
+  },
+  "tasks": {
+   "source": "ontology",
+   "skill": "farther-secure-ontology",
+   "what": "Service Task rows by client_id, custodian_account_id and primary_advisor_id."
+  },
+  "plan_data": {
+   "source": "advisor-supplied",
+   "what": "Planning software export or plan PDF (goals, probability of success, assumptions, retirement income plan)."
+  },
+  "tax_return": {
+   "source": "advisor-supplied or Drive",
+   "what": "Filed 1040 and schedules. Prior-year facts follow the return, not the Ontology."
+  },
+  "meeting_notes": {
+   "source": "Zoom, Jump, HubSpot Note Taker or pasted notes",
+   "what": "Commitments, life events, concerns, pending decisions."
+  },
+  "crm_facts": {
+   "source": "HubSpot",
+   "skill": "hubspot-index",
+   "what": "Names, relationships, notes and meetings. Never a financial value."
+  },
+  "advisor_profile": {
+   "source": "timbohnett-farther/Farther-advisor-profile data/advisors.json",
+   "what": "Headshot, displayName, designations, title, email, phoneDisplay, city and state. Blank fields are left off the page. Never invent advisor details."
+  },
+  "market_data": {
+   "source": "primary sources at run time",
+   "what": "Index levels, rates, CPI and similar, each dated and cited."
+  },
+  "employer_benefits": {
+   "source": "SEC EDGAR",
+   "skill": "employer-benefits-analyzer",
+   "what": "Benefits and equity terms from 10-K, DEF 14A and S-8, each labeled disclosed, calculated, inferred or not publicly disclosed."
+  }
+ },
+ "templates": [
+  {
+   "id": "MonthlyClientReport",
+   "name": "Monthly client report",
+   "file": "components/MonthlyClientReport/preview.html",
+   "family": "client-report-family",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "month-end update on a household's wealth"
+   ],
+   "intents": [
+    "monthly report",
+    "month end report",
+    "monthly update",
+    "month-end"
+   ],
+   "triggers": {
+    "signals_any": [
+     "review_due",
+     "recent_inflow",
+     "new_client_onboarding"
+    ],
+    "signals_boost": [
+     "season_year_end"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "month-end statements or Ontology balances",
+     "budget or spending data",
+     "financial plan summary"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "advisor_profile",
+    "performance",
+    "flows_and_fees",
+    "held_away",
+    "plan_data"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "portfolio-growth",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [
+    "TaxLetterTemplate"
+   ],
+   "not_for": [
+    "Prospects (use WhyFartherDeck)",
+    "Meetings that need an appendix and advisor brief (use ClientReviewTemplate)"
+   ]
+  },
+  {
+   "id": "QuarterlyClientReport",
+   "name": "Quarterly client report",
+   "file": "components/QuarterlyClientReport/preview.html",
+   "family": "client-report-family",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "9 pages",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "quarter-end review of performance, allocation, risk, tax and planning progress"
+   ],
+   "intents": [
+    "quarterly report",
+    "quarter end report",
+    "q1 report",
+    "q2 report",
+    "q3 report",
+    "q4 report",
+    "quarterly update"
+   ],
+   "triggers": {
+    "signals_any": [
+     "review_due",
+     "market_drawdown",
+     "harvestable_losses"
+    ],
+    "signals_boost": [
+     "season_year_end",
+     "season_tax_filing"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "target allocation or IPS",
+     "last quarter's action plan and status"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "advisor_profile",
+    "performance",
+    "holdings_and_gains",
+    "flows_and_fees",
+    "held_away",
+    "plan_data"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "portfolio-growth",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [
+    "EducationGuideTemplate"
+   ],
+   "not_for": [
+    "Meetings that need an appendix and advisor brief (use ClientReviewTemplate)"
+   ]
+  },
+  {
+   "id": "AnnualClientReport",
+   "name": "Annual client report",
+   "file": "components/AnnualClientReport/preview.html",
+   "family": "client-report-family",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "12 pages",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "year-end report with net worth and cash flow statements"
+   ],
+   "intents": [
+    "annual report",
+    "year end report",
+    "year in review",
+    "annual review report"
+   ],
+   "triggers": {
+    "signals_any": [
+     "review_due",
+     "season_year_end",
+     "season_tax_filing"
+    ],
+    "signals_boost": [
+     "age_pre_retirement",
+     "retired"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "prior-year return",
+     "goal progress from the plan",
+     "net worth and cash flow data"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "advisor_profile",
+    "performance",
+    "holdings_and_gains",
+    "flows_and_fees",
+    "held_away",
+    "plan_data",
+    "tax_return"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "calm-retirement",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [
+    "TaxSnapshotTemplate",
+    "TaxLetterTemplate"
+   ],
+   "not_for": []
+  },
+  {
+   "id": "ComprehensiveFinancialOverview",
+   "name": "Comprehensive financial overview",
+   "file": "components/ComprehensiveFinancialOverview/preview.html",
+   "family": "client-report-family",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "12 pages",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "full picture of a household: chart pages plus statements"
+   ],
+   "intents": [
+    "financial overview",
+    "full picture",
+    "net worth and cash flow",
+    "total wealth picture",
+    "comprehensive overview"
+   ],
+   "triggers": {
+    "signals_any": [
+     "held_away_accounts",
+     "has_trust_or_entity_account",
+     "new_client_onboarding"
+    ],
+    "signals_boost": [
+     "life_event_inheritance",
+     "liquidity_event_expected"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "held-away assets and debts",
+     "income and spending data"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "advisor_profile",
+    "performance",
+    "holdings_and_gains",
+    "flows_and_fees",
+    "held_away",
+    "plan_data",
+    "tax_return"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "portfolio-growth",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [],
+   "not_for": [],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals."
+  },
+  {
+   "id": "ClientReviewTemplate",
+   "name": "Client review package",
+   "file": "components/ClientReviewTemplate/preview.html",
+   "family": "review",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "10 + 3 + 2 pages (client report, appendix, advisor brief)",
+   "audience": [
+    "client",
+    "internal"
+   ],
+   "purposes": [
+    "quarterly or annual review meeting with an appendix and an internal advisor brief"
+   ],
+   "intents": [
+    "client review",
+    "review meeting",
+    "annual review",
+    "quarterly review",
+    "review package",
+    "prep the review",
+    "year end review",
+    "year-end review",
+    "review for"
+   ],
+   "triggers": {
+    "signals_any": [
+     "review_due",
+     "life_event_job_change",
+     "life_event_inheritance",
+     "market_drawdown"
+    ],
+    "signals_boost": [
+     "concentrated_position",
+     "pretax_retirement_balance",
+     "age_rmd_window"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "Tier 2 in full",
+     "last quarter's action plan and status"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "advisor_profile",
+    "performance",
+    "holdings_and_gains",
+    "flows_and_fees",
+    "held_away",
+    "plan_data",
+    "tax_return",
+    "meeting_notes",
+    "crm_facts",
+    "documents_index",
+    "tasks"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "portfolio-growth",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "client-review-orchestrator",
+    "client-review-data-collector",
+    "client-review-report-builder"
+   ],
+   "pairs_with": [],
+   "not_for": [],
+   "note": "Pages B1 and B2 are the internal advisor brief and never go to the client."
+  },
+  {
+   "id": "ClientDecisionDeckTemplate",
+   "name": "Client decision deck",
+   "file": "components/ClientDecisionDeckTemplate/preview.html",
+   "family": "deck",
+   "kind": "deck",
+   "format": "16:9, 1920 x 1080",
+   "length": "13 slide archetypes plus one-page takeaway",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "a meeting where one household has a decision to make"
+   ],
+   "intents": [
+    "decision deck",
+    "decision meeting",
+    "options for the client",
+    "should we",
+    "which option",
+    "decide"
+   ],
+   "triggers": {
+    "signals_any": [
+     "liquidity_event_expected",
+     "business_sale_pending",
+     "life_event_inheritance",
+     "concentrated_position",
+     "debt_decision"
+    ],
+    "signals_boost": [
+     "employer_equity_comp",
+     "life_event_divorce",
+     "life_event_job_change"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "each decision, its options, numbers per option, the recommendation, deadlines and who decides"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "advisor_profile",
+    "holdings_and_gains",
+    "plan_data",
+    "meeting_notes"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "transition-journey",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [],
+   "not_for": [
+    "Routine reviews with no decision (use QuarterlyClientReport or ClientReviewTemplate)"
+   ]
+  },
+  {
+   "id": "DataReportTemplate",
+   "name": "One-page data report",
+   "file": "components/DataReportTemplate/preview.html",
+   "family": "one-pager",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "1 page (six wireframes, 1a to 1f)",
+   "audience": [
+    "client",
+    "internal"
+   ],
+   "purposes": [
+    "one-page chart-dense report on a single topic"
+   ],
+   "intents": [
+    "one page report",
+    "data report",
+    "single topic report",
+    "chart report",
+    "kpi page"
+   ],
+   "triggers": {
+    "signals_any": [],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "8 to 20 key figures with sources",
+     "one time series or breakdown for the main chart"
+    ]
+   },
+   "data_bundles": [
+    "advisor_profile",
+    "market_data"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "markets-cities",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [],
+   "not_for": [],
+   "note": "Fallback for a single page when nothing else fits."
+  },
+  {
+   "id": "EducationGuideTemplate",
+   "name": "Client education guide",
+   "file": "components/EducationGuideTemplate/preview.html",
+   "family": "guide",
+   "kind": "guide",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "4 pages",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "explain one strategy to a client"
+   ],
+   "intents": [
+    "education guide",
+    "explain",
+    "strategy guide",
+    "explainer"
+   ],
+   "triggers": {
+    "signals_any": [],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "the strategy",
+     "who it fits and who it does not",
+     "three headline numbers",
+     "a worked example"
+    ]
+   },
+   "data_bundles": [
+    "advisor_profile",
+    "market_data"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "tax-clarity",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [],
+   "not_for": [
+    "Any topic the client education library already covers. Use library/piece-tags.json first and build new only when nothing matches."
+   ],
+   "note": "Library first. This template is the build path only when no piece in library/pieces/ covers the topic."
+  },
+  {
+   "id": "GroupEducationDeckTemplate",
+   "name": "Group education deck",
+   "file": "components/GroupEducationDeckTemplate/preview.html",
+   "family": "deck",
+   "kind": "deck",
+   "format": "16:9, 1920 x 1080",
+   "length": "10 slides with presenter notes",
+   "audience": [
+    "group"
+   ],
+   "purposes": [
+    "seminar, webinar or workshop for a broad audience"
+   ],
+   "intents": [
+    "seminar",
+    "webinar",
+    "workshop",
+    "group presentation",
+    "lunch and learn",
+    "client event deck"
+   ],
+   "triggers": {
+    "signals_any": [
+     "group_event"
+    ],
+    "signals_boost": [
+     "season_year_end",
+     "season_tax_filing"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "topic",
+     "audience profile",
+     "session length",
+     "in person or webinar",
+     "current-year limits or law changes to cite"
+    ]
+   },
+   "data_bundles": [
+    "advisor_profile",
+    "market_data"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "education-learning",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [],
+   "not_for": [
+    "Topics covered by the G01 to G20 group decks in the library (use those first)"
+   ]
+  },
+  {
+   "id": "IPSTemplate",
+   "name": "Investment policy statement",
+   "file": "components/IPSTemplate/preview.html",
+   "family": "ips",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "2 client pages + internal QA page",
+   "audience": [
+    "client",
+    "internal"
+   ],
+   "purposes": [
+    "document a client's investment mandate and portfolio guidelines"
+   ],
+   "intents": [
+    "ips",
+    "investment policy statement",
+    "investment policy",
+    "update the ips",
+    "redline the ips"
+   ],
+   "triggers": {
+    "signals_any": [
+     "review_due",
+     "new_client_onboarding",
+     "life_event_inheritance",
+     "liquidity_event_expected"
+    ],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "objectives",
+     "time horizon",
+     "liquidity needs",
+     "risk capacity and tolerance",
+     "restrictions",
+     "account types and tax status",
+     "rebalancing preferences"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "advisor_profile",
+    "plan_data",
+    "meeting_notes",
+    "crm_facts"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "calm-retirement",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "ips-data-extractor",
+    "ips-drafter"
+   ],
+   "pairs_with": [],
+   "not_for": [],
+   "note": "Never assume a return objective, risk tolerance, liquidity reserve, restriction or target allocation. Gaps read 'Advisor confirmation required'."
+  },
+  {
+   "id": "TaxReturnAnalysisTemplate",
+   "name": "Tax return analysis",
+   "file": "components/TaxReturnAnalysisTemplate/preview.html",
+   "family": "tax",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "multi-page",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "tax report from a filed 1040 for a retiree or investor household"
+   ],
+   "intents": [
+    "tax analysis",
+    "tax report retiree",
+    "1040 analysis",
+    "gains stacking",
+    "bracket position"
+   ],
+   "triggers": {
+    "signals_any": [
+     "retired",
+     "age_medicare_ss_window",
+     "realized_gains_ytd",
+     "large_unrealized_gain"
+    ],
+    "signals_boost": [
+     "pretax_retirement_balance"
+    ],
+    "signals_avoid": [],
+    "calendar_months": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "most recent filed return with schedules",
+     "tax year"
+    ]
+   },
+   "data_bundles": [
+    "tax_return",
+    "household_snapshot",
+    "advisor_profile"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "tax-clarity",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "tax-strategy-orchestrator"
+   ],
+   "pairs_with": [
+    "TaxLetterTemplate"
+   ],
+   "not_for": [
+    "Working families and business owners (use TaxReturnWorkingHouseholdTemplate)"
+   ]
+  },
+  {
+   "id": "TaxReturnWorkingHouseholdTemplate",
+   "name": "Tax return analysis, working household",
+   "file": "components/TaxReturnWorkingHouseholdTemplate/preview.html",
+   "family": "tax",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "multi-page",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "tax report for working families and business owners"
+   ],
+   "intents": [
+    "tax report working family",
+    "tax report business owner",
+    "self employment tax",
+    "schedule c"
+   ],
+   "triggers": {
+    "signals_any": [
+     "business_owner",
+     "children_education_planning"
+    ],
+    "signals_boost": [],
+    "signals_avoid": [],
+    "calendar_months": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "most recent filed return with schedules",
+     "tax year"
+    ]
+   },
+   "data_bundles": [
+    "tax_return",
+    "household_snapshot",
+    "advisor_profile"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "tax-clarity",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "tax-strategy-orchestrator"
+   ],
+   "pairs_with": [],
+   "not_for": []
+  },
+  {
+   "id": "TaxLetterTemplate",
+   "name": "Tax season letter",
+   "file": "components/TaxLetterTemplate/preview.html",
+   "family": "tax",
+   "kind": "letter",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "1 to 2 pages",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "tell a client which forms to expect and which events the preparer must know"
+   ],
+   "intents": [
+    "tax letter",
+    "tax season letter",
+    "forms to expect",
+    "1099 letter",
+    "preparer letter"
+   ],
+   "triggers": {
+    "signals_any": [
+     "season_tax_filing",
+     "realized_gains_ytd",
+     "life_event_job_change",
+     "life_event_inheritance"
+    ],
+    "signals_boost": [
+     "has_529",
+     "has_hsa"
+    ],
+    "signals_avoid": [],
+    "calendar_months": [
+     1,
+     2,
+     3
+    ]
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "accounts by registration",
+     "year's events (sales, conversions, gifts, distributions)",
+     "key dates"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "flows_and_fees",
+    "held_away",
+    "advisor_profile"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "tax-clarity",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [],
+   "not_for": []
+  },
+  {
+   "id": "TaxSnapshotTemplate",
+   "name": "Tax snapshot",
+   "file": "components/TaxSnapshotTemplate/preview.html",
+   "family": "tax",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "1 page",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "one-page tax summary from a filed return"
+   ],
+   "intents": [
+    "tax snapshot",
+    "one page tax",
+    "tax summary"
+   ],
+   "triggers": {
+    "signals_any": [
+     "season_tax_filing"
+    ],
+    "signals_boost": [],
+    "signals_avoid": [],
+    "calendar_months": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "most recent filed return"
+    ]
+   },
+   "data_bundles": [
+    "tax_return",
+    "advisor_profile"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "tax-clarity",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [
+    "AnnualClientReport"
+   ],
+   "not_for": []
+  },
+  {
+   "id": "BenefitsGuideTemplate",
+   "name": "Benefits and equity guide",
+   "file": "components/BenefitsGuideTemplate/preview.html",
+   "family": "fact-sheet",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "1 page",
+   "audience": [
+    "internal",
+    "client"
+   ],
+   "purposes": [
+    "brief on an employer's benefits and equity program, or any data fact sheet"
+   ],
+   "intents": [
+    "benefits guide",
+    "equity guide",
+    "employer benefits",
+    "what does the company offer",
+    "espp terms",
+    "rsu terms"
+   ],
+   "triggers": {
+    "signals_any": [
+     "employer_equity_comp",
+     "held_away_employer_plan",
+     "life_event_job_change"
+    ],
+    "signals_boost": [
+     "season_open_enrollment"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "company name or ticker",
+     "the client's own grants if known"
+    ]
+   },
+   "data_bundles": [
+    "employer_benefits",
+    "advisor_profile"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "markets-cities",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "employer-benefits-analyzer"
+   ],
+   "pairs_with": [],
+   "not_for": [],
+   "note": "Content from SEC filings with each item labeled disclosed, calculated, inferred or not publicly disclosed."
+  },
+  {
+   "id": "WhyFartherDeck",
+   "name": "Why Farther deck",
+   "file": "components/WhyFartherDeck/preview.html",
+   "family": "deck",
+   "kind": "deck",
+   "format": "16:9, 1920 x 1080",
+   "length": "19 slides",
+   "audience": [
+    "prospect"
+   ],
+   "purposes": [
+    "pitch to a prospect, especially a complex or multi-generational family"
+   ],
+   "intents": [
+    "why farther",
+    "prospect deck",
+    "pitch deck",
+    "first meeting deck",
+    "prospect presentation"
+   ],
+   "triggers": {
+    "signals_any": [
+     "prospect_first_meeting"
+    ],
+    "signals_boost": [
+     "multigenerational_family",
+     "household_uhnw",
+     "business_owner"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "prospect's family structure",
+     "complexity drivers",
+     "what they said matters to them"
+    ]
+   },
+   "data_bundles": [
+    "advisor_profile",
+    "crm_facts"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "advisory-relationship",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "prospect-proposal-builder"
+   ],
+   "pairs_with": [],
+   "not_for": [
+    "Existing clients"
+   ]
+  },
+  {
+   "id": "OnePagerTemplate",
+   "name": "Advisor one-pager",
+   "file": "components/OnePagerTemplate/preview.html",
+   "family": "one-pager",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "1 page (four layouts: stat strip, chart-led, fact rail, quadrants)",
+   "audience": [
+    "internal",
+    "client"
+   ],
+   "purposes": [
+    "advisor one-page reference sheet"
+   ],
+   "intents": [
+    "one pager",
+    "1 pager",
+    "reference sheet",
+    "cheat sheet"
+   ],
+   "triggers": {
+    "signals_any": [],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": []
+   },
+   "data_bundles": [
+    "advisor_profile",
+    "market_data"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "markets-cities",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [],
+   "not_for": []
+  },
+  {
+   "id": "FactSheetTemplate",
+   "name": "Fund and account fact sheet",
+   "file": "components/FactSheetTemplate/preview.html",
+   "family": "fact-sheet",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "1 page with print variant",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "performance fact sheet for an ETF, SMA or account"
+   ],
+   "intents": [
+    "fact sheet",
+    "etf fact sheet",
+    "sma fact sheet",
+    "account performance sheet"
+   ],
+   "triggers": {
+    "signals_any": [
+     "has_alternatives"
+    ],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "fund or strategy performance series",
+     "benchmark",
+     "as-of date"
+    ]
+   },
+   "data_bundles": [
+    "performance",
+    "market_data",
+    "advisor_profile"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "markets-cities",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [],
+   "not_for": [],
+   "note": "Index and performance data need the topic-specific disclosure paragraph after the official text."
+  },
+  {
+   "id": "TaxReportSingleFiler",
+   "name": "Tax report: single filer",
+   "file": "components/TaxReportSingleFiler/preview.html",
+   "family": "tax-library",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "multi-page",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "tax report for a single filer with wages, a brokerage account and possibly itemizing"
+   ],
+   "intents": [
+    "single filer tax report",
+    "single tax report"
+   ],
+   "triggers": {
+    "signals_any": [],
+    "signals_boost": [],
+    "signals_avoid": [],
+    "calendar_months": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "filed 1040 and schedules",
+     "state"
+    ]
+   },
+   "data_bundles": [
+    "tax_return",
+    "advisor_profile"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "tax-clarity",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "tax-strategy-orchestrator"
+   ],
+   "pairs_with": [],
+   "not_for": []
+  },
+  {
+   "id": "TaxReportHeadOfHousehold",
+   "name": "Tax report: head of household",
+   "file": "components/TaxReportHeadOfHousehold/preview.html",
+   "family": "tax-library",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "multi-page",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "tax report for head of household with side business, dependents and investment income"
+   ],
+   "intents": [
+    "head of household tax report",
+    "hoh tax report"
+   ],
+   "triggers": {
+    "signals_any": [
+     "business_owner",
+     "children_education_planning"
+    ],
+    "signals_boost": [],
+    "signals_avoid": [],
+    "calendar_months": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "filed 1040 and schedules",
+     "state"
+    ]
+   },
+   "data_bundles": [
+    "tax_return",
+    "advisor_profile"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "tax-clarity",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "tax-strategy-orchestrator"
+   ],
+   "pairs_with": [],
+   "not_for": []
+  },
+  {
+   "id": "TaxReportFamily",
+   "name": "Tax report: family",
+   "file": "components/TaxReportFamily/preview.html",
+   "family": "tax-library",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "multi-page",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "tax report for a married couple with children, wages and standard deduction"
+   ],
+   "intents": [
+    "family tax report",
+    "married with kids tax report"
+   ],
+   "triggers": {
+    "signals_any": [
+     "children_education_planning"
+    ],
+    "signals_boost": [],
+    "signals_avoid": [],
+    "calendar_months": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "filed 1040 and schedules",
+     "state"
+    ]
+   },
+   "data_bundles": [
+    "tax_return",
+    "advisor_profile"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "family-moments",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "tax-strategy-orchestrator"
+   ],
+   "pairs_with": [],
+   "not_for": []
+  },
+  {
+   "id": "TaxReportBusinessOwner",
+   "name": "Tax report: business owner",
+   "file": "components/TaxReportBusinessOwner/preview.html",
+   "family": "tax-library",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "multi-page",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "tax report for married business owners with QBI deduction"
+   ],
+   "intents": [
+    "business owner tax report",
+    "qbi report",
+    "self employed tax report"
+   ],
+   "triggers": {
+    "signals_any": [
+     "business_owner"
+    ],
+    "signals_boost": [],
+    "signals_avoid": [],
+    "calendar_months": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "filed 1040 and schedules",
+     "state"
+    ]
+   },
+   "data_bundles": [
+    "tax_return",
+    "advisor_profile"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "business-owner",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "tax-strategy-orchestrator"
+   ],
+   "pairs_with": [],
+   "not_for": []
+  },
+  {
+   "id": "TaxReportRetiree",
+   "name": "Tax report: retiree",
+   "file": "components/TaxReportRetiree/preview.html",
+   "family": "tax-library",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "multi-page",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "tax report for a retired couple with Social Security, IRA withdrawals and Medicare tiers"
+   ],
+   "intents": [
+    "retiree tax report",
+    "retired couple tax report",
+    "irmaa tax report"
+   ],
+   "triggers": {
+    "signals_any": [
+     "retired",
+     "age_medicare_ss_window",
+     "age_rmd_window"
+    ],
+    "signals_boost": [
+     "pretax_retirement_balance"
+    ],
+    "signals_avoid": [],
+    "calendar_months": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "filed 1040 and schedules",
+     "state"
+    ]
+   },
+   "data_bundles": [
+    "tax_return",
+    "advisor_profile"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "calm-retirement",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "tax-strategy-orchestrator"
+   ],
+   "pairs_with": [],
+   "not_for": []
+  },
+  {
+   "id": "TaxReportHighEarner",
+   "name": "Tax report: high earner",
+   "file": "components/TaxReportHighEarner/preview.html",
+   "family": "tax-library",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "multi-page",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "tax report for married high earners with itemized deductions, side income and gains near the 3.8% surtax"
+   ],
+   "intents": [
+    "high earner tax report",
+    "niit tax report",
+    "itemized deductions report"
+   ],
+   "triggers": {
+    "signals_any": [
+     "large_unrealized_gain",
+     "realized_gains_ytd",
+     "employer_equity_comp"
+    ],
+    "signals_boost": [],
+    "signals_avoid": [],
+    "calendar_months": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "filed 1040 and schedules",
+     "state"
+    ]
+   },
+   "data_bundles": [
+    "tax_return",
+    "advisor_profile"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "tax-clarity",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "tax-strategy-orchestrator"
+   ],
+   "pairs_with": [],
+   "not_for": []
+  },
+  {
+   "id": "PropertyCasualtyReview",
+   "name": "Property and casualty review",
+   "file": "components/PropertyCasualtyReview/preview.html",
+   "family": "insurance",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "scorecard, one page per policy, next steps",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "review home, auto, rental and umbrella coverage"
+   ],
+   "intents": [
+    "property and casualty",
+    "p&c review",
+    "umbrella review",
+    "home insurance review",
+    "auto insurance review"
+   ],
+   "triggers": {
+    "signals_any": [
+     "insurance_review_due",
+     "life_event_home_purchase",
+     "household_uhnw"
+    ],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "declarations pages for each policy"
+    ]
+   },
+   "data_bundles": [
+    "advisor_profile",
+    "documents_index"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "home-ownership",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "property-casualty-risk-review"
+   ],
+   "pairs_with": [
+    "InsuranceAgentQuestions"
+   ],
+   "not_for": [],
+   "note": "Farther does not sell insurance. Keep that line."
+  },
+  {
+   "id": "InsuranceAgentQuestions",
+   "name": "Insurance agent questions letter",
+   "file": "components/InsuranceAgentQuestions/preview.html",
+   "family": "insurance",
+   "kind": "letter",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "2 pages",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "companion letter with questions for the client's insurance agent"
+   ],
+   "intents": [
+    "agent questions",
+    "questions for the agent",
+    "insurance agent letter"
+   ],
+   "triggers": {
+    "signals_any": [
+     "insurance_review_due"
+    ],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "findings from the matching PropertyCasualtyReview"
+    ]
+   },
+   "data_bundles": [
+    "advisor_profile"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "home-ownership",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [
+    "PropertyCasualtyReview"
+   ],
+   "not_for": [],
+   "note": "Build from the same findings as the review so the two match."
+  },
+  {
+   "id": "PlanningBriefResponse",
+   "name": "Planning brief response",
+   "file": "components/PlanningBriefResponse/preview.html",
+   "family": "client-report-family",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "12 pages",
+   "audience": [
+    "prospect",
+    "client"
+   ],
+   "purposes": [
+    "respond in writing to a household's planning brief or questionnaire",
+    "first-meeting follow-up for a prospect with concentrated stock, cash-flow needs or multiple account types"
+   ],
+   "intents": [
+    "planning brief",
+    "response to planning brief",
+    "brief response",
+    "prospect response",
+    "proposal response",
+    "answer their questions",
+    "planning questionnaire response"
+   ],
+   "triggers": {
+    "signals_any": [
+     "concentrated_position",
+     "large_unrealized_gain",
+     "pretax_retirement_balance"
+    ],
+    "signals_boost": [
+     "age_pre_retirement",
+     "harvestable_losses"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "the household's planning brief, questionnaire or meeting notes (their goals and questions in their words)",
+     "account statements or a holdings export with cost basis by purchase lot",
+     "tax rate assumptions (federal plus state) and the as-of date",
+     "workplace plan details if 401(k)s are in scope"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "advisor_profile",
+    "holdings_and_gains",
+    "held_away",
+    "plan_data"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "transition-journey",
+    "people": "avoid",
+    "note": "full-page portrait cover; pick a landscape or path that fits the household, not a specific region unless the client is local to it"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [
+    "WhyFartherDeck",
+    "ClientDecisionDeckTemplate",
+    "EducationGuideTemplate"
+   ],
+   "not_for": [
+    "Recurring reports for existing clients (use the client report family)",
+    "Pitches with no brief to answer (use WhyFartherDeck)"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover: photo, title, contents, Prepared for / Prepared by",
+    "01 What I gathered: six goal cards in their words, \"my read\" callout",
+    "02 Where things stand: four KPIs, where the money sits, cost vs gain, concentration bars, file notes",
+    "03 What the numbers show: estimated tax per dollar sold by position or lot, three insights",
+    "04 Funding scenarios: table of amounts raised vs tax, cash kept, years of spending, concentration after; tools",
+    "05 What a bad year looks like: one stock halves, past market drops replayed, which row can you live with",
+    "06 Every dollar gets a job: spend / steady / grow, account roles, rate backdrop, RMD look-ahead",
+    "07 Requests vs our view: agree / same goal different path / see it differently, two pages",
+    "08 Straight answers: numbered Q&A",
+    "09 Next steps: questions for the household, 180-day timeline, advisor block",
+    "Disclosures: figure notes for this household, then the official disclosure"
+   ]
+  },
+  {
+   "id": "EstatePlanSummary",
+   "name": "Estate plan summary",
+   "file": "components/EstatePlanSummary/preview.html",
+   "family": "client-report-family",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "8 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "explain how a household's estate plan works and what to update"
+   ],
+   "intents": [
+    "estate plan summary",
+    "estate summary",
+    "how does their estate plan work",
+    "trust review",
+    "estate review",
+    "who gets what",
+    "estate flowchart"
+   ],
+   "triggers": {
+    "signals_any": [
+     "estate_planning_need",
+     "has_trust_or_entity_account",
+     "missing_beneficiary"
+    ],
+    "signals_boost": [
+     "multigenerational_family",
+     "household_uhnw",
+     "life_event_death_of_spouse"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "trust, wills, powers of attorney and health care directives (upload or Drive)",
+     "beneficiary designations",
+     "asset list with titling",
+     "attorney and CPA names"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "advisor_profile",
+    "beneficiaries",
+    "documents_index",
+    "held_away"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "estate-legacy",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [
+    "LifeAnnuityReview",
+    "ClientReviewTemplate"
+   ],
+   "not_for": [
+    "Legal advice or drafting (the attorney does that)"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "LifeAnnuityReview",
+   "name": "Life insurance and annuity review",
+   "file": "components/LifeAnnuityReview/preview.html",
+   "family": "client-report-family",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "7 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "review life insurance and annuity contracts: coverage need, policy health, fees and options"
+   ],
+   "intents": [
+    "life insurance review",
+    "policy review",
+    "annuity review",
+    "is their coverage enough",
+    "in-force illustration",
+    "should they keep this annuity",
+    "1035 exchange"
+   ],
+   "triggers": {
+    "signals_any": [
+     "has_annuity",
+     "insurance_review_due"
+    ],
+    "signals_boost": [
+     "children_education_planning",
+     "debt_decision",
+     "estate_planning_need"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "in-force illustrations and annual statements for each policy",
+     "annuity contract and latest statement",
+     "income, debts and goals for the needs analysis"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "advisor_profile",
+    "held_away",
+    "plan_data"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "calm-retirement",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [
+    "PropertyCasualtyReview",
+    "EstatePlanSummary"
+   ],
+   "not_for": [
+    "Selling or recommending a specific insurance product"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 Scorecard and need vs coverage",
+    "02 Needs analysis",
+    "03 Policy detail with projections",
+    "03 Term and ownership",
+    "04 Annuity values, surrender and fees",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "ClientLetterTemplate",
+   "name": "Client letter",
+   "file": "components/ClientLetterTemplate/preview.html",
+   "family": "client-report-family",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "1 page per letter",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "a letter on Farther letterhead: annual letter, market update or welcome letter"
+   ],
+   "intents": [
+    "letter",
+    "write a letter",
+    "annual letter",
+    "market update",
+    "note to clients",
+    "welcome letter",
+    "year-end letter",
+    "client email"
+   ],
+   "triggers": {
+    "signals_any": [
+     "new_client_onboarding",
+     "market_drawdown",
+     "season_year_end"
+    ],
+    "signals_boost": [
+     "fear_or_behavior_concern"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "the message in the advisor's words",
+     "dated sources for any market figure"
+    ]
+   },
+   "data_bundles": [
+    "advisor_profile",
+    "household_snapshot"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "portfolio-growth",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review",
+    "archive: letters to more than one client are advertising under the Marketing Rule"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [
+    "AnnualClientReport",
+    "MeetingRecapTemplate"
+   ],
+   "not_for": [
+    "Tax-season forms letters (use TaxLetterTemplate)"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Letter variants: annual, market update, welcome"
+   ]
+  },
+  {
+   "id": "MeetingRecapTemplate",
+   "name": "Meeting recap",
+   "file": "components/MeetingRecapTemplate/preview.html",
+   "family": "client-report-family",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "2 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "send a written recap within a day of a meeting: decisions, action items, what we need, next meeting"
+   ],
+   "intents": [
+    "meeting recap",
+    "meeting summary",
+    "follow up after the meeting",
+    "recap",
+    "send them notes from today",
+    "what we decided"
+   ],
+   "triggers": {
+    "signals_any": [
+     "review_due",
+     "new_client_onboarding",
+     "prospect_first_meeting"
+    ],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "meeting transcript or notes (Zoom, Jump, HubSpot Note Taker)",
+     "attendees and date"
+    ]
+   },
+   "data_bundles": [
+    "advisor_profile",
+    "household_snapshot",
+    "tasks"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "advisory-relationship",
+    "people": "avoid"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [],
+   "pairs_with": [
+    "ClientDecisionDeckTemplate",
+    "ClientLetterTemplate"
+   ],
+   "not_for": [
+    "Decisions the household has not made yet (mark them still to decide)"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "01 Header, summary, key numbers, decisions, action items",
+    "02 What we need, next meeting, reminders, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "RolloverAnalysis",
+   "name": "Rollover analysis",
+   "file": "components/RolloverAnalysis/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "7 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "document whether to roll a 401(k), 403(b) or pension to an IRA, with the best-interest record"
+   ],
+   "intents": [
+    "rollover",
+    "roll over",
+    "401(k) rollover",
+    "should they roll",
+    "old 401(k)",
+    "leaving employer",
+    "IRA rollover",
+    "best interest"
+   ],
+   "triggers": {
+    "signals_any": [
+     "held_away_employer_plan",
+     "life_event_job_change"
+    ],
+    "signals_boost": [
+     "age_pre_retirement"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "plan fee disclosure or Form 5500",
+     "plan statement and fund menu",
+     "company stock cost basis if any",
+     "client age and separation date"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "advisor_profile",
+    "held_away"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "transition-journey",
+    "people": "avoid"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "rollover-analysis"
+   ],
+   "pairs_with": [
+    "RetirementIncomePlan",
+    "InvestmentProposal"
+   ],
+   "not_for": [
+    "Annuity exchanges (use LifeAnnuityReview)"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "InvestmentProposal",
+   "name": "Investment proposal",
+   "file": "components/InvestmentProposal/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "prospect",
+    "client"
+   ],
+   "purposes": [
+    "propose a portfolio: today vs proposed, risk, costs and a tax-aware transition"
+   ],
+   "intents": [
+    "investment proposal",
+    "proposal",
+    "proposed portfolio",
+    "portfolio recommendation",
+    "what would you do with their money",
+    "rebuild the portfolio",
+    "new allocation"
+   ],
+   "triggers": {
+    "signals_any": [
+     "prospect_first_meeting",
+     "large_unrealized_gain",
+     "excess_cash"
+    ],
+    "signals_boost": [
+     "recent_inflow"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "holdings with cost basis",
+     "current fees and fund expenses",
+     "goals, horizon and risk profile"
+    ]
+   },
+   "data_bundles": [
+    "holdings_and_gains",
+    "flows_and_fees",
+    "advisor_profile"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "markets-cities",
+    "people": "avoid"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "portfolio-construction-architect",
+    "prospect-fee-and-cost-comparison"
+   ],
+   "pairs_with": [
+    "PlanningBriefResponse",
+    "RolloverAnalysis",
+    "WhyFartherDeck"
+   ],
+   "not_for": [
+    "Recurring reports (use the client report family)"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "RetirementIncomePlan",
+   "name": "Retirement income plan",
+   "file": "components/RetirementIncomePlan/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "show where retirement income comes from, safe spending, withdrawal order and RMDs"
+   ],
+   "intents": [
+    "retirement income",
+    "retirement paycheck",
+    "can they retire",
+    "how much can they spend",
+    "withdrawal strategy",
+    "income plan",
+    "decumulation"
+   ],
+   "triggers": {
+    "signals_any": [
+     "age_pre_retirement",
+     "retired"
+    ],
+    "signals_boost": [
+     "pretax_retirement_balance",
+     "age_rmd_window"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "financial plan or inputs",
+     "Social Security estimates and pension options",
+     "balances by tax type",
+     "spending goal"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "plan_data",
+    "holdings_and_gains"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "calm-retirement",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "retirement-distribution-strategist",
+    "financial-plan-review"
+   ],
+   "pairs_with": [
+    "SocialSecurityMedicare",
+    "RolloverAnalysis"
+   ],
+   "not_for": [
+    "Pre-retirement accumulation reviews"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "SocialSecurityMedicare",
+   "name": "Social Security and Medicare",
+   "file": "components/SocialSecurityMedicare/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "compare claiming ages and survivor benefits, and plan Medicare enrollment and IRMAA"
+   ],
+   "intents": [
+    "social security",
+    "when to claim",
+    "claiming strategy",
+    "medicare",
+    "IRMAA",
+    "part B",
+    "survivor benefit",
+    "spousal benefit"
+   ],
+   "triggers": {
+    "signals_any": [
+     "age_medicare_ss_window"
+    ],
+    "signals_boost": [
+     "retired",
+     "age_pre_retirement"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "Social Security statements for both spouses",
+     "ages and health",
+     "projected income two years before Medicare"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "plan_data"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "calm-retirement",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "social-security-medicare-strategist"
+   ],
+   "pairs_with": [
+    "RetirementIncomePlan"
+   ],
+   "not_for": [
+    "Disability claims"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "EquityCompPlan",
+   "name": "Equity compensation plan",
+   "file": "components/EquityCompPlan/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "plan RSUs, ISOs, NSOs and ESPP: vesting, taxes, AMT and sell or hold decisions"
+   ],
+   "intents": [
+    "RSU",
+    "ISO",
+    "stock options",
+    "ESPP",
+    "equity compensation",
+    "vesting",
+    "should they sell their company stock",
+    "AMT",
+    "10b5-1"
+   ],
+   "triggers": {
+    "signals_any": [
+     "employer_equity_comp"
+    ],
+    "signals_boost": [
+     "concentrated_position",
+     "founder_or_private_stock"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "grant statements and plan documents",
+     "share price and trading windows",
+     "income and tax picture"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "holdings_and_gains"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "technology-future",
+    "people": "avoid"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "equity-compensation-strategy-engine",
+    "equity-compensation-modeler"
+   ],
+   "pairs_with": [
+    "ConcentratedStockPlan",
+    "BenefitsGuideTemplate"
+   ],
+   "not_for": [
+    "Company-level benefits briefs (use BenefitsGuideTemplate)"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "ConcentratedStockPlan",
+   "name": "Concentrated stock plan",
+   "file": "components/ConcentratedStockPlan/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "reduce a concentrated position: risk, tools compared, staged plan and outcomes"
+   ],
+   "intents": [
+    "concentrated position",
+    "single stock",
+    "too much in one stock",
+    "diversify the position",
+    "exchange fund",
+    "collar",
+    "low-basis stock"
+   ],
+   "triggers": {
+    "signals_any": [
+     "concentrated_position",
+     "large_unrealized_gain"
+    ],
+    "signals_boost": [
+     "charitable_intent"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "position, basis by lot and holding period",
+     "trading restrictions",
+     "charitable and family goals"
+    ]
+   },
+   "data_bundles": [
+    "holdings_and_gains",
+    "household_snapshot"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "risk-resilience",
+    "people": "avoid"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "capital-gains-concentrated-stock-modeler",
+    "derivatives-overlay-orchestrator"
+   ],
+   "pairs_with": [
+    "EquityCompPlan",
+    "CharitableGivingPlan"
+   ],
+   "not_for": [
+    "Diversified portfolios without a concentration"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "LifeTransitionGuide",
+   "name": "Life transition guide",
+   "file": "components/LifeTransitionGuide/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "guide a household through the death of a spouse, divorce, inheritance or job loss"
+   ],
+   "intents": [
+    "passed away",
+    "death of a spouse",
+    "widow",
+    "divorce",
+    "inheritance",
+    "inherited",
+    "lost their job",
+    "life transition",
+    "what do they do first"
+   ],
+   "triggers": {
+    "signals_any": [
+     "life_event_death_of_spouse",
+     "life_event_divorce",
+     "life_event_inheritance",
+     "life_event_job_change"
+    ],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "what happened and when",
+     "benefits, policies and accounts",
+     "the client's team"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "beneficiaries",
+    "documents_index"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "calm-retirement",
+    "people": "avoid"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "life-transition-planner"
+   ],
+   "pairs_with": [
+    "EstatePlanSummary",
+    "MeetingRecapTemplate"
+   ],
+   "not_for": [
+    "Routine reviews"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "BusinessExitPlan",
+   "name": "Business exit plan",
+   "file": "components/BusinessExitPlan/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "plan a business sale or succession: value, readiness, net proceeds and exit paths"
+   ],
+   "intents": [
+    "sell the business",
+    "business sale",
+    "exit plan",
+    "succession",
+    "what is the business worth",
+    "private equity offer",
+    "ESOP",
+    "buyout"
+   ],
+   "triggers": {
+    "signals_any": [
+     "business_owner",
+     "business_sale_pending"
+    ],
+    "signals_boost": [
+     "liquidity_event_expected"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "three years of financials and EBITDA adjustments",
+     "ownership and debt",
+     "owner goals and retirement need"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "plan_data"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "business-owner",
+    "people": "avoid"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "business-owner-exit-orchestrator"
+   ],
+   "pairs_with": [
+    "TaxReportBusinessOwner",
+    "CharitableGivingPlan"
+   ],
+   "not_for": [
+    "Valuations for legal or tax filings"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "PracticeDashboard",
+   "name": "Practice KPI dashboard",
+   "file": "components/PracticeDashboard/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "internal"
+   ],
+   "purposes": [
+    "show an advisor team its assets, growth, revenue, book mix, capacity and service load"
+   ],
+   "intents": [
+    "practice dashboard",
+    "how is my practice doing",
+    "KPIs",
+    "book review",
+    "team scorecard",
+    "organic growth",
+    "capacity"
+   ],
+   "triggers": {
+    "signals_any": [],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "Ontology balances and flows for the book",
+     "CRM pipeline and households",
+     "billing revenue"
+    ]
+   },
+   "data_bundles": [
+    "flows_and_fees",
+    "tasks"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "technology-future",
+    "people": "avoid"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "practice-kpi-and-capacity-analyst",
+    "advisor-book-intelligence"
+   ],
+   "pairs_with": [
+    "AdvisorTransitionPlan"
+   ],
+   "not_for": [
+    "Client-facing material"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ],
+   "internal": true,
+   "tag": "Advisor working document. Not for client delivery."
+  },
+  {
+   "id": "AdvisorTransitionPlan",
+   "name": "Advisor transition plan",
+   "file": "components/AdvisorTransitionPlan/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "internal"
+   ],
+   "purposes": [
+    "plan an advisor's move to Farther: book analysis, transfer paths, calendar and retention"
+   ],
+   "intents": [
+    "advisor transition",
+    "recruit",
+    "joining Farther",
+    "moving their book",
+    "breakaway",
+    "book analysis",
+    "repapering"
+   ],
+   "triggers": {
+    "signals_any": [],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "book export by household, account type and product",
+     "protocol status and agreements",
+     "target day one"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "markets-cities",
+    "people": "avoid"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "advisor-transition-planner"
+   ],
+   "pairs_with": [
+    "PracticeDashboard"
+   ],
+   "not_for": [
+    "Client-facing material"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ],
+   "internal": true,
+   "tag": "Advisor working document. Not for client delivery."
+  },
+  {
+   "id": "CharitableGivingPlan",
+   "name": "Charitable giving plan",
+   "file": "components/CharitableGivingPlan/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "plan giving: vehicles, appreciated shares, bunching, QCDs and a multi-year calendar"
+   ],
+   "intents": [
+    "charitable",
+    "giving",
+    "donor-advised fund",
+    "DAF",
+    "QCD",
+    "philanthropy",
+    "foundation",
+    "give appreciated stock",
+    "bunching"
+   ],
+   "triggers": {
+    "signals_any": [
+     "charitable_intent"
+    ],
+    "signals_boost": [
+     "large_unrealized_gain",
+     "age_rmd_window",
+     "season_year_end"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "giving history and causes",
+     "appreciated holdings with basis",
+     "income, deductions and ages"
+    ]
+   },
+   "data_bundles": [
+    "holdings_and_gains",
+    "household_snapshot"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "giving-philanthropy",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "charitable-strategy-modeler",
+    "philanthropy-capital-deployment-strategist"
+   ],
+   "pairs_with": [
+    "ConcentratedStockPlan",
+    "EstatePlanSummary"
+   ],
+   "not_for": [
+    "Foundation grant administration"
+   ],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "RothConversionPlan",
+   "name": "Roth conversion plan",
+   "file": "components/RothConversionPlan/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "size multi-year Roth conversions inside low-tax years"
+   ],
+   "intents": [
+    "roth conversion",
+    "convert to roth",
+    "bracket fill",
+    "tax-free for heirs",
+    "low-income years"
+   ],
+   "triggers": {
+    "signals_any": [
+     "pretax_retirement_balance",
+     "age_pre_retirement"
+    ],
+    "signals_boost": [
+     "retired",
+     "age_rmd_window"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "balances by tax type",
+     "income projection by year",
+     "ages and Social Security start"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "plan_data",
+    "holdings_and_gains"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "tax-clarity",
+    "people": "avoid"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "roth-conversion-modeler",
+    "retirement-distribution-strategist"
+   ],
+   "pairs_with": [
+    "RetirementIncomePlan",
+    "SocialSecurityMedicare"
+   ],
+   "not_for": [],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "LTCDisabilityReview",
+   "name": "Long-term care and disability review",
+   "file": "components/LTCDisabilityReview/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "plan for long-term care costs and protect income against disability"
+   ],
+   "intents": [
+    "long-term care",
+    "LTC",
+    "nursing home",
+    "assisted living",
+    "disability insurance",
+    "what if I can't work",
+    "care costs"
+   ],
+   "triggers": {
+    "signals_any": [
+     "aging_parent_care",
+     "insurance_review_due"
+    ],
+    "signals_boost": [
+     "age_pre_retirement"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "ages and health",
+     "existing LTC, life and disability policies",
+     "income and savings"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "plan_data"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "calm-retirement",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "longevity-healthcare-cost-specialist",
+    "insurance-annuity-review"
+   ],
+   "pairs_with": [
+    "LifeAnnuityReview",
+    "EstatePlanSummary"
+   ],
+   "not_for": [],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "EducationFundingPlan",
+   "name": "Education funding plan",
+   "file": "components/EducationFundingPlan/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "fund college: costs, saving, accounts, grandparents and aid"
+   ],
+   "intents": [
+    "college",
+    "529",
+    "education funding",
+    "tuition",
+    "save for kids",
+    "financial aid",
+    "FAFSA",
+    "grandparents help"
+   ],
+   "triggers": {
+    "signals_any": [
+     "children_education_planning",
+     "has_529"
+    ],
+    "signals_boost": [
+     "multigenerational_family"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "children's ages and school preferences",
+     "education account balances",
+     "income for aid estimates"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "holdings_and_gains"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "family-moments",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "education-next-gen-planner"
+   ],
+   "pairs_with": [
+    "CharitableGivingPlan",
+    "FamilyGovernancePack"
+   ],
+   "not_for": [],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "CashFlowDebtPlan",
+   "name": "Cash flow and debt strategy",
+   "file": "components/CashFlowDebtPlan/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "map cash flow, set the reserve, rank debts and decide pay off or invest"
+   ],
+   "intents": [
+    "cash flow",
+    "budget",
+    "spending",
+    "emergency fund",
+    "pay off debt",
+    "mortgage payoff",
+    "HELOC",
+    "pay off or invest"
+   ],
+   "triggers": {
+    "signals_any": [
+     "debt_decision",
+     "excess_cash"
+    ],
+    "signals_boost": [
+     "new_client_onboarding"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "bank and card statements or a budget",
+     "every debt with rate and payment",
+     "income"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "flows_and_fees",
+    "held_away"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "family-moments",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "cash-flow-liability-strategist"
+   ],
+   "pairs_with": [
+    "RetirementIncomePlan"
+   ],
+   "not_for": [],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "RealEstatePortfolioReview",
+   "name": "Real estate portfolio review",
+   "file": "components/RealEstatePortfolioReview/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "review investment and personal property: returns, tax, titling and concentration"
+   ],
+   "intents": [
+    "rental property",
+    "real estate",
+    "1031",
+    "cap rate",
+    "properties",
+    "landlord",
+    "depreciation"
+   ],
+   "triggers": {
+    "signals_any": [
+     "life_event_home_purchase"
+    ],
+    "signals_boost": [
+     "household_uhnw"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "property list with values, debt and titling",
+     "rent rolls or Schedule E",
+     "closing statements"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "held_away"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "home-ownership",
+    "people": "avoid"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "real-estate-portfolio-review"
+   ],
+   "pairs_with": [
+    "PropertyCasualtyReview",
+    "EstatePlanSummary"
+   ],
+   "not_for": [],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "CrossBorderSummary",
+   "name": "Cross-border planning summary",
+   "file": "components/CrossBorderSummary/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "purposes": [
+    "plan for families with ties to more than one country"
+   ],
+   "intents": [
+    "cross-border",
+    "expat",
+    "green card",
+    "foreign accounts",
+    "FBAR",
+    "PFIC",
+    "non-citizen spouse",
+    "moving abroad"
+   ],
+   "triggers": {
+    "signals_any": [
+     "cross_border_ties"
+    ],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "citizenship and residency for each person",
+     "foreign accounts, funds, pensions and property",
+     "filing history"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "held_away"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "markets-cities",
+    "people": "avoid"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "cross-border-planner",
+    "international-tax-escalation"
+   ],
+   "pairs_with": [
+    "EstatePlanSummary"
+   ],
+   "not_for": [],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "FamilyGovernancePack",
+   "name": "Family governance pack",
+   "file": "components/FamilyGovernancePack/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "help a multigenerational family agree on values, decisions, roles and meetings"
+   ],
+   "intents": [
+    "family meeting",
+    "family governance",
+    "family mission",
+    "next generation",
+    "family council",
+    "heirs",
+    "prepare the kids"
+   ],
+   "triggers": {
+    "signals_any": [
+     "multigenerational_family"
+    ],
+    "signals_boost": [
+     "household_uhnw",
+     "estate_planning_need"
+    ],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "family tree and roles",
+     "shared assets",
+     "values workshop notes"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot",
+    "documents_index"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "family-moments",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "education-next-gen-planner",
+    "estate-advisory-orchestrator"
+   ],
+   "pairs_with": [
+    "EstatePlanSummary",
+    "CharitableGivingPlan"
+   ],
+   "not_for": [],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "DiscoverySummary",
+   "name": "Discovery summary",
+   "file": "components/DiscoverySummary/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "prospect",
+    "client"
+   ],
+   "purposes": [
+    "send a \"what we heard\" summary after a first meeting"
+   ],
+   "intents": [
+    "discovery",
+    "what we heard",
+    "first meeting summary",
+    "intake summary",
+    "after our first meeting"
+   ],
+   "triggers": {
+    "signals_any": [
+     "prospect_first_meeting",
+     "new_client_onboarding"
+    ],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "first-meeting notes or transcript",
+     "any documents shared"
+    ]
+   },
+   "data_bundles": [
+    "household_snapshot"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "full",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "advisory-relationship",
+    "people": "allowed"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "meeting-transcript-discovery-analyst",
+    "meeting-discovery-orchestrator"
+   ],
+   "pairs_with": [
+    "PlanningBriefResponse",
+    "InvestmentProposal"
+   ],
+   "not_for": [],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "ClientBillingStatement",
+   "name": "Client advisory fee statement",
+   "file": "components/ClientBillingStatement/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "3 pages",
+   "audience": [
+    "client"
+   ],
+   "purposes": [
+    "show a household its advisory fee calculation for a billing period"
+   ],
+   "intents": [
+    "fee statement",
+    "billing statement",
+    "invoice",
+    "how was my fee calculated",
+    "advisory fee"
+   ],
+   "triggers": {
+    "signals_any": [
+     "fee_conversation"
+    ],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "billing output for the period",
+     "fee schedule and householding",
+     "custodian values and flows"
+    ]
+   },
+   "data_bundles": [
+    "flows_and_fees",
+    "household_snapshot"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "tax-clarity",
+    "people": "avoid"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "billing-calculation-and-audit",
+    "advisor-billing-breakdown"
+   ],
+   "pairs_with": [
+    "QuarterlyClientReport"
+   ],
+   "not_for": [],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ]
+  },
+  {
+   "id": "ComplianceCalendar",
+   "name": "Compliance calendar",
+   "file": "components/ComplianceCalendar/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "internal"
+   ],
+   "purposes": [
+    "track the year's compliance deadlines, owners, household checks and evidence"
+   ],
+   "intents": [
+    "compliance calendar",
+    "deadlines",
+    "ADV",
+    "exam prep",
+    "audit",
+    "what's due"
+   ],
+   "triggers": {
+    "signals_any": [],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "fiscal year end",
+     "owners for each item",
+     "household data from CRM and Ontology"
+    ]
+   },
+   "data_bundles": [
+    "tasks"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "tax-clarity",
+    "people": "avoid"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "compliance-operations-calendar"
+   ],
+   "pairs_with": [
+    "PracticeDashboard"
+   ],
+   "not_for": [],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ],
+   "internal": true,
+   "tag": "Advisor working document. Not for client delivery."
+  },
+  {
+   "id": "InvestmentCommitteeMemo",
+   "name": "Investment committee memo",
+   "file": "components/InvestmentCommitteeMemo/preview.html",
+   "family": "planning-and-practice",
+   "kind": "report",
+   "format": "US Letter, 8.5 x 11 in",
+   "length": "6 pages",
+   "audience": [
+    "internal"
+   ],
+   "purposes": [
+    "document an investment committee recommendation, analysis and vote"
+   ],
+   "intents": [
+    "investment committee",
+    "IC memo",
+    "manager change",
+    "model change",
+    "replace the fund",
+    "committee recommendation"
+   ],
+   "triggers": {
+    "signals_any": [],
+    "signals_boost": [],
+    "signals_avoid": []
+   },
+   "required_inputs": {
+    "universal": "report-inputs.md Tier 1",
+    "extra": [
+     "manager or strategy data with dates and sources",
+     "models affected",
+     "tax lot data"
+    ]
+   },
+   "data_bundles": [
+    "holdings_and_gains"
+   ],
+   "slots": {
+    "cover": [
+     "data-client=name",
+     "data-client=date",
+     "data-advisor=headshot|name|title|location|email|phone"
+    ],
+    "closer": [
+     "Your Farther advisor block",
+     "Important disclosures"
+    ]
+   },
+   "disclosure": {
+    "length": "condensed",
+    "source": "Farther.Disclosure.mount; never retyped"
+   },
+   "image": {
+    "theme": "technology-future",
+    "people": "avoid"
+   },
+   "compliance_chain": [
+    "compliance-risk-screener",
+    "sec-finra-compliance-review"
+   ],
+   "style_pass": "dont-write-like-ai",
+   "build_with": [
+    "investment-committee-orchestrator",
+    "sma-manager-comparison-rater"
+   ],
+   "pairs_with": [
+    "PracticeDashboard"
+   ],
+   "not_for": [],
+   "note": "Cover is a full-page photo. Held-away stays in its own section and never joins managed totals.",
+   "pages": [
+    "Cover",
+    "01 At a glance: KPIs, family map, what the plan does",
+    "02 Documents and fiduciaries",
+    "03 How assets pass at first and second death",
+    "04 Titling and beneficiaries",
+    "05 Estate tax picture",
+    "06 Gaps and team",
+    "Action plan, advisor, disclosure"
+   ],
+   "internal": true,
+   "tag": "Advisor working document. Not for client delivery."
+  }
+ ],
+ "reference_only": [
+  {
+   "id": "BenefitsGuideExample",
+   "use": "Finished example for density and tone (QUALCOMM)."
+  },
+  {
+   "id": "EducationGuideExample",
+   "use": "Finished example for density and tone (tax-loss harvesting)."
+  },
+  {
+   "id": "EducationGuideLayouts",
+   "use": "Four alternative page-2 layouts for the education guide."
+  },
+  {
+   "id": "EducationLibraryCatalog",
+   "use": "Browse the library visually; selection runs from library/piece-tags.json."
+  }
+ ]
+}
