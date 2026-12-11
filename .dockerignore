@@ -1,0 +1,27 @@
+# VCS
+.git
+.gitignore
+.DS_Store
+
+# Dependencies / build artifacts
+node_modules
+mcp/node_modules
+*.log
+
+# Raw source material (local-only per repo README)
+uploads/
+
+# Large image binaries — the MCP serves these as raw GitHub URLs (the files are
+# committed to this repo), so the deployment image stays small. The manifest.json
+# files in the same folders are still copied because only image extensions are
+# excluded here.
+assets/images/library/*.jpg
+assets/images/thumbs/*.jpg
+assets/print-masters/*.jpg
+assets/print-masters/*.jpeg
+assets/print-masters/*.png
+assets/print-masters/*.webp
+assets/hq-photo-library/*.jpg
+assets/hq-photo-library/*.jpeg
+assets/hq-photo-library/*.png
+assets/hq-photo-library/*.webp

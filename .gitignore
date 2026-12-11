@@ -10,3 +10,7 @@ uploads/
 *~
 .idea/
 .vscode/
+
+# MCP service dependencies
+node_modules/
+mcp/node_modules/
