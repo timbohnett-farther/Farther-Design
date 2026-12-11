@@ -28,5 +28,10 @@ export function loadConfig(env = process.env) {
     rateLimitPerMinute: positiveInt(env.RATE_LIMIT_PER_MINUTE, 600),
     // Base for resolving raw image URLs when the binaries aren't bundled.
     rawBaseUrl: pick(env, "RAW_BASE_URL", "https://raw.githubusercontent.com/timbohnett-farther/Farther-Design/main"),
+    // Logo.dev (https://www.logo.dev). The Brand API requires a secret key
+    // (sk_…), sent server-side as a bearer token; the publishable (pk_) key is
+    // only for img.logo.dev CDN URLs in browsers. Optional — the brand tools
+    // return a "not configured" note when the key is absent.
+    logoDevSecretKey: pick(env, "LOGO_DEV_SECRET_KEY"),
   };
 }

@@ -27,7 +27,7 @@ const methodNotAllowed = (_req, res) =>
 
 export function createApp(config) {
   async function handleMcp(req, res) {
-    const server = buildServer();
+    const server = buildServer(config);
     const transport = new StreamableHTTPServerTransport({ sessionIdGenerator: undefined });
     res.on("close", () => {
       void transport.close();

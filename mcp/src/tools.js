@@ -4,10 +4,11 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import * as z from "zod";
 import * as ds from "./ds.js";
+import { getBrandByDomain, getBrandByTicker } from "./logos.js";
 
 const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true };
 
-export function buildServer() {
+export function buildServer(config = {}) {
   const server = new McpServer({ name: "farther-design", version: "1.0.0" });
 
   // ----- Foundations -----
@@ -179,6 +180,39 @@ export function buildServer() {
     async (args) => {
       const r = ds.readDesignFile(args.path);
       return { content: [{ type: "text", text: r?.error ? JSON.stringify(r) : r.content }] };
+    }
+  );
+
+  // ----- Company logos + brand data (Logo.dev) -----
+  server.registerTool(
+    "get_brand_by_domain",
+    {
+      title: "Company brand by domain",
+      description: "Look up a company's brand profile (name, description, brand colors, social profiles, logo and brandmark URLs) by website domain via Logo.dev. Subdomains, www., protocol and paths are normalized. Returns the Logo.dev Brand record; a 202 means the brand is still indexing (retry shortly).",
+      inputSchema: {
+        domain: z.string().min(1).max(200).describe("Website domain, e.g. 'stripe.com' or 'apple.com'."),
+      },
+      annotations: READ_ONLY,
+    },
+    async (args) => {
+      const r = await getBrandByDomain(args.domain, config.logoDevSecretKey);
+      return { content: [{ type: "text", text: JSON.stringify(r) }] };
+    }
+  );
+
+  server.registerTool(
+    "get_brand_by_ticker",
+    {
+      title: "Company brand by ticker",
+      description: "Look up a company's brand profile (name, description, brand colors, social profiles, logo and brandmark URLs) by a stock/ETF ticker (AAPL), ISIN, or other security identifier via Logo.dev. Case-insensitive; a bare symbol resolves against US exchanges (add an exchange suffix like '7203.T' for others).",
+      inputSchema: {
+        symbol: z.string().min(1).max(40).describe("Stock/ETF ticker (NVDA), or an ISIN (US0378331005)."),
+      },
+      annotations: READ_ONLY,
+    },
+    async (args) => {
+      const r = await getBrandByTicker(args.symbol, config.logoDevSecretKey);
+      return { content: [{ type: "text", text: JSON.stringify(r) }] };
     }
   );
 

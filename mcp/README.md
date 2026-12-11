@@ -30,6 +30,7 @@ stateless, so no session is kept between calls.
 | `PORT` | `3000` | HTTP listen port. |
 | `RATE_LIMIT_PER_MINUTE` | `600` | Advisory per-process call cap. |
 | `RAW_BASE_URL` | `https://raw.githubusercontent.com/timbohnett-farther/Farther-Design/main` | Base for raw image URLs. |
+| `LOGO_DEV_SECRET_KEY` | — | Logo.dev secret key (`sk_…`) for `get_brand_by_domain` / `get_brand_by_ticker`. |
 
 ## Tools
 
@@ -44,6 +45,8 @@ stateless, so no session is kept between calls.
 | `get_disclosure` | Verbatim official client disclosure. |
 | `list_guidelines` | Paths of every guideline rule file. |
 | `read_design_file` | Read a bound, text-only file by path (build rules, routing.json, etc.). |
+| `get_brand_by_domain` | Company brand profile (name, description, colors, socials, logo/brandmark URLs) by website domain. |
+| `get_brand_by_ticker` | Company brand profile by stock/ETF ticker or ISIN. |
 
 ## Deploy (Railway)
 
