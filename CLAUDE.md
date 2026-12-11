@@ -1,6 +1,6 @@
 # Advisor information: ALWAYS from the attached design system (hard rule)
 
-**Every piece of advisor information must come from this design system's roster, never from anywhere else.** That covers name, designations, title, email, phone, location, team, profile URL and headshot. The source of truth is https://github.com/timbohnett-farther/Farther-advisor-profile, and the snapshot in this design system is `data/advisors.json` / `data/advisors.csv` (field guide: `data/README.md`); check the repo for the latest.
+**Every piece of advisor information must come from this design system's roster, never from anywhere else.** That covers name, designations, title, email, phone, location, team, profile URL and headshot. The roster is vendored here — `data/advisors.json` / `data/advisors.csv` (field guide: `data/README.md`), refreshed nightly from the Sanity CMS behind farther.com by `.github/workflows/refresh-advisors.yml`. The upstream origin is https://github.com/timbohnett-farther/Farther-advisor-profile.
 
 - Look the advisor up in the roster by email (case-insensitive; some records have `email: null`, so guard for it, then fall back to name).
 - Use the headshot from the roster record, not an upload, a web search, LinkedIn, or a guess.

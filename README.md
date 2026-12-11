@@ -37,7 +37,11 @@ hang off it.
 | `assets/chart-samples/` | Reference images of Farther charts and diagrams (activity gauge, line+bar, pies, positioning matrix). |
 | `assets/misc/` | Ellipses, frame backgrounds, graphic-element explorations. |
 | `assets/images/` | **The image bank** — 196 brand-approved photos in 6 categories (web-ready `library/` + `thumbs/` + `manifest.json` + its own README). |
-| *(external)* | **Advisor information** lives in [Farther-advisor-profile](https://github.com/timbohnett-farther/Farther-advisor-profile), not in this repo: `data/advisors.json` / `data/advisors.csv` (all 294 active advisors: name, designations, title, contact, location, team, profile URL, headshot URLs) plus its field guide `data/README.md`. Refreshed nightly. |
+| `data/` | **Advisor roster** — `advisors.json` / `advisors.csv` (every active Farther advisor: name, designations, title, contact, location, team, profile URL, headshot URLs) plus its field guide `README.md`. Vendored here from [Farther-advisor-profile](https://github.com/timbohnett-farther/Farther-advisor-profile) and refreshed nightly by `.github/workflows/refresh-advisors.yml`. |
+| `assets/print-masters/` | **Print masters** — 393 high-resolution photos for full-page covers, half pages, cover bands and slides. Use these first for any cover photo (see `library/image-rules.json` under `cover_resolution`). |
+| `assets/hq-photo-library/` | **HQ Photo Library** — 112 titled photos extracted from HQ's Figma file (advisor/client meetings, teams, families, medical, education, golf, cities, landscapes). |
+| `templates/client-reports/` | **Client report templates** — 32 built report templates (MonthlyClientReport, QuarterlyClientReport, ComprehensiveFinancialOverview, PlanningBriefResponse, the tax report personas, and the full report family) plus their cover images. |
+| `library/*.json` | **Picker/orchestrator data** — `templates.json`, `signals.json`, `routing.json`, `piece-tags.json`, `image-rules.json`: the machine-readable files that rank templates, map signals, route requests and score library pieces. |
 | `guidelines/client-report/` | **Client report wireframe** — `Client Report.html` (page archetypes, components, content rules, build workflow) + `CLAUDE.md` (90% page density, cover-image matching, required disclosure verbatim). |
 | `guidelines/client-deck/` | **Client deck wireframe** — `Client Deck.html` (10 slide archetypes, report-to-deck sequence, slide density, type/color at slide scale, checklist, required disclosure). Shares rules with `guidelines/client-report/CLAUDE.md`. |
 | `templates/benefits-guide/` | **Benefits & Equity Guide / data fact sheet template** — `BenefitsGuide.dc.html` (one-page US Letter wireframe with named slots), a finished QCOM example, and `CLAUDE.md` (slot limits, verbatim footer disclaimer, style rules). |
@@ -91,9 +95,11 @@ extracted text agents need already lives in `research/`. Primary sources:
   cards) this project imported and extends. Explore it for history and
   deeper reference material.
 - **GitHub: [timbohnett-farther/Farther-advisor-profile](https://github.com/timbohnett-farther/Farther-advisor-profile)**
-  — the advisor roster, refreshed nightly from the Sanity CMS behind
-  farther.com. `data/advisors.json` and `data/advisors.csv` are copied into
-  `data/`. Use it for any design that names or pictures real advisors.
+  — the upstream advisor-roster source, refreshed nightly from the Sanity CMS
+  behind farther.com. Its roster and refresh pipeline are vendored into this
+  repo's `data/`, `scripts/` and `.github/workflows/refresh-advisors.yml`, so
+  this design system is self-contained for any design that names or pictures
+  real advisors.
 
 No farther.com codebase was provided. UI kits are reconstructed from the
 brand PDFs; if you (the reader) have the live codebase or product Figma,
