@@ -51,7 +51,7 @@ export function createApp(config) {
   app.get("/health", (_req, res) => res.json({ ok: true }));
 
   app.post("/mcp", (req, res) => {
-    if (!tokenMatches(bearer(req), config.accessToken)) return notFound(res);
+    if (!tokenMatches(bearer(req), config.accessToken)) return notFound(req, res);
     return handleMcp(req, res);
   });
 
