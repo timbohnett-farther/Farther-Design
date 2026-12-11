@@ -1,0 +1,644 @@
+{
+ "v": 1,
+ "updated": "2026-10-19",
+ "kind": "farther-signal-vocabulary",
+ "purpose": "One shared list of the facts that make a template or library piece the right choice. templates.json and piece-tags.json point to these ids.",
+ "data_rules": [
+  "Client investment data comes only from the Farther Connector through the farther-secure-ontology skill: Ontology is the system of record.",
+  "Never read HubSpot AUM, balances, account values or farther_inv_* fields. HubSpot is a linking map and a source for CRM facts (names, relationships, notes, meetings) only.",
+  "Scope to the requesting advisor's book unless a household, client, team or firm-wide view is named. State the scope on every output.",
+  "Show account numbers as last four digits. Never request SSN, EIN, full date of birth or bank routing numbers unless the advisor asks and the task needs them.",
+  "A signal that cannot be tested from real data is reported as NOT AVAILABLE with the reason. Never estimate or infer a figure.",
+  "Held-away (Tier 4) accounts are tested only for the signals that name them, and never join managed totals."
+ ],
+ "threshold_status": "Every threshold below is a proposed default. Farther must confirm or change each one before it drives a client-facing choice. Until confirmed, the picker shows the signal as a suggestion with its evidence and lets the advisor decide.",
+ "sources": {
+  "ontology": "Farther Connector (Secure Ontology)",
+  "plan": "Planning software export, plan PDF or meeting notes",
+  "crm": "HubSpot CRM facts: names, relationships, notes, meetings (no financial values)",
+  "advisor": "The advisor's own words in the request",
+  "market": "Dated primary source looked up at run time",
+  "calendar": "Today's date"
+ },
+ "signals": [
+  {
+   "id": "concentrated_position",
+   "group": "data",
+   "label": "Single stock is a large share of the household",
+   "source": "ontology",
+   "test": "One equity (not a fund or ETF) is at or above the threshold share of household managed market value, after the account linkage sweep.",
+   "ontology": {
+    "objects": [
+     "Holding",
+     "PositionSummary"
+    ],
+    "fields": [
+     "market_value",
+     "id_object_instrument",
+     "instrument_type"
+    ],
+    "join": "id_object_account"
+   },
+   "threshold": {
+    "value": 10,
+    "unit": "percent of managed value",
+    "status": "proposed"
+   }
+  },
+  {
+   "id": "large_unrealized_gain",
+   "group": "data",
+   "label": "Taxable accounts carry large unrealized gains",
+   "source": "ontology",
+   "test": "Unrealized gain (daily fields 1061 + 1062) divided by taxable account market value (1303) is at or above the threshold.",
+   "ontology": {
+    "objects": [
+     "Account"
+    ],
+    "daily_fields": [
+     1061,
+     1062,
+     1303
+    ]
+   },
+   "threshold": {
+    "value": 20,
+    "unit": "percent of taxable value",
+    "status": "proposed"
+   }
+  },
+  {
+   "id": "harvestable_losses",
+   "group": "data",
+   "label": "Taxable positions are below cost",
+   "source": "ontology",
+   "test": "At least one taxable position has market_value below cost_basis by the threshold. Label 'no holding-period split'.",
+   "ontology": {
+    "objects": [
+     "Holding",
+     "PositionSummary"
+    ],
+    "fields": [
+     "market_value",
+     "cost_basis"
+    ]
+   },
+   "threshold": {
+    "value": 5,
+    "unit": "percent below cost and at least $1,000",
+    "status": "proposed"
+   }
+  },
+  {
+   "id": "realized_gains_ytd",
+   "group": "data",
+   "label": "Gains already realized this year",
+   "source": "ontology",
+   "test": "YTD realized long plus short term (daily fields 1065 + 1066) across taxable accounts is at or above the threshold.",
+   "ontology": {
+    "objects": [
+     "Account"
+    ],
+    "daily_fields": [
+     1065,
+     1066
+    ]
+   },
+   "threshold": {
+    "value": 10000,
+    "unit": "USD",
+    "status": "proposed"
+   }
+  },
+  {
+   "id": "excess_cash",
+   "group": "data",
+   "label": "Cash above a normal working balance",
+   "source": "ontology",
+   "test": "Available cash (1301) divided by account market value (1303) is at or above the threshold on a non-reserve account.",
+   "ontology": {
+    "objects": [
+     "Account",
+     "Holding"
+    ],
+    "daily_fields": [
+     1301,
+     1303
+    ],
+    "cash_flags": [
+     "CASH-USD",
+     "is_cash_equivalent"
+    ]
+   },
+   "threshold": {
+    "value": 5,
+    "unit": "percent of account value",
+    "status": "proposed"
+   }
+  },
+  {
+   "id": "recent_inflow",
+   "group": "data",
+   "label": "New money arrived in the last 90 days",
+   "source": "ontology",
+   "test": "Net inflows (Cash Deposit, Journal In, Transfer In, ACAT In, Contribution) in 90 days are at or above the threshold share of household value.",
+   "ontology": {
+    "objects": [
+     "Transaction"
+    ],
+    "fields": [
+     "external_flow_affect",
+     "type",
+     "settle_date"
+    ],
+    "rule": "always bound by id_object_account and a settle_date range"
+   },
+   "threshold": {
+    "value": 5,
+    "unit": "percent of household value",
+    "status": "proposed"
+   }
+  },
+  {
+   "id": "pretax_retirement_balance",
+   "group": "data",
+   "label": "Large pre-tax retirement balances",
+   "source": "ontology",
+   "test": "Traditional IRA, SEP, SIMPLE and similar pre-tax registrations are at or above the threshold share of managed value.",
+   "ontology": {
+    "objects": [
+     "Account"
+    ],
+    "fields": [
+     "account_type",
+     "account_category",
+     "account_sub_category"
+    ]
+   },
+   "threshold": {
+    "value": 40,
+    "unit": "percent of managed value",
+    "status": "proposed"
+   }
+  },
+  {
+   "id": "asset_location_mix",
+   "group": "data",
+   "label": "Taxable, pre-tax and Roth accounts all exist",
+   "source": "ontology",
+   "test": "The linked accounts span at least two of taxable, pre-tax and Roth registrations, so placement across account types matters.",
+   "ontology": {
+    "objects": [
+     "Account"
+    ],
+    "fields": [
+     "account_type",
+     "account_category"
+    ]
+   }
+  },
+  {
+   "id": "has_529",
+   "group": "data",
+   "label": "A 529 plan is linked",
+   "source": "ontology",
+   "test": "A linked account has a 529 registration (managed or client-linked outside account).",
+   "ontology": {
+    "objects": [
+     "Account"
+    ],
+    "fields": [
+     "account_type",
+     "account_sub_category"
+    ]
+   }
+  },
+  {
+   "id": "has_hsa",
+   "group": "data",
+   "label": "An HSA is linked",
+   "source": "ontology",
+   "test": "A linked account has an HSA registration.",
+   "ontology": {
+    "objects": [
+     "Account"
+    ],
+    "fields": [
+     "account_type"
+    ]
+   }
+  },
+  {
+   "id": "has_annuity",
+   "group": "data",
+   "label": "An annuity is linked",
+   "source": "ontology",
+   "test": "A linked account is an annuity. Value per the Account valuation rule; never counted in asset-class allocation.",
+   "ontology": {
+    "objects": [
+     "Account",
+     "Holding"
+    ],
+    "fields": [
+     "account_sub_category"
+    ]
+   }
+  },
+  {
+   "id": "has_alternatives",
+   "group": "data",
+   "label": "Alternative investments are held",
+   "source": "ontology",
+   "test": "Holdings include Alternative instruments (identify by alternative_id or instrument_type).",
+   "ontology": {
+    "objects": [
+     "Holding",
+     "Alternative"
+    ],
+    "fields": [
+     "instrument_type",
+     "alternative_id"
+    ]
+   }
+  },
+  {
+   "id": "has_trust_or_entity_account",
+   "group": "data",
+   "label": "Trust or entity accounts exist",
+   "source": "ontology",
+   "test": "A linked account is a trust, entity or corporate registration, usually found by Tier 2 or Tier 3 of the linkage sweep.",
+   "ontology": {
+    "objects": [
+     "Account"
+    ],
+    "fields": [
+     "account_type",
+     "resolved_entity_id",
+     "relationship_account_id"
+    ]
+   }
+  },
+  {
+   "id": "missing_beneficiary",
+   "group": "data",
+   "label": "An eligible account has no beneficiary on file",
+   "source": "ontology",
+   "test": "A retirement, TOD or POD eligible account has no Beneficiary rows.",
+   "ontology": {
+    "objects": [
+     "Beneficiary",
+     "Account"
+    ],
+    "join": "custodian_account_id"
+   }
+  },
+  {
+   "id": "held_away_employer_plan",
+   "group": "data",
+   "label": "An employer plan sits outside Farther",
+   "source": "ontology",
+   "test": "A Tier 4 client-linked outside account is a 401(k), 403(b), 457 or similar. Show as held away, never in managed totals, with its as-of date.",
+   "ontology": {
+    "objects": [
+     "Account"
+    ],
+    "tier": "Tier 4 (id_vendor plaid, match on client_id first 15 digits)"
+   }
+  },
+  {
+   "id": "held_away_accounts",
+   "group": "data",
+   "label": "Outside accounts are linked",
+   "source": "ontology",
+   "test": "Any Tier 4 outside account (bank, card, brokerage, 401(k), 529, HSA). Flag STALE when older than 30 days.",
+   "ontology": {
+    "objects": [
+     "Account"
+    ],
+    "tier": "Tier 4"
+   }
+  },
+  {
+   "id": "taxable_bond_holdings",
+   "group": "data",
+   "label": "Taxable bonds sit in taxable accounts",
+   "source": "ontology",
+   "test": "Bond holdings in taxable registrations, which raises the municipal versus taxable question.",
+   "ontology": {
+    "objects": [
+     "Holding",
+     "Bond"
+    ],
+    "fields": [
+     "instrument_type"
+    ]
+   }
+  },
+  {
+   "id": "household_uhnw",
+   "group": "data",
+   "label": "Household is in the UHNW range",
+   "source": "ontology",
+   "test": "Managed value plus linked held-away value is at or above the threshold. Held-away stays in its own line.",
+   "ontology": {
+    "objects": [
+     "Account"
+    ],
+    "daily_fields": [
+     277,
+     1303
+    ]
+   },
+   "threshold": {
+    "value": 30000000,
+    "unit": "USD",
+    "status": "proposed"
+   }
+  },
+  {
+   "id": "fee_conversation",
+   "group": "data",
+   "label": "Fees are in question",
+   "source": "ontology",
+   "test": "Management Fee transactions or fee schedule are part of what the client asked about.",
+   "ontology": {
+    "objects": [
+     "Transaction",
+     "Schedule"
+    ],
+    "fields": [
+     "type",
+     "custodian_account_id"
+    ]
+   },
+   "note": "Usually arrives as an intent, not a data trigger."
+  },
+  {
+   "id": "age_rmd_window",
+   "group": "plan",
+   "label": "Client is at or near RMD age",
+   "source": "advisor",
+   "test": "Age is at or within one year of the RMD start age. Age comes from the plan or the advisor. Do not pull date of birth from the Ontology unless the advisor asks."
+  },
+  {
+   "id": "age_pre_retirement",
+   "group": "plan",
+   "label": "Retirement is within about five years",
+   "source": "plan",
+   "test": "Planned retirement is within the threshold from the plan, meeting notes or the advisor.",
+   "threshold": {
+    "value": 5,
+    "unit": "years",
+    "status": "proposed"
+   }
+  },
+  {
+   "id": "retired",
+   "group": "plan",
+   "label": "Client is retired and drawing income",
+   "source": "plan",
+   "test": "Plan or notes show the household is retired."
+  },
+  {
+   "id": "age_medicare_ss_window",
+   "group": "plan",
+   "label": "Client is 62 to 70, near Social Security or Medicare decisions",
+   "source": "advisor",
+   "test": "Age or enrollment dates from the plan or the advisor."
+  },
+  {
+   "id": "employer_equity_comp",
+   "group": "plan",
+   "label": "Client holds RSUs, options or an ESPP",
+   "source": "plan",
+   "test": "Plan, notes or advisor name equity compensation (grant type, vesting, strike)."
+  },
+  {
+   "id": "founder_or_private_stock",
+   "group": "plan",
+   "label": "Founder or early-stage shareholder",
+   "source": "crm",
+   "test": "Notes show founder status, private company shares or a 30-day election window."
+  },
+  {
+   "id": "business_owner",
+   "group": "plan",
+   "label": "Client owns a business",
+   "source": "crm",
+   "test": "Notes, plan or return show business ownership or Schedule C or K-1 income."
+  },
+  {
+   "id": "business_sale_pending",
+   "group": "event",
+   "label": "A business sale or exit is coming",
+   "source": "crm",
+   "test": "Notes show a letter of intent, buyer talks or a planned exit within about 24 months."
+  },
+  {
+   "id": "charitable_intent",
+   "group": "plan",
+   "label": "Client gives or wants to give",
+   "source": "crm",
+   "test": "Notes, plan or return show charitable giving or intent."
+  },
+  {
+   "id": "estate_planning_need",
+   "group": "plan",
+   "label": "Estate or trust planning is open",
+   "source": "plan",
+   "test": "Estate value near or above the exemption, a missing or old estate document, or the client asked."
+  },
+  {
+   "id": "children_education_planning",
+   "group": "plan",
+   "label": "Education costs are ahead",
+   "source": "plan",
+   "test": "Plan or notes show children or grandchildren heading to college."
+  },
+  {
+   "id": "multigenerational_family",
+   "group": "plan",
+   "label": "Several generations are in the picture",
+   "source": "crm",
+   "test": "Household map shows children, grandchildren or parents as decision-makers or beneficiaries."
+  },
+  {
+   "id": "cross_border_ties",
+   "group": "plan",
+   "label": "Foreign residency, citizenship or assets",
+   "source": "crm",
+   "test": "Notes or plan show non-U.S. ties."
+  },
+  {
+   "id": "life_event_divorce",
+   "group": "event",
+   "label": "Divorce or separation",
+   "source": "crm",
+   "test": "Meeting notes or advisor name it. Sensitive: default to no people on the cover."
+  },
+  {
+   "id": "life_event_inheritance",
+   "group": "event",
+   "label": "Inheritance received or expected",
+   "source": "crm",
+   "test": "Meeting notes or advisor name it."
+  },
+  {
+   "id": "life_event_death_of_spouse",
+   "group": "event",
+   "label": "Death of a spouse or family member",
+   "source": "crm",
+   "test": "Meeting notes or advisor name it. Sensitive: default to no people on the cover."
+  },
+  {
+   "id": "life_event_job_change",
+   "group": "event",
+   "label": "Job change, job loss or early retirement",
+   "source": "crm",
+   "test": "Meeting notes or advisor name it."
+  },
+  {
+   "id": "life_event_home_purchase",
+   "group": "event",
+   "label": "Home purchase or major property decision",
+   "source": "crm",
+   "test": "Meeting notes or plan."
+  },
+  {
+   "id": "aging_parent_care",
+   "group": "event",
+   "label": "Caring for an aging parent",
+   "source": "crm",
+   "test": "Meeting notes or advisor name it."
+  },
+  {
+   "id": "cognitive_concern",
+   "group": "event",
+   "label": "Signs of diminished capacity or exploitation",
+   "source": "advisor",
+   "test": "Advisor names it. Sensitive: route to the elder planning skill and the firm's escalation path; no people on the cover."
+  },
+  {
+   "id": "fear_or_behavior_concern",
+   "group": "event",
+   "label": "Client is anxious, tempted to sell or chasing performance",
+   "source": "crm",
+   "test": "Notes show worry about a drop, a wish to move to cash, or performance chasing."
+  },
+  {
+   "id": "debt_decision",
+   "group": "plan",
+   "label": "Pay down debt or invest",
+   "source": "plan",
+   "test": "Plan or notes show a mortgage, loan or card balance in the decision. Tier 4 liabilities appear as balances owed and stay out of asset totals."
+  },
+  {
+   "id": "insurance_review_due",
+   "group": "plan",
+   "label": "Coverage has not been reviewed lately",
+   "source": "plan",
+   "test": "Policy review date older than the firm's review cycle, or the advisor asks."
+  },
+  {
+   "id": "liquidity_event_expected",
+   "group": "event",
+   "label": "A large liquidity event is expected",
+   "source": "crm",
+   "test": "Sale, IPO, vesting cliff or inheritance with a date."
+  },
+  {
+   "id": "prospect_first_meeting",
+   "group": "event",
+   "label": "Prospect meeting is coming",
+   "source": "crm",
+   "test": "CRM shows a prospect with a meeting on the calendar."
+  },
+  {
+   "id": "new_client_onboarding",
+   "group": "event",
+   "label": "Client signed within about 90 days",
+   "source": "crm",
+   "test": "CRM start date is recent."
+  },
+  {
+   "id": "review_due",
+   "group": "plan",
+   "label": "A review is due",
+   "source": "crm",
+   "test": "Last review date is older than the service tier's cycle."
+  },
+  {
+   "id": "group_event",
+   "group": "event",
+   "label": "A seminar, webinar or workshop is planned",
+   "source": "advisor",
+   "test": "Advisor names an event, audience and date."
+  },
+  {
+   "id": "women_in_transition",
+   "group": "event",
+   "label": "Client is navigating a major transition",
+   "source": "advisor",
+   "test": "Advisor frames the audience that way."
+  },
+  {
+   "id": "market_drawdown",
+   "group": "market",
+   "label": "Broad market is in a meaningful drop",
+   "source": "market",
+   "test": "S&P 500 is at least the threshold below its high, from a dated primary source at run time.",
+   "threshold": {
+    "value": 10,
+    "unit": "percent",
+    "status": "proposed"
+   }
+  },
+  {
+   "id": "market_at_highs",
+   "group": "market",
+   "label": "Broad market is near record highs",
+   "source": "market",
+   "test": "S&P 500 is within the threshold of its high, from a dated primary source at run time.",
+   "threshold": {
+    "value": 2,
+    "unit": "percent",
+    "status": "proposed"
+   }
+  },
+  {
+   "id": "rates_changing",
+   "group": "market",
+   "label": "Rates are moving",
+   "source": "market",
+   "test": "The Fed changed rates at its latest meeting or is expected to, from a dated primary source."
+  },
+  {
+   "id": "inflation_concern",
+   "group": "market",
+   "label": "Inflation is in the conversation",
+   "source": "market",
+   "test": "Latest CPI is above the firm's comfort level or the client raised it."
+  },
+  {
+   "id": "season_tax_filing",
+   "group": "calendar",
+   "label": "Tax filing season",
+   "source": "calendar",
+   "test": "Date falls between January 1 and April 15."
+  },
+  {
+   "id": "season_year_end",
+   "group": "calendar",
+   "label": "Year-end planning window",
+   "source": "calendar",
+   "test": "Date falls between October 1 and December 31."
+  },
+  {
+   "id": "season_open_enrollment",
+   "group": "calendar",
+   "label": "Open enrollment window",
+   "source": "calendar",
+   "test": "Date falls between October 15 and December 7 (Medicare). Employer windows vary; confirm with the client."
+  }
+ ]
+}

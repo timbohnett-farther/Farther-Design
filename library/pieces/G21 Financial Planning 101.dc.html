@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="../ds/colors_and_type.css">
+<link rel="stylesheet" href="../ds/styles.css">
+<script src="../../components/bundle.js"></script>
+
+<style>html,body{margin:0;background:#1f2a36}a{color:#3B5A69}a:hover{color:#31465C}section *{box-sizing:border-box}section p,section h1,section h2,section h3,section ul{margin:0}section ul{padding:0 0 0 1.2em;display:flex;flex-direction:column;gap:6px}section table{width:100%;border-collapse:collapse}section th,section td{padding:.35em .6em;border-bottom:1px solid #E3D3C5;text-align:left;vertical-align:top}section svg{display:block;flex:none}section>div>:not([style*="position:absolute"]){position:relative}</style>
+</helmet>
+<x-import component-from-global-scope="deck-stage" from="./deck-stage.js" width="1920" height="1080" hint-size="100%,100%">
+<section data-label="01 Cover" data-speaker-notes="Welcome. This is a short walk through the foundations every financial plan rests on: knowing where you stand, building a safety net, handling debt, letting time compound, choosing a mix, using the right accounts, understanding your own risk, and keeping beneficiary forms current. Every figure in this deck comes from Farther’s client education library and is labeled where it is hypothetical. Replace the bracketed advisor fields and the headshot before presenting." style="background:#1F2A36;overflow:hidden"><div style="position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;background:#1F2A36">
+<div style="position:absolute;inset:0;background:url(/_blob/c0f2cb9d75615b394996b6726c8effa5) center/cover"></div>
+<div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,18,26,.45) 0%,rgba(12,18,26,.15) 55%,rgba(12,18,26,0) 100%)"></div>
+<div style="position:absolute;left:0;right:0;top:420px;bottom:0;background:linear-gradient(180deg,rgba(12,18,26,0) 0%,rgba(12,18,26,.66) 42%,rgba(12,18,26,.92) 100%)"></div>
+<div style="position:absolute;left:119px;bottom:236px;width:1480px;display:flex;flex-direction:column;gap:26px">
+<div style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:.16em;text-transform:uppercase;color:#B6D0ED">Client education · Cornerstone series</div>
+<div style="width:73px;height:3px;background:#B6D0ED"></div>
+<div style="font-family:'ABC Arizona Text',Georgia,serif;font-weight:300;font-size:112px;line-height:1.04;letter-spacing:-.02em;color:#FFFFFF;text-wrap:pretty">Financial Planning 101</div>
+<div style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-size:32px;line-height:1.4;color:#F8F4F0;max-width:1240px"></div>
+</div>
+<div style="position:absolute;left:119px;bottom:82px;display:flex;flex-direction:column;gap:8px;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-size:24px;line-height:1.35;color:#F8F4F0"><div data-advisor="name-caps" style="font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:#F8F4F0;white-space:nowrap">Advisor Name</div><div>Client education · farther.com</div></div>
+<img src="../assets/wordmark-iw-light.svg" alt="Farther Intelligent Wealth" style="position:absolute;right:119px;bottom:82px;width:170px;display:block">
+</div></section>
+<section data-label="02 Where you stand" data-speaker-notes="Everything starts here. Net worth is simply what you own minus what you owe. In this hypothetical household, $1.75 million of assets less $350,000 of debt leaves $1.4 million. The point is not the number itself; it is tracking it every year so you can see the trend, catch debt growing faster than assets, and spot assets you are not using." style="background:#F8F4F0;overflow:hidden"><div style="position:relative;width:1920px;height:1080px;box-sizing:border-box;background:#F8F4F0;color:#333333;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;padding:140px 128px 200px;display:flex;flex-direction:column;gap:44px"><img data-deck-header src="../assets/wordmark-iw-dark.svg" alt="Farther Intelligent Wealth" style="position:absolute;left:100px;top:46px;width:118px;display:block"><div data-deck-header style="position:absolute;right:100px;top:56px;max-width:1100px;text-align:right;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:.16em;text-transform:uppercase;color:#37516D;white-space:nowrap">Financial Planning 101</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:4px;text-transform:uppercase;color:#567EA1">01 · Where you stand today</p>
+<h2 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:64px;font-weight:300;line-height:1.1;letter-spacing:-2px;color:#333333;width:1500px">Financial planning starts with a clear picture of what you have</h2>
+</div>
+<div style="display:flex;gap:56px;flex:1">
+<div style="width:600px;display:flex;flex-direction:column;gap:36px">
+<p style="font-size:28px;line-height:1.4;color:#4F4F4F">A net worth statement lists everything you own and subtracts everything you owe. It is the complete picture across every account, property and debt.</p>
+<div style="display:flex;gap:14px;align-items:center">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:26px;color:#F8F4F0;background:#31465C;padding:12px 22px;border-radius:999px">Assets</p>
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:40px;color:#3B5A69">−</p>
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:26px;color:#333333;background:#E3D3C5;padding:12px 22px;border-radius:999px">Liabilities</p>
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:40px;color:#3B5A69">=</p>
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:26px;color:#F8F4F0;background:#3B5A69;padding:12px 22px;border-radius:999px">Net worth</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px;border-top:1px solid #D1B6A0;padding:28px 0 0 0">
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:112px;font-weight:300;line-height:1.0;letter-spacing:-3px;color:#3B5A69">$1,400,000</p>
+<p style="font-size:28px;line-height:1.3;color:#333333">net worth in this example</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:26px;background:#F3EAE2;border:1px solid #F3EAE2;border-radius:12px;padding:40px 48px">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<h3 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:36px;font-weight:300;color:#333333">The statement in three bars</h3>
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#9F8E75">Hypothetical</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between"><p style="font-size:28px;color:#4F4F4F">Total assets</p><p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:28px;color:#333333">$1,750,000</p></div>
+<div style="display:flex;height:40px;background:#E3D3C5;border-radius:6px"><div style="width:100%;background:#31465C;border-radius:6px"></div></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between"><p style="font-size:28px;color:#4F4F4F">Total liabilities</p><p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:28px;color:#333333">$350,000</p></div>
+<div style="display:flex;height:40px;background:#E3D3C5;border-radius:6px"><div style="width:20%;background:#9F8E75;border-radius:6px"></div><div style="width:80%"></div></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between"><p style="font-size:28px;color:#4F4F4F">Net worth</p><p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:28px;color:#3B5A69">$1,400,000</p></div>
+<div style="display:flex;height:40px;background:#E3D3C5;border-radius:6px"><div style="width:80%;background:#3B5A69;border-radius:6px"></div><div style="width:20%"></div></div>
+</div>
+<p style="font-size:24px;line-height:1.35;color:#5B6A71">Assets: $450,000 cash and investments, $600,000 retirement accounts, $700,000 home. Liabilities: $300,000 mortgage, $50,000 other debt.</p>
+</div>
+</div>
+
+
+<p style="position:absolute;left:128px;top:934px;width:1500px;font-size:15px;line-height:1.45;color:#476F82">Illustration: hypothetical household for educational purposes; does not represent an actual client. Retirement balances are shown before income tax; home value is an estimate before selling costs.</p>
+<div style="position:absolute;right:128px;top:928px;display:flex;align-items:center;gap:16px;font-size:24px;color:#333333"><img src="../assets/wordmark-navy.svg" alt="Farther" style="width:55px;height:20px;display:block">02</div>
+
+</div></section>
+<section data-label="03 Safety net" data-speaker-notes="An emergency fund is cash set aside for job loss, medical bills or urgent repairs, held somewhere safe and liquid. Size it on essential expenses, not total spending. With $6,000 a month of essentials, three to six months is $18,000 to $36,000 for a stable dual-income household, and six to twelve months is $36,000 to $72,000 for single or variable income. Without it, a surprise lands on a credit card or forces a sale at a bad time." style="background:#F8F4F0;overflow:hidden"><div style="position:relative;width:1920px;height:1080px;box-sizing:border-box;background:#F8F4F0;color:#333333;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;padding:140px 128px 200px;display:flex;flex-direction:column;gap:44px"><img data-deck-header src="../assets/wordmark-iw-dark.svg" alt="Farther Intelligent Wealth" style="position:absolute;left:100px;top:46px;width:118px;display:block"><div data-deck-header style="position:absolute;right:100px;top:56px;max-width:1100px;text-align:right;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:.16em;text-transform:uppercase;color:#37516D;white-space:nowrap">Financial Planning 101</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:4px;text-transform:uppercase;color:#567EA1">02 · Build your safety net first</p>
+<h2 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:64px;font-weight:300;line-height:1.1;letter-spacing:-2px;color:#333333;width:1500px">Before you invest, protect yourself from the unexpected</h2>
+</div>
+<div style="display:flex;gap:48px;flex:1">
+<div style="width:640px;display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-direction:column;gap:8px;background:#F3EAE2;border:1px solid #F3EAE2;border-radius:12px;padding:28px 32px">
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:56px;font-weight:300;line-height:1.05;letter-spacing:-1px;color:#3B5A69">3–6 months</p>
+<p style="font-size:26px;line-height:1.35;color:#4F4F4F">of essential expenses for dual-income households with stable employment</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;background:#F3EAE2;border:1px solid #F3EAE2;border-radius:12px;padding:28px 32px">
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:56px;font-weight:300;line-height:1.05;letter-spacing:-1px;color:#31465C">6–12 months</p>
+<p style="font-size:26px;line-height:1.35;color:#4F4F4F">for single-income households, business owners and variable income</p>
+</div>
+<div style="display:flex;gap:20px;align-items:start;padding:8px 4px 0 4px">
+<svg aria-label="Warning" width="40" height="40" viewBox="0 0 40 40" style="width:40px;height:40px;flex:none"><path d="M20 4 L37 35 L3 35 Z" fill="none" stroke="#567EA1" stroke-width="2.5" stroke-linejoin="round"/><line x1="20" y1="15" x2="20" y2="25" stroke="#567EA1" stroke-width="2.5" stroke-linecap="round"/><circle cx="20" cy="30" r="1.6" fill="#B68A4C"/></svg>
+<p style="font-size:26px;line-height:1.35;color:#333333;width:560px">Without a reserve, a $15,000 surprise carried on a ~22% card costs about <b>$3,300 or more a year</b> in interest.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:24px;background:#F3EAE2;border:1px solid #F3EAE2;border-radius:12px;padding:36px 44px">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<h3 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:34px;font-weight:300;color:#333333">Target reserve on $6,000 a month of essentials</h3>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between"><p style="font-size:26px;color:#4F4F4F">Dual income, stable</p><p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:26px;color:#3B5A69">$18,000–$36,000</p></div>
+<div style="display:flex;height:40px;background:#E3D3C5;border-radius:6px"><div style="width:22.5%"></div><div style="width:22.5%;background:#779AB9;border-radius:6px"></div><div style="width:55%"></div></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between"><p style="font-size:26px;color:#4F4F4F">Single or variable income</p><p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:26px;color:#31465C">$36,000–$72,000</p></div>
+<div style="display:flex;height:40px;background:#E3D3C5;border-radius:6px"><div style="width:45%"></div><div style="width:45%;background:#31465C;border-radius:6px"></div><div style="width:10%"></div></div>
+</div>
+<div style="display:flex;justify-content:space-between"><p style="font-size:24px;color:#6D6D6D">$0</p><p style="font-size:24px;color:#6D6D6D">$20k</p><p style="font-size:24px;color:#6D6D6D">$40k</p><p style="font-size:24px;color:#6D6D6D">$60k</p><p style="font-size:24px;color:#6D6D6D">$80k</p></div>
+<div style="display:flex;flex-direction:column;gap:6px;border-top:1px solid #E3D3C5;padding:22px 0 0 0">
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:84px;font-weight:300;line-height:1.0;letter-spacing:-2px;color:#3B5A69">$18,000–$72,000</p>
+<p style="font-size:26px;color:#333333">depending on household type</p>
+</div>
+</div>
+</div>
+
+
+<p style="position:absolute;left:128px;top:934px;width:1500px;font-size:15px;line-height:1.45;color:#476F82">Sources: Board of Governors of the Federal Reserve System, Consumer Credit G.19, Oct 7, 2026 release (interest rate on credit card plans, accounts assessed interest: 22.36%, Aug 2026); FDIC, Deposit Insurance ($250,000 per depositor, per insured bank, per ownership category), fdic.gov. Reserve multiples are planning guidelines, not regulatory requirements. Hypothetical illustration.</p>
+<div style="position:absolute;right:128px;top:928px;display:flex;align-items:center;gap:16px;font-size:24px;color:#333333"><img src="../assets/wordmark-navy.svg" alt="Farther" style="width:55px;height:20px;display:block">03</div>
+
+</div></section>
+<section data-label="04 Debt" data-speaker-notes="This is a comparison, not a rule. A credit card at 22% is a cost you know; a 7% return is a hope, not a guarantee. Investing while carrying that balance loses about 15 cents per dollar a year. Lower-rate debt like many mortgages is a closer call, and things like deductibility, variable rates and how much you value being debt-free can change the answer. Capture any employer match and keep your reserve before accelerating payoff." style="background:#F8F4F0;overflow:hidden"><div style="position:relative;width:1920px;height:1080px;box-sizing:border-box;background:#F8F4F0;color:#333333;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;padding:140px 128px 200px;display:flex;flex-direction:column;gap:44px"><img data-deck-header src="../assets/wordmark-iw-dark.svg" alt="Farther Intelligent Wealth" style="position:absolute;left:100px;top:46px;width:118px;display:block"><div data-deck-header style="position:absolute;right:100px;top:56px;max-width:1100px;text-align:right;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:.16em;text-transform:uppercase;color:#37516D;white-space:nowrap">Financial Planning 101</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:4px;text-transform:uppercase;color:#567EA1">03 · Getting debt right</p>
+<h2 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:64px;font-weight:300;line-height:1.1;letter-spacing:-2px;color:#333333;width:1500px">High-interest debt costs more than most investments return</h2>
+</div>
+<div style="display:flex;gap:48px;flex:1">
+<div style="width:720px;display:flex;flex-direction:column;gap:24px">
+<p style="font-size:26px;line-height:1.4;color:#4F4F4F">The math framework: compare each debt’s after-tax rate with the return you can reasonably expect, then retire anything above that line first.</p>
+<table style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-size:24px;color:#333333">
+<tr style="background:#E3D3C5"><th style="width:44%;text-align:left">Debt rate</th><th style="width:56%;text-align:left">Default leaning</th></tr>
+<tr><td>Above expected return</td><td>Pay down first (credit cards)</td></tr>
+<tr><td>Near expected return</td><td>Either is defensible (many mortgages)</td></tr>
+<tr><td>Below expected return</td><td>Investing generally has the edge</td></tr>
+</table>
+<p style="font-size:24px;line-height:1.4;color:#333333;background:#EBF0F3;padding:20px 24px;border-radius:12px">A rate comparison, not a universal rule: deductibility, variable rates, liquidity and comfort with debt can shift the answer.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:26px;background:#F3EAE2;border:1px solid #F3EAE2;border-radius:12px;padding:36px 44px">
+<h3 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:34px;font-weight:300;color:#333333">The rate you pay vs. the return you hope for</h3>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;align-items:end"><p style="font-size:26px;color:#4F4F4F">Credit card rate, a known cost</p><p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:56px;line-height:1.0;color:#A42843">22%</p></div>
+<div style="display:flex;height:52px;background:#E3D3C5;border-radius:6px"><div style="width:100%;background:#CE3657;border-radius:6px"></div></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;align-items:end"><p style="font-size:26px;color:#4F4F4F">Hypothetical investment return</p><p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:56px;line-height:1.0;color:#3B5A69">~7%</p></div>
+<div style="display:flex;height:52px;background:#E3D3C5;border-radius:6px"><div style="width:31.8%;background:#3B5A69;border-radius:6px"></div><div style="width:68.2%"></div></div>
+</div>
+<div style="display:flex;gap:20px;align-items:center;border-top:1px solid #E3D3C5;padding:22px 0 0 0">
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:84px;font-weight:300;line-height:1.0;letter-spacing:-2px;color:#A42843">~15¢</p>
+<p style="font-size:26px;line-height:1.35;color:#333333;width:420px">lost per dollar each year by investing while carrying a 22% balance, before taxes</p>
+</div>
+</div>
+</div>
+
+
+<p style="position:absolute;left:128px;top:934px;width:1500px;font-size:15px;line-height:1.45;color:#476F82">Sources: Board of Governors of the Federal Reserve System, Consumer Credit G.19, Oct 7, 2026 release (credit card plans, accounts assessed interest, 22.36%, Aug 2026); Freddie Mac, Primary Mortgage Market Survey, week of Oct 22, 2026; IRS Publication 936. ~7% is a hypothetical return for a stock-heavy portfolio before taxes and fees, not a projection or guarantee.</p>
+<div style="position:absolute;right:128px;top:928px;display:flex;align-items:center;gap:16px;font-size:24px;color:#333333"><img src="../assets/wordmark-navy.svg" alt="Farther" style="width:55px;height:20px;display:block">04</div>
+
+</div></section>
+<section data-label="05 Starting early" data-speaker-notes="Both savers put in exactly $200,000. Saver A contributes from 25 to 44 and then stops; Saver B contributes from 45 to 64. At a steady hypothetical 7%, Saver A ends with about $1.7 million and Saver B about $438,000, nearly four times less. Time is the one input you cannot add later. These are illustrations, not projections; real returns vary from year to year." style="background:#2C3B4E;overflow:hidden"><div style="position:relative;width:1920px;height:1080px;box-sizing:border-box;background:linear-gradient(120deg,#31465C 0%,#4D6A87 55%,#779AB9 100%);color:#F8F4F0;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;padding:140px 128px 200px;display:flex;flex-direction:column;gap:44px"><img data-deck-header src="../assets/wordmark-iw-light.svg" alt="Farther Intelligent Wealth" style="position:absolute;left:100px;top:46px;width:118px;display:block"><div data-deck-header style="position:absolute;right:100px;top:56px;max-width:1100px;text-align:right;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:.16em;text-transform:uppercase;color:#DCE6EE;white-space:nowrap">Financial Planning 101</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:4px;text-transform:uppercase;color:#CBDCF2">04 · The power of starting early</p>
+<h2 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:64px;font-weight:300;line-height:1.1;letter-spacing:-2px;color:#FCFBFA;width:1560px">Starting 20 years earlier can more than double your ending balance</h2>
+</div>
+<div style="display:flex;gap:48px;flex:1">
+<div style="width:520px;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#CBDCF2">Saver A · started at 25</p>
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:80px;font-weight:300;line-height:1.0;letter-spacing:-2px;color:#FCFBFA;white-space:nowrap">~$1,697,000</p>
+<p style="font-size:24px;line-height:1.35;color:#F2EAE2">$10,000 a year at ages 25–44, then left to grow</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#DDCCAB">Saver B · started at 45</p>
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:80px;font-weight:300;line-height:1.0;letter-spacing:-2px;color:#DDCCAB;white-space:nowrap">~$438,000</p>
+<p style="font-size:24px;line-height:1.35;color:#F2EAE2">$10,000 a year at ages 45–64</p>
+</div>
+<p style="font-size:26px;line-height:1.35;color:#FCFBFA;border-top:1px solid #779AB9;padding:20px 0 0 0">Same <b>$200,000</b> contributed by each. A <b>~$1,259,000</b> gap at 65, created by when they started.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;border:1px solid #E3D3C5;border-radius:12px;padding:32px 36px">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<div style="display:flex;gap:28px;align-items:center">
+<div style="width:36px;height:6px;background:#31465C"></div><p style="font-size:24px;color:#333333">Saver A</p>
+<div style="width:36px;height:6px;background:#9F8E75"></div><p style="font-size:24px;color:#333333">Saver B</p>
+</div>
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#885546;background:#F2EAE2;padding:6px 16px;border-radius:999px">Hypothetical illustration</p>
+</div>
+<div style="position:relative;width:1024px;height:370px">
+<svg aria-label="Line chart of account value from age 25 to 65. Saver A, contributing at ages 25 to 44, grows to about 1.7 million dollars. Saver B, contributing at ages 45 to 64, reaches about 438 thousand dollars." width="880" height="320" viewBox="0 0 880 320" style="position:absolute;left:120px;top:10px;width:880px;height:320px">
+<line x1="0" y1="53.3" x2="880" y2="53.3" stroke="#E3D3C5" stroke-width="1"/>
+<line x1="0" y1="142.2" x2="880" y2="142.2" stroke="#E3D3C5" stroke-width="1"/>
+<line x1="0" y1="231.1" x2="880" y2="231.1" stroke="#E3D3C5" stroke-width="1"/>
+<line x1="0" y1="319" x2="880" y2="319" stroke="#B3A791" stroke-width="2"/>
+<line x1="440" y1="0" x2="440" y2="320" stroke="#B3A791" stroke-width="2" stroke-dasharray="6 8"/>
+<path d="M0.0,320.0 L22.0,318.1 L44.0,316.1 L66.0,313.9 L88.0,311.6 L110.0,309.1 L132.0,306.4 L154.0,303.5 L176.0,300.5 L198.0,297.2 L220.0,293.7 L242.0,290.0 L264.0,286.0 L286.0,281.7 L308.0,277.1 L330.0,272.2 L352.0,267.0 L374.0,261.3 L396.0,255.3 L418.0,248.9 L440.0,242.0 L462.0,236.6 L484.0,230.7 L506.0,224.5 L528.0,217.8 L550.0,210.6 L572.0,203.0 L594.0,194.8 L616.0,186.0 L638.0,176.6 L660.0,166.6 L682.0,155.9 L704.0,144.4 L726.0,132.1 L748.0,118.9 L770.0,104.8 L792.0,89.8 L814.0,73.7 L836.0,56.4 L858.0,38.0 L880.0,18.2 L880,320 L0,320 Z" fill="#D0DBE7" fill-opacity="0.55"/>
+<path d="M0.0,320.0 L22.0,320.0 L44.0,320.0 L66.0,320.0 L88.0,320.0 L110.0,320.0 L132.0,320.0 L154.0,320.0 L176.0,320.0 L198.0,320.0 L220.0,320.0 L242.0,320.0 L264.0,320.0 L286.0,320.0 L308.0,320.0 L330.0,320.0 L352.0,320.0 L374.0,320.0 L396.0,320.0 L418.0,320.0 L440.0,320.0 L462.0,318.1 L484.0,316.1 L506.0,313.9 L528.0,311.6 L550.0,309.1 L572.0,306.4 L594.0,303.5 L616.0,300.5 L638.0,297.2 L660.0,293.7 L682.0,290.0 L704.0,286.0 L726.0,281.7 L748.0,277.1 L770.0,272.2 L792.0,267.0 L814.0,261.3 L836.0,255.3 L858.0,248.9 L880.0,242.0" fill="none" stroke="#9F8E75" stroke-width="5" stroke-linejoin="round"/>
+<path d="M0.0,320.0 L22.0,318.1 L44.0,316.1 L66.0,313.9 L88.0,311.6 L110.0,309.1 L132.0,306.4 L154.0,303.5 L176.0,300.5 L198.0,297.2 L220.0,293.7 L242.0,290.0 L264.0,286.0 L286.0,281.7 L308.0,277.1 L330.0,272.2 L352.0,267.0 L374.0,261.3 L396.0,255.3 L418.0,248.9 L440.0,242.0 L462.0,236.6 L484.0,230.7 L506.0,224.5 L528.0,217.8 L550.0,210.6 L572.0,203.0 L594.0,194.8 L616.0,186.0 L638.0,176.6 L660.0,166.6 L682.0,155.9 L704.0,144.4 L726.0,132.1 L748.0,118.9 L770.0,104.8 L792.0,89.8 L814.0,73.7 L836.0,56.4 L858.0,38.0 L880.0,18.2" fill="none" stroke="#31465C" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="874" cy="18.2" r="9" fill="#31465C"/>
+<circle cx="874" cy="242" r="9" fill="#9F8E75"/>
+</svg>
+<p style="position:absolute;left:0px;top:47px;width:104px;font-size:24px;text-align:right;color:#6D6D6D">$1.5M</p>
+<p style="position:absolute;left:0px;top:136px;width:104px;font-size:24px;text-align:right;color:#6D6D6D">$1.0M</p>
+<p style="position:absolute;left:0px;top:225px;width:104px;font-size:24px;text-align:right;color:#6D6D6D">$0.5M</p>
+<p style="position:absolute;left:0px;top:313px;width:104px;font-size:24px;text-align:right;color:#6D6D6D">$0</p>
+<p style="position:absolute;left:80px;top:338px;width:80px;font-size:24px;text-align:center;color:#6D6D6D">25</p>
+<p style="position:absolute;left:300px;top:338px;width:80px;font-size:24px;text-align:center;color:#6D6D6D">35</p>
+<p style="position:absolute;left:520px;top:338px;width:80px;font-size:24px;text-align:center;color:#6D6D6D">45</p>
+<p style="position:absolute;left:740px;top:338px;width:80px;font-size:24px;text-align:center;color:#6D6D6D">55</p>
+<p style="position:absolute;left:944px;top:338px;width:80px;font-size:24px;text-align:right;color:#6D6D6D">Age 65</p>
+<p style="position:absolute;left:578px;top:14px;width:320px;font-size:24px;line-height:1.3;color:#5B6A71">Age 45: A stops, B starts</p>
+</div>
+</div>
+</div>
+<div style="position:absolute;left:0;top:890px;width:1920px;height:190px;background:rgba(44,59,78,0.88)"></div>
+<div style="position:absolute;left:128px;top:906px;width:1664px;height:1px;background:#567EA1"></div>
+<p style="position:absolute;left:128px;top:934px;width:1500px;font-size:15px;line-height:1.45;color:#B6D0ED">Source: U.S. Securities and Exchange Commission, Investor.gov Compound Interest Calculator (calculation method). Hypothetical: $10,000 contributed at the start of each year, constant 7% annual return, no taxes, fees or inflation. Not a projection; actual returns vary year to year.</p>
+<p style="position:absolute;right:128px;top:926px;width:120px;font-size:24px;text-align:right;color:#C9C9C9">05</p>
+
+</div></section>
+<section data-label="06 Building blocks" data-speaker-notes="Stocks are ownership and drive long-term growth, with the widest year-to-year swings: in 9 of 10 years since 1928 the S&amp;amp;P 500 landed between −22% and +38%. Bonds are lending; they provide income and ballast but can lose value when rates rise, as in 2022. Cash is liquidity and certainty, with the lowest long-term return. No single class is best; a portfolio blends all three around when you will need the money." style="background:#F8F4F0;overflow:hidden"><div style="position:relative;width:1920px;height:1080px;box-sizing:border-box;background:#F8F4F0;color:#333333;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;padding:140px 128px 200px;display:flex;flex-direction:column;gap:44px"><img data-deck-header src="../assets/wordmark-iw-dark.svg" alt="Farther Intelligent Wealth" style="position:absolute;left:100px;top:46px;width:118px;display:block"><div data-deck-header style="position:absolute;right:100px;top:56px;max-width:1100px;text-align:right;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:.16em;text-transform:uppercase;color:#37516D;white-space:nowrap">Financial Planning 101</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:4px;text-transform:uppercase;color:#567EA1">05 · The three building blocks of investing</p>
+<h2 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:64px;font-weight:300;line-height:1.1;letter-spacing:-2px;color:#333333;width:1560px">Every portfolio is built from three ingredients: stocks, bonds, and cash</h2>
+</div>
+<div style="display:flex;gap:48px;flex:1">
+<div style="width:460px;display:flex;flex-direction:column;gap:16px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#31465C">Stocks can range from</p>
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:100px;font-weight:300;line-height:1.0;letter-spacing:-3px;color:#31465C">−22% to<br>+38%</p>
+<p style="font-size:26px;line-height:1.35;color:#333333">in a single year. That range held in 9 of 10 years since 1928.</p>
+<p style="font-size:24px;line-height:1.35;color:#5B6A71;border-top:1px solid #D1B6A0;padding:18px 0 0 0">Outside it, results were wider: worst −44% in 1931, best +53% in 1954.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:22px;background:#F3EAE2;border:1px solid #F3EAE2;border-radius:12px;padding:32px 40px">
+<h3 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:34px;font-weight:300;color:#333333">One-year range in 9 of 10 years, 1928–2025</h3>
+<div style="display:flex;gap:24px;align-items:center">
+<div style="width:330px;display:flex;flex-direction:column;gap:4px"><h3 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:34px;font-weight:300;color:#31465C">Stocks</h3><p style="font-size:24px;line-height:1.3;color:#4F4F4F">Ownership. Long-term growth, widest swings.</p></div>
+<div style="flex:1;display:flex;height:44px;background:#E3D3C5;border-radius:6px"><div style="width:11.43%"></div><div style="width:85.71%;background:#31465C;border-radius:6px"></div><div style="width:2.86%"></div></div>
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:26px;width:180px;text-align:right;color:#31465C">−22% to +38%</p>
+</div>
+<div style="display:flex;gap:24px;align-items:center">
+<div style="width:330px;display:flex;flex-direction:column;gap:4px"><h3 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:34px;font-weight:300;color:#37516D">Bonds</h3><p style="font-size:24px;line-height:1.3;color:#4F4F4F">Lending. Income and ballast; can fall when rates rise.</p></div>
+<div style="flex:1;display:flex;height:44px;background:#E3D3C5;border-radius:6px"><div style="width:34.29%"></div><div style="width:34.29%;background:#779AB9;border-radius:6px"></div><div style="width:31.42%"></div></div>
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:26px;width:180px;text-align:right;color:#37516D">−6% to +18%</p>
+</div>
+<div style="display:flex;gap:24px;align-items:center">
+<div style="width:330px;display:flex;flex-direction:column;gap:4px"><h3 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:34px;font-weight:300;color:#476F82">Cash</h3><p style="font-size:24px;line-height:1.3;color:#4F4F4F">Liquidity. Certainty now, lowest growth over time.</p></div>
+<div style="flex:1;display:flex;height:44px;background:#E3D3C5;border-radius:6px"><div style="width:42.86%"></div><div style="width:12.86%;background:#94B5C3;border-radius:6px"></div><div style="width:44.28%"></div></div>
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:26px;width:180px;text-align:right;color:#476F82">0% to +9%</p>
+</div>
+<div style="display:flex;gap:24px">
+<div style="width:330px"></div>
+<div style="flex:1;display:flex"><div style="width:42.86%;display:flex"><p style="font-size:24px;color:#6D6D6D">−30%</p></div><div style="width:57.14%;display:flex;justify-content:space-between;border-left:2px solid #B3A791;padding:0 0 0 8px"><p style="font-size:24px;color:#6D6D6D">0%</p><p style="font-size:24px;color:#6D6D6D">+40%</p></div></div>
+<div style="width:180px"></div>
+</div>
+</div>
+</div>
+
+
+<p style="position:absolute;left:128px;top:934px;width:1500px;font-size:15px;line-height:1.45;color:#476F82">Source: Aswath Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills, 1928–2025 (updated Jan 5, 2026). Ranges are Farther calculations of the 5th–95th percentile of annual returns: S&amp;P 500 with dividends, 10-year U.S. Treasury, 3-month T-bill. Indexes are not investable; past returns do not predict future results.</p>
+<div style="position:absolute;right:128px;top:928px;display:flex;align-items:center;gap:16px;font-size:24px;color:#333333"><img src="../assets/wordmark-navy.svg" alt="Farther" style="width:55px;height:20px;display:block">06</div>
+
+</div></section>
+<section data-label="07 Asset mix" data-speaker-notes="The mix of stocks, bonds and cash drives most of a portfolio’s behavior. Household A, 30 years from retirement, can lean toward growth because time allows recovery, though recovery is never guaranteed. Household B, three years out, weights toward stability because a drawdown right before withdrawals is harder to recover from. On a hypothetical $500,000 over 30 years, holding the conservative mix the whole time instead of the growth mix made a difference of about $2.2 million at assumed returns, with higher risk on the growth side." style="background:#F8F4F0;overflow:hidden"><div style="position:relative;width:1920px;height:1080px;box-sizing:border-box;background:#F8F4F0;color:#333333;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;padding:140px 128px 200px;display:flex;flex-direction:column;gap:44px"><img data-deck-header src="../assets/wordmark-iw-dark.svg" alt="Farther Intelligent Wealth" style="position:absolute;left:100px;top:46px;width:118px;display:block"><div data-deck-header style="position:absolute;right:100px;top:56px;max-width:1100px;text-align:right;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:.16em;text-transform:uppercase;color:#37516D;white-space:nowrap">Financial Planning 101</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:4px;text-transform:uppercase;color:#567EA1">06 · How your portfolio is structured</p>
+<h2 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:64px;font-weight:300;line-height:1.1;letter-spacing:-2px;color:#333333;width:1500px">Your asset mix matters more than any single investment</h2>
+</div>
+<div style="display:flex;gap:48px;flex:1">
+<div style="width:600px;display:flex;flex-direction:column;gap:24px">
+<p style="font-size:28px;line-height:1.4;color:#4F4F4F">Asset allocation is how you divide a portfolio among stocks, bonds and cash. A widely cited study of large U.S. pension plans found allocation policy explained over 90% of the variation in a plan’s returns over time.</p>
+<p style="font-size:26px;line-height:1.4;color:#333333;background:#EBF0F3;padding:20px 24px;border-radius:12px">Your mix should shift as life stages change: more growth while time is long, more stability as the need for the money approaches.</p>
+<div style="display:flex;flex-direction:column;gap:8px;border-top:1px solid #D1B6A0;padding:20px 0 0 0">
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:84px;font-weight:300;line-height:1.0;letter-spacing:-2px;color:#3B5A69;white-space:nowrap">~$2.2M</p>
+<p style="font-size:24px;line-height:1.35;color:#333333">difference over 30 years from the mix alone on a hypothetical $500,000</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#F3EAE2;border:1px solid #F3EAE2;border-radius:12px;padding:26px 40px">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<div style="display:flex;gap:16px;align-items:center">
+<div style="width:26px;height:26px;background:#31465C;border-radius:4px"></div><p style="font-size:24px;color:#333333">Stocks</p>
+<div style="width:26px;height:26px;background:#779AB9;border-radius:4px"></div><p style="font-size:24px;color:#333333">Bonds</p>
+<div style="width:26px;height:26px;background:#C6D6DB;border-radius:4px"></div><p style="font-size:24px;color:#333333">Cash</p>
+</div>
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#9F8E75">Hypothetical</p>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center">
+<div style="display:flex;flex-direction:column;align-items:center;gap:14px;width:380px">
+<div style="position:relative;width:260px;height:260px">
+<svg aria-label="Donut chart for Household A: 85 percent stocks, 10 percent bonds, 5 percent cash" width="260" height="260" viewBox="0 0 260 260" style="position:absolute;left:0px;top:0px;width:260px;height:260px">
+<circle cx="130" cy="130" r="100" fill="none" stroke="#31465C" stroke-width="46" stroke-dasharray="534.07 628.32" stroke-dashoffset="0" transform="rotate(-90 130 130)"/>
+<circle cx="130" cy="130" r="100" fill="none" stroke="#779AB9" stroke-width="46" stroke-dasharray="62.83 628.32" stroke-dashoffset="-534.07" transform="rotate(-90 130 130)"/>
+<circle cx="130" cy="130" r="100" fill="none" stroke="#C6D6DB" stroke-width="46" stroke-dasharray="31.42 628.32" stroke-dashoffset="-596.90" transform="rotate(-90 130 130)"/>
+</svg>
+<p style="position:absolute;left:50px;top:92px;width:160px;font-family:'ABC Arizona Text', Georgia, serif;font-size:56px;line-height:1.0;text-align:center;color:#31465C">85%</p>
+<p style="position:absolute;left:50px;top:152px;width:160px;font-size:24px;text-align:center;color:#4F4F4F">stocks</p>
+</div>
+<h3 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:32px;font-weight:300;text-align:center;color:#333333">Household A</h3>
+<p style="font-size:24px;line-height:1.3;text-align:center;color:#4F4F4F">30 years from retirement<br>85 / 10 / 5</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:10px;width:150px">
+<svg aria-label="Arrow pointing right" width="96" height="48" viewBox="0 0 96 48" style="width:96px;height:48px"><path d="M0 16 H58 V4 L96 24 L58 44 V32 H0 Z" fill="#B68A4C"/></svg>
+<p style="font-size:24px;line-height:1.3;text-align:center;color:#5B6A71">Shifts with life stage</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:14px;width:380px">
+<div style="position:relative;width:260px;height:260px">
+<svg aria-label="Donut chart for Household B: 40 percent stocks, 50 percent bonds, 10 percent cash" width="260" height="260" viewBox="0 0 260 260" style="position:absolute;left:0px;top:0px;width:260px;height:260px">
+<circle cx="130" cy="130" r="100" fill="none" stroke="#31465C" stroke-width="46" stroke-dasharray="251.33 628.32" stroke-dashoffset="0" transform="rotate(-90 130 130)"/>
+<circle cx="130" cy="130" r="100" fill="none" stroke="#779AB9" stroke-width="46" stroke-dasharray="314.16 628.32" stroke-dashoffset="-251.33" transform="rotate(-90 130 130)"/>
+<circle cx="130" cy="130" r="100" fill="none" stroke="#C6D6DB" stroke-width="46" stroke-dasharray="62.83 628.32" stroke-dashoffset="-565.49" transform="rotate(-90 130 130)"/>
+</svg>
+<p style="position:absolute;left:50px;top:92px;width:160px;font-family:'ABC Arizona Text', Georgia, serif;font-size:56px;line-height:1.0;text-align:center;color:#37516D">50%</p>
+<p style="position:absolute;left:50px;top:152px;width:160px;font-size:24px;text-align:center;color:#4F4F4F">bonds</p>
+</div>
+<h3 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:32px;font-weight:300;text-align:center;color:#333333">Household B</h3>
+<p style="font-size:24px;line-height:1.3;text-align:center;color:#4F4F4F">3 years from retirement<br>40 / 50 / 10</p>
+</div>
+</div>
+<p style="font-size:24px;line-height:1.3;text-align:center;color:#9F8E75;border-top:1px solid #E3D3C5;padding:12px 0 0 0">Illustrative mixes for this example. Not a Farther model portfolio or a recommendation.</p>
+</div>
+</div>
+
+
+<p style="position:absolute;left:128px;top:934px;width:1500px;font-size:15px;line-height:1.45;color:#476F82">Sources: Brinson, Hood and Beebower, “Determinants of Portfolio Performance,” Financial Analysts Journal, July/Aug 1986; Ibbotson and Kaplan, “Does Asset Allocation Policy Explain 40, 90, or 100 Percent of Performance?,” Financial Analysts Journal, Jan/Feb 2000. Mixes are illustrative, chosen for this example, and are not a Farther model portfolio or recommendation; ~$2.2M assumes round constant returns of 7.5% vs 5.0%, not forecasts.</p>
+<div style="position:absolute;right:128px;top:928px;display:flex;align-items:center;gap:16px;font-size:24px;color:#333333"><img src="../assets/wordmark-navy.svg" alt="Farther" style="width:55px;height:20px;display:block">07</div>
+
+</div></section>
+<section data-label="08 Retirement accounts" data-speaker-notes="Two accounts carry most of the load. The 401(k) has a much higher limit, $24,500 for 2026, and often a match: in this hypothetical, a 50% match on the first 6% of a $100,000 salary means contributing 6% instead of 3% adds $1,500 a year of employer money. The IRA is one you open yourself, $7,500 for 2026 across Traditional and Roth combined. Traditional may be deductible and is taxed on the way out; Roth goes in after tax and qualified withdrawals are tax-free, with income limits on direct contributions. Prior-year IRA contributions are allowed until the April filing deadline." style="background:#F8F4F0;overflow:hidden"><div style="position:relative;width:1920px;height:1080px;box-sizing:border-box;background:#F8F4F0;color:#333333;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;padding:140px 128px 200px;display:flex;flex-direction:column;gap:44px"><img data-deck-header src="../assets/wordmark-iw-dark.svg" alt="Farther Intelligent Wealth" style="position:absolute;left:100px;top:46px;width:118px;display:block"><div data-deck-header style="position:absolute;right:100px;top:56px;max-width:1100px;text-align:right;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:.16em;text-transform:uppercase;color:#37516D;white-space:nowrap">Financial Planning 101</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:4px;text-transform:uppercase;color:#567EA1">07 · Your retirement accounts</p>
+<h2 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:64px;font-weight:300;line-height:1.1;letter-spacing:-2px;color:#333333;width:1500px">Two account types do most of the heavy lifting for retirement</h2>
+</div>
+<div style="display:flex;gap:32px;flex:1">
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#F3EAE2;border:1px solid #F3EAE2;border-radius:12px;padding:32px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#3B5A69">Employer plan · 401(k)</p>
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:76px;font-weight:300;line-height:1.0;letter-spacing:-2px;color:#31465C">$24,500</p>
+<p style="font-size:24px;line-height:1.3;color:#4F4F4F">2026 employee deferral limit</p>
+<ul style="font-size:24px;line-height:1.35;color:#333333;border-top:1px solid #E3D3C5;padding:16px 0 0 0">
+<li>The employer match is pay you receive only if you contribute enough to capture it</li>
+<li>Catch-up: $8,000 at 50+, or $11,250 at ages 60–63</li>
+<li>Check vesting before a job change</li>
+</ul>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#F3EAE2;border:1px solid #F3EAE2;border-radius:12px;padding:32px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#3B5A69">Individual · IRA</p>
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:76px;font-weight:300;line-height:1.0;letter-spacing:-2px;color:#31465C">$7,500</p>
+<p style="font-size:24px;line-height:1.3;color:#4F4F4F">2026 limit, Traditional and Roth combined ($8,600 at 50+)</p>
+<div style="display:flex;flex-direction:column;gap:12px;border-top:1px solid #E3D3C5;padding:16px 0 0 0">
+<p style="font-size:24px;line-height:1.35;color:#333333"><b>Traditional:</b> may be deductible; taxed when withdrawn.</p>
+<p style="font-size:24px;line-height:1.35;color:#333333"><b>Roth:</b> after-tax in, tax-free qualified withdrawals; phases out at $153k–$168k single, $242k–$252k joint.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#F3EAE2;border:1px solid #F3EAE2;border-radius:12px;padding:32px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#3B5A69">Don’t leave the match behind</p>
+<p style="font-size:24px;line-height:1.3;color:#4F4F4F">$100,000 salary. The employer adds 50¢ for every $1 you save, up to 6% of pay.</p>
+<div style="display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;justify-content:space-between"><p style="font-size:24px;color:#476F82">You save 3%: $3,000</p><p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;color:#31465C">+ $1,500 match</p></div>
+<div style="display:flex;height:36px;background:#E3D3C5;border-radius:6px"><div style="width:33.3%;background:#779AB9"></div><div style="width:16.7%;background:#31465C"></div><div style="width:50%"></div></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;justify-content:space-between"><p style="font-size:24px;color:#476F82">You save 6%: $6,000</p><p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;color:#31465C">+ $3,000 match</p></div>
+<div style="display:flex;height:36px;background:#E3D3C5;border-radius:6px"><div style="width:66.7%;background:#779AB9"></div><div style="width:33.3%;background:#31465C"></div></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px;border-top:1px solid #E3D3C5;padding:14px 0 0 0">
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:72px;font-weight:300;line-height:1.0;letter-spacing:-2px;color:#3B5A69">+$1,500</p>
+<p style="font-size:24px;line-height:1.3;color:#333333">more from your employer each year by saving 6% instead of 3%</p>
+</div>
+</div>
+</div>
+
+
+<p style="position:absolute;left:128px;top:934px;width:1500px;font-size:15px;line-height:1.45;color:#476F82">Sources: IRS Notice 2025-67, 2026 Amounts Relating to Retirement Plans and IRAs (§§402(g), 414(v), 415(c)); IRS News Release IR-2025-111, Nov 13, 2025; IRS Publication 590-A (Roth income limits and contribution rules). Match example is hypothetical. Limits change annually; 2027 limits not yet announced as of Oct 30, 2026.</p>
+<div style="position:absolute;right:128px;top:928px;display:flex;align-items:center;gap:16px;font-size:24px;color:#333333"><img src="../assets/wordmark-navy.svg" alt="Farther" style="width:55px;height:20px;display:block">08</div>
+
+</div></section>
+<section data-label="09 Tolerance and capacity" data-speaker-notes="Tolerance is how you feel about swings; capacity is what your finances can actually absorb. They often disagree. Someone retiring next year may feel fine with risk but have little time to recover; someone with decades ahead may feel anxious despite high capacity. Where the two conflict, we build to the more conservative of the two and revisit as circumstances change." style="background:#F8F4F0;overflow:hidden"><div style="position:relative;width:1920px;height:1080px;box-sizing:border-box;background:#F8F4F0;color:#333333;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;padding:140px 128px 200px;display:flex;flex-direction:column;gap:44px"><img data-deck-header src="../assets/wordmark-iw-dark.svg" alt="Farther Intelligent Wealth" style="position:absolute;left:100px;top:46px;width:118px;display:block"><div data-deck-header style="position:absolute;right:100px;top:56px;max-width:1100px;text-align:right;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:.16em;text-transform:uppercase;color:#37516D;white-space:nowrap">Financial Planning 101</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:4px;text-transform:uppercase;color:#567EA1">08 · Understanding your own risk</p>
+<h2 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:64px;font-weight:300;line-height:1.1;letter-spacing:-2px;color:#333333;width:1500px">Risk tolerance and risk capacity are not the same thing</h2>
+</div>
+<div style="display:flex;gap:48px;flex:1">
+<div style="width:580px;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:36px;font-weight:300;color:#3B5A69">Risk tolerance</h3>
+<p style="font-size:26px;line-height:1.35;color:#4F4F4F">Your emotional comfort with volatility: how you actually felt and acted in past declines.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:36px;font-weight:300;color:#31465C">Risk capacity</h3>
+<p style="font-size:26px;line-height:1.35;color:#4F4F4F">Your financial ability to absorb a loss without derailing goals, set by time horizon, income stability and cash reserves.</p>
+</div>
+<p style="font-size:24px;line-height:1.4;color:#333333;border-top:1px solid #D1B6A0;padding:20px 0 0 0">Someone retiring next year may feel fine with market swings but have little time to recover from a large loss. Someone decades away may feel anxious despite having plenty of time.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#31465C">↑ Higher risk capacity</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+<div style="display:flex;flex-direction:column;gap:8px;background:#D0DBE7;border-radius:12px;padding:22px 26px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;color:#31465C">Low tolerance · high capacity</p>
+<p style="font-size:24px;line-height:1.3;color:#333333">Build closer to tolerance; revisit as confidence builds.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;background:#31465C;border-radius:12px;padding:22px 26px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;color:#B6D0ED">High tolerance · high capacity</p>
+<p style="font-size:24px;line-height:1.3;color:#F8F4F0">A growth-oriented mix fits on both counts.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;background:#E3D3C5;border-radius:12px;padding:22px 26px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;color:#5A3C34">Low tolerance · low capacity</p>
+<p style="font-size:24px;line-height:1.3;color:#333333">Build conservatively; both point the same way.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;background:#F3EAE2;border:2px solid #CE3657;border-radius:12px;padding:20px 24px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;color:#A42843">High tolerance · low capacity: watch</p>
+<p style="font-size:24px;line-height:1.3;color:#333333">Build to capacity. Comfort does not add recovery time.</p>
+</div>
+</div>
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:2px;text-transform:uppercase;text-align:right;color:#3B5A69">Higher risk tolerance →</p>
+<p style="font-size:24px;line-height:1.35;color:#F8F4F0;background:#3B5A69;padding:18px 24px;border-radius:12px">This is the foundation of how Farther builds your portfolio: where the two conflict, we build to the more conservative of the two.</p>
+</div>
+</div>
+
+
+<p style="position:absolute;left:128px;top:934px;width:1500px;font-size:15px;line-height:1.45;color:#476F82">Sources: FINRA Rule 2111(a) (customer investment profile, including risk tolerance and time horizon); SEC, Commission Interpretation Regarding Standard of Conduct for Investment Advisers, Release IA-5248 (2019); SEC Investor.gov, Beginners’ Guide to Asset Allocation, Diversification, and Rebalancing.</p>
+<div style="position:absolute;right:128px;top:928px;display:flex;align-items:center;gap:16px;font-size:24px;color:#333333"><img src="../assets/wordmark-navy.svg" alt="Farther" style="width:55px;height:20px;display:block">09</div>
+
+</div></section>
+<section data-label="10 Beneficiary forms" data-speaker-notes="Where a valid beneficiary designation exists, it controls who receives the account, not the will. Four events should always trigger a review: marriage or remarriage, divorce, the birth of a child, and the death of a named beneficiary. Each carries its own risk if ignored: a new spouse left out, an ex-spouse who still inherits, a child bypassed, or the plan’s default rules deciding, sometimes sending assets to the estate and probate. In the hypothetical, a man divorced eight years ago who never updated his 401(k) form could leave the full $400,000 to his ex-spouse. Updating usually costs nothing and takes about ten minutes." style="background:#F8F4F0;overflow:hidden"><div style="position:relative;width:1920px;height:1080px;box-sizing:border-box;background:#F8F4F0;color:#333333;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;padding:140px 128px 200px;display:flex;flex-direction:column;gap:40px"><img data-deck-header src="../assets/wordmark-iw-dark.svg" alt="Farther Intelligent Wealth" style="position:absolute;left:100px;top:46px;width:118px;display:block"><div data-deck-header style="position:absolute;right:100px;top:56px;max-width:1100px;text-align:right;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:.16em;text-transform:uppercase;color:#37516D;white-space:nowrap">Financial Planning 101</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:4px;text-transform:uppercase;color:#567EA1">09 · The details that protect your plan</p>
+<h2 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:60px;font-weight:300;line-height:1.1;letter-spacing:-2px;color:#333333;width:1600px">A simple form can determine who inherits your assets, regardless of what your will says</h2>
+</div>
+<div style="display:flex;gap:48px;flex:1">
+<div style="width:520px;display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:100px;font-weight:300;line-height:1.0;letter-spacing:-3px;color:#A42843;white-space:nowrap">$400,000</p>
+<p style="font-size:26px;line-height:1.35;color:#333333">An 8-year-old form could send $400,000 to the wrong person.</p>
+</div>
+<p style="font-size:24px;line-height:1.4;color:#4F4F4F;border-top:1px solid #D1B6A0;padding:20px 0 0 0">Beneficiary forms on retirement plans, IRAs and life insurance override your will. A form never updated after a divorce may still pay the ex-spouse.</p>
+<div style="display:flex;gap:40px">
+<div style="display:flex;flex-direction:column;gap:4px"><p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:56px;font-weight:300;line-height:1.0;color:#3B5A69">$0</p><p style="font-size:24px;color:#4F4F4F">usual cost to update</p></div>
+<div style="display:flex;flex-direction:column;gap:4px"><p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:56px;font-weight:300;line-height:1.0;color:#3B5A69">~10 min</p><p style="font-size:24px;color:#4F4F4F">typical time</p></div>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:14px;background:#F3EAE2;border:1px solid #F3EAE2;border-radius:12px;padding:22px 24px">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<h3 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:32px;font-weight:300;color:#333333">Review after every major life event</h3>
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#9F8E75">Illustrative</p>
+</div>
+<div style="position:relative;width:1040px;height:440px">
+<svg aria-label="Flow diagram: four life events, marriage or remarriage, divorce, birth of a child and death of a beneficiary, all flow into one step, review every beneficiary form. From there, an updated form sends assets to the people you intend, while an unchanged form overrides your will." width="1040" height="440" viewBox="0 0 1040 440" style="position:absolute;left:0px;top:0px;width:1040px;height:440px">
+<path d="M340,26 C410,26 410,125 480,125 L480,165 C410,165 410,66 340,66 Z" fill="#D0DBE7"/>
+<path d="M340,142 C410,142 410,175 480,175 L480,215 C410,215 410,182 340,182 Z" fill="#D0DBE7"/>
+<path d="M340,258 C410,258 410,225 480,225 L480,265 C410,265 410,298 340,298 Z" fill="#D0DBE7"/>
+<path d="M340,374 C410,374 410,275 480,275 L480,315 C410,315 410,414 340,414 Z" fill="#D0DBE7"/>
+<path d="M660,120 C730,120 730,70 800,70 L800,150 C730,150 730,200 660,200 Z" fill="#BFEBF1"/>
+<path d="M660,240 C730,240 730,290 800,290 L800,370 C730,370 730,320 660,320 Z" fill="#EFBDC8"/>
+</svg>
+<div style="position:absolute;left:0px;top:0px;width:340px;height:92px;display:flex;flex-direction:column;justify-content:center;gap:2px;background:#31465C;border-radius:10px;padding:0 20px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:26px;line-height:1.2;color:#F8F4F0">Marriage or remarriage</p>
+<p style="font-size:24px;line-height:1.2;color:#B6D0ED">Risk: new spouse left out</p>
+</div>
+<div style="position:absolute;left:0px;top:116px;width:340px;height:92px;display:flex;flex-direction:column;justify-content:center;gap:2px;background:#31465C;border-radius:10px;padding:0 20px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:26px;line-height:1.2;color:#F8F4F0">Divorce</p>
+<p style="font-size:24px;line-height:1.2;color:#B6D0ED">Risk: ex-spouse inherits</p>
+</div>
+<div style="position:absolute;left:0px;top:232px;width:340px;height:92px;display:flex;flex-direction:column;justify-content:center;gap:2px;background:#31465C;border-radius:10px;padding:0 20px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:26px;line-height:1.2;color:#F8F4F0">Birth of a child</p>
+<p style="font-size:24px;line-height:1.2;color:#B6D0ED">Risk: child bypassed</p>
+</div>
+<div style="position:absolute;left:0px;top:348px;width:340px;height:92px;display:flex;flex-direction:column;justify-content:center;gap:2px;background:#31465C;border-radius:10px;padding:0 20px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:26px;line-height:1.2;color:#F8F4F0">Death of a beneficiary</p>
+<p style="font-size:24px;line-height:1.2;color:#B6D0ED">Risk: default rules apply</p>
+</div>
+<div style="position:absolute;left:480px;top:100px;width:180px;height:240px;display:flex;flex-direction:column;justify-content:center;gap:10px;background:#3B5A69;border-radius:10px;padding:0 18px">
+<p style="font-family:'ABC Arizona Text', Georgia, serif;font-size:32px;line-height:1.15;text-align:center;color:#F8F4F0">Review every form</p>
+<p style="font-size:24px;line-height:1.25;text-align:center;color:#D0DBE7">primary and contingent</p>
+</div>
+<div style="position:absolute;left:800px;top:30px;width:240px;height:160px;display:flex;flex-direction:column;justify-content:center;gap:6px;background:#E7F7F9;border:2px solid #289FAF;border-radius:10px;padding:0 18px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:26px;color:#1D7682">Updated</p>
+<p style="font-size:24px;line-height:1.25;color:#333333">Assets go to the people you intend</p>
+</div>
+<div style="position:absolute;left:800px;top:250px;width:240px;height:160px;display:flex;flex-direction:column;justify-content:center;gap:6px;background:#FBEDF0;border:2px solid #CE3657;border-radius:10px;padding:0 18px">
+<p style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:26px;color:#A42843">Left unchanged</p>
+<p style="font-size:24px;line-height:1.25;color:#333333">The old form overrides your will</p>
+</div>
+</div>
+</div>
+</div>
+
+
+<p style="position:absolute;left:128px;top:934px;width:1500px;font-size:15px;line-height:1.45;color:#476F82">Hypothetical: $400,000 401(k), divorced eight years, not remarried, form never updated; the ex-spouse may still legally receive it. Rules vary by state and account type. Sources: Kennedy v. Plan Administrator for DuPont Savings and Investment Plan, 555 U.S. 285 (2009); Egelhoff v. Egelhoff, 532 U.S. 141 (2001); Sveen v. Melin, 584 U.S. 811 (2018); Internal Revenue Code §401(a)(11) and §417(a)(2) (spousal consent).</p>
+<div style="position:absolute;right:128px;top:928px;display:flex;align-items:center;gap:16px;font-size:24px;color:#333333"><img src="../assets/wordmark-navy.svg" alt="Farther" style="width:55px;height:20px;display:block">10</div>
+
+</div></section>
+<section data-advisor-only data-label="Your next step" data-speaker-notes="That is the foundation. The next step is a conversation about your own numbers: what you have, what you owe, your reserve, your accounts, your mix and your forms. From there we build a plan around your goals and keep it current as life changes." style="background:#31465C;overflow:hidden"><div style="position:relative;width:1920px;height:1080px;box-sizing:border-box;background:linear-gradient(120deg,#31465C 0%,#4D6A87 55%,#779AB9 100%);overflow:hidden"><img data-deck-header src="../assets/wordmark-iw-light.svg" alt="Farther Intelligent Wealth" style="position:absolute;left:100px;top:46px;width:118px;display:block"><div data-deck-header style="position:absolute;right:100px;top:56px;max-width:1100px;text-align:right;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:.16em;text-transform:uppercase;color:#DCE6EE;white-space:nowrap">Financial Planning 101</div>
+<div style="position:absolute;left:100px;top:204px;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:.14em;text-transform:uppercase;color:#B6D0ED">10 · Your next step</div>
+<div style="position:absolute;left:100px;top:246px;width:1700px;font-family:'ABC Arizona Text',Georgia,serif;font-weight:300;font-size:72px;line-height:1.08;letter-spacing:-.02em;color:#FFFFFF">Let’s build your plan</div>
+<div style="position:absolute;left:100px;top:340px;width:1600px;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-size:30px;line-height:1.4;color:#E8EEF3">Start with one conversation about where you stand today and where you want to go.</div>
+<div style="position:absolute;left:100px;top:452px;display:flex;gap:64px;align-items:flex-start">
+<div data-advisor="headshot-frame" style="flex:none;padding:10px;background:#F3EAE2"><div data-advisor="headshot-wrap" style="width:400px;height:480px;background:#E9E3DC;overflow:hidden"><img data-advisor="headshot" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block"></div></div>
+<div style="display:flex;flex-direction:column;gap:18px;min-width:0;padding-top:96px">
+<div style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-weight:500;font-size:24px;letter-spacing:.14em;text-transform:uppercase;color:#B6D0ED">Your Farther advisor</div>
+<div data-advisor="name" style="font-family:'ABC Arizona Text',Georgia,serif;font-weight:300;font-size:72px;line-height:1.05;letter-spacing:-.02em;color:#FFFFFF">Advisor Name</div>
+<div data-advisor="title" style="font-family:'Fakt Pro','Fakt',system-ui,sans-serif;font-size:30px;line-height:1.3;color:#E8EEF3">Title</div>
+<div style="display:flex;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;margin-top:22px"><div style="display:flex;gap:48px;align-items:flex-start;flex:1;min-width:0"><div data-advisor="contact-wrap" style="display:flex;flex-direction:column;gap:10px;min-width:0;padding-right:48px;border-right:1px solid rgba(248,244,240,.3)"><div style="font-size:24px;font-weight:600;color:#B6D0ED;letter-spacing:.01em">Contact Information</div><div style="display:flex;flex-direction:column;gap:6px;font-size:28px;line-height:1.35;color:#FFFFFF"><span data-advisor="email">email@farther.com</span><span data-advisor="phone">(000) 000-0000</span><span data-advisor="location">City, ST</span></div></div><div data-advisor="credentials-wrap" style="display:flex;flex-direction:column;gap:10px;min-width:0;flex:1"><div style="font-size:24px;font-weight:600;color:#B6D0ED;letter-spacing:.01em">Qualifications &amp; Experience</div><div data-advisor="credentials" style="display:flex;flex-direction:column;gap:6px;font-size:28px;line-height:1.35;color:#FFFFFF"><span>• Credential</span><span>• Credential</span></div></div></div></div>
+</div></div>
+</div></section>
+<section data-label="12 Disclosures" data-speaker-notes="" style="background:#F8F4F0;overflow:hidden"><div style="position:relative;width:1920px;height:1080px;box-sizing:border-box;background:linear-gradient(120deg,#31465C 0%,#4D6A87 55%,#779AB9 100%);color:#FFFFFF;font-family:'Fakt Pro','Fakt',system-ui,sans-serif;padding:150px 128px 160px;display:flex;flex-direction:column;gap:22px"><img data-deck-header src="../assets/wordmark-iw-light.svg" alt="Farther Intelligent Wealth" style="position:absolute;left:100px;top:46px;width:118px;display:block">
+
+
+
+<div style="display:flex;justify-content:space-between;align-items:center">
+<h2 style="font-family:'ABC Arizona Text', Georgia, serif;font-size:48px;font-weight:300;line-height:1.1;letter-spacing:-1px;color:#FFFFFF">Important Disclosures</h2>
+
+</div>
+<p style="font-size:24px;line-height:1.4;color:#F1F4F7">This material is for informational and educational purposes only and is not investment, tax, or legal advice or a recommendation to buy or sell securities or pursue any strategy. Farther Finance Advisors, LLC (“Farther”) is an SEC-registered investment adviser; registration does not imply a particular level of skill or training.</p>
+<p style="font-size:24px;line-height:1.4;color:#F1F4F7">Examples and projections are hypothetical, illustrative only, and do not guarantee future results. Investing involves risk, including possible loss of principal. Tax and legal outcomes depend on individual circumstances and applicable law.</p>
+<p style="font-size:24px;line-height:1.4;color:#F1F4F7">Farther does not provide tax or legal advice or prepare tax returns. Consult qualified professionals before acting. For Farther’s Form ADV Part 2A Brochure and Form CRS, visit adviserinfo.sec.gov or contact your Farther advisor.</p>
+<p style="font-size:24px;line-height:1.4;color:#F1F4F7">Index and historical data (slide 6): indexes are unmanaged, have no fees, cannot be invested in directly and do not represent any Farther strategy; past performance is not indicative of future results. Hypothetical illustrations have inherent limitations, and no client is likely to achieve the results shown; key assumptions appear on each slide. Tax figures and contribution limits reflect law as of October 30, 2026 and change; confirm current limits with a tax advisor or at irs.gov. Farther does not practice law; beneficiary designations and estate documents should be reviewed with a qualified attorney.</p>
+<p style="font-size:24px;line-height:1.4;color:#F1F4F7;text-align:right">Ref: FinancialPlanning101-10-30-26</p>
+</div></section>
+</x-import>
+</x-dc>
+</body>
+</html>

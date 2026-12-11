@@ -1,0 +1,7062 @@
+{
+ "v": 1,
+ "updated": "2026-11-09",
+ "kind": "farther-library-piece-tags",
+ "purpose": "Tags for every file in library/pieces/ so the picker can find the right finished piece for a household, a moment or a request. Approved copy is never edited; only the advisor slot is filled.",
+ "counts": {
+  "files": 192,
+  "selectable_pieces": 179,
+  "navigation_files": 10,
+  "runtime_scripts": 3
+ },
+ "scoring": {
+  "topic_named_in_request": 40,
+  "signal_present_each": 10,
+  "signal_cap": 30,
+  "life_stage_match": 5,
+  "peak_month_match": 5,
+  "tier_fit": "uhnw pieces need household_uhnw or an explicit advisor request (otherwise subtract 15); core and advanced pieces fit any client",
+  "audience_mismatch": "exclude",
+  "sensitive_piece": "offer only when its signal is present or the advisor names the topic",
+  "max_pieces_per_request": 3,
+  "learning_adjust": "range -10 to +10 from learning/picker-weights.json"
+ },
+ "series": {
+  "CEL": "Client Education Library one-pagers (market and behavior)",
+  "IP": "Inflection Points guides",
+  "C": "Cornerstones",
+  "S": "Service Overviews",
+  "U": "UHNW",
+  "W": "Workplace to Wealth",
+  "G": "Dimensions of Modern Wealth group decks",
+  "WF": "Why Farther deck"
+ },
+ "id_note": "CEL-nn and IP-nn are the two series that share the file prefix 01 to 20. CEL are one-page market and behavior pieces; IP are four-page strategy guides.",
+ "disclosure_rule": "one-pagers and decks carry the condensed official disclosure; guides carry the full one (see disclosure.md). Topic-specific risk paragraphs are already in each piece.",
+ "related_rule": "related[] is computed from shared topics and signals inside the same audience; recompute when tags change.",
+ "topic_index": {
+  "market-history": [
+   "market history",
+   "bull market",
+   "bear market",
+   "recession",
+   "best days",
+   "election"
+  ],
+  "behavior": [
+   "behavior",
+   "emotion",
+   "panic",
+   "timing the market",
+   "chasing"
+  ],
+  "risk": [
+   "risk",
+   "volatility",
+   "drawdown",
+   "downside"
+  ],
+  "tax-harvesting": [
+   "tax-loss",
+   "tax loss",
+   "harvest",
+   "wash sale"
+  ],
+  "tax-planning": [
+   "tax",
+   "capital gains",
+   "bracket",
+   "asset location",
+   "municipal"
+  ],
+  "roth": [
+   "roth",
+   "backdoor",
+   "conversion"
+  ],
+  "rmd": [
+   "rmd",
+   "required minimum"
+  ],
+  "retirement-income": [
+   "retirement income",
+   "withdrawal",
+   "paycheck",
+   "sequence"
+  ],
+  "social-security-medicare": [
+   "social security",
+   "medicare",
+   "irmaa"
+  ],
+  "charitable": [
+   "charitable",
+   "donor-advised",
+   "daf",
+   "qcd",
+   "crt",
+   "crut",
+   "crat"
+  ],
+  "philanthropy": [
+   "philanthropy",
+   "foundation",
+   "giving"
+  ],
+  "equity-comp": [
+   "rsu",
+   "iso",
+   "nso",
+   "espp",
+   "stock options",
+   "equity comp",
+   "83(b)",
+   "10b5-1"
+  ],
+  "concentrated-stock": [
+   "concentrated",
+   "single stock",
+   "collar",
+   "exchange fund"
+  ],
+  "estate-trusts": [
+   "estate",
+   "trust",
+   "slat",
+   "ilit",
+   "grat",
+   "idgt",
+   "dynasty"
+  ],
+  "gifting": [
+   "gift",
+   "annual exclusion"
+  ],
+  "wealth-transfer": [
+   "wealth transfer",
+   "legacy",
+   "heirs"
+  ],
+  "education-529": [
+   "529",
+   "education",
+   "tuition",
+   "college"
+  ],
+  "insurance": [
+   "life insurance",
+   "disability",
+   "long-term care",
+   "umbrella",
+   "insurance"
+  ],
+  "annuities": [
+   "annuity",
+   "qlac",
+   "1035"
+  ],
+  "business-owner": [
+   "business owner",
+   "buy-sell",
+   "succession",
+   "qbi"
+  ],
+  "business-sale": [
+   "business sale",
+   "exit",
+   "earnout",
+   "pre-sale"
+  ],
+  "alternatives": [
+   "alternative",
+   "private equity",
+   "hedge fund",
+   "private credit"
+  ],
+  "real-estate": [
+   "real estate",
+   "home",
+   "opportunity zone"
+  ],
+  "debt-lending": [
+   "debt",
+   "mortgage",
+   "securities-backed",
+   "sbl",
+   "lending"
+  ],
+  "cash-liquidity": [
+   "cash",
+   "emergency fund",
+   "liquidity"
+  ],
+  "portfolio-construction": [
+   "allocation",
+   "diversification",
+   "rebalance",
+   "portfolio construction",
+   "dollar-cost"
+  ],
+  "fixed-income": [
+   "bond",
+   "fixed income",
+   "muni"
+  ],
+  "cross-border": [
+   "cross-border",
+   "foreign",
+   "expat"
+  ],
+  "family-governance": [
+   "family governance",
+   "family meeting",
+   "family office"
+  ],
+  "elder-care": [
+   "aging parent",
+   "elder",
+   "caregiving",
+   "diminished capacity"
+  ],
+  "divorce": [
+   "divorce",
+   "separation"
+  ],
+  "inheritance": [
+   "inheritance",
+   "inherited"
+  ],
+  "fraud-security": [
+   "fraud",
+   "scam",
+   "cybersecurity"
+  ],
+  "account-basics": [
+   "beneficiary",
+   "titling",
+   "tod",
+   "pod",
+   "brokerage vs advisory",
+   "ira contribution",
+   "advisory vs brokerage"
+  ],
+  "workplace-401k": [
+   "401(k)",
+   "401k",
+   "employer plan",
+   "mega backdoor"
+  ],
+  "health-hsa": [
+   "hsa",
+   "health savings"
+  ],
+  "firm-intro": [
+   "about farther",
+   "firm intro",
+   "introduce farther"
+  ],
+  "planning-process": [
+   "financial plan",
+   "net worth",
+   "wellness",
+   "goals"
+  ],
+  "longevity": [
+   "longevity",
+   "living longer"
+  ],
+  "compounding": [
+   "compounding",
+   "rule of 72",
+   "grow"
+  ],
+  "inflation": [
+   "inflation",
+   "cpi",
+   "purchasing power"
+  ],
+  "fees-and-advice": [
+   "fees",
+   "expense ratio",
+   "value of advice",
+   "advisor compensation",
+   "commissions",
+   "fee-only",
+   "fee-based",
+   "conflicts of interest",
+   "wrap fee",
+   "form crs"
+  ]
+ },
+ "pieces": [
+  {
+   "id": "CEL-01",
+   "file": "library/pieces/01 The Best Days Won't Wait for You.dc.html",
+   "title": "The Best Days Won't Wait for You",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "market-history",
+    "behavior"
+   ],
+   "signals": [
+    "fear_or_behavior_concern",
+    "market_drawdown",
+    "recent_inflow"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client wants to wait for a calmer market or is tempted to sell.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "markets-cities",
+    "portfolio-growth",
+    "abstract-calm"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C28",
+    "CEL-02",
+    "CEL-06"
+   ]
+  },
+  {
+   "id": "CEL-02",
+   "file": "library/pieces/02 The Drop Is Normal So Is the Recovery.dc.html",
+   "title": "The Drop Is Normal So Is the Recovery",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "market-history",
+    "behavior",
+    "risk"
+   ],
+   "signals": [
+    "market_drawdown",
+    "fear_or_behavior_concern"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client is rattled by a drop and needs the long view.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "markets-cities",
+    "portfolio-growth",
+    "abstract-calm"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C28",
+    "CEL-01",
+    "CEL-04"
+   ]
+  },
+  {
+   "id": "CEL-03",
+   "file": "library/pieces/03 Bulls Outlast Bears by Years.dc.html",
+   "title": "Bulls Outlast Bears by Years",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "market-history"
+   ],
+   "signals": [
+    "market_drawdown",
+    "fear_or_behavior_concern"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client asks whether a bear market is the end of the story.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "markets-cities",
+    "portfolio-growth",
+    "abstract-calm"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C28",
+    "CEL-01",
+    "CEL-02"
+   ]
+  },
+  {
+   "id": "CEL-04",
+   "file": "library/pieces/04 Markets Outlast Presidents.dc.html",
+   "title": "Markets Outlast Presidents",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "market-history",
+    "behavior"
+   ],
+   "signals": [
+    "fear_or_behavior_concern"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "News cycles or elections are driving worry.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "markets-cities",
+    "portfolio-growth",
+    "abstract-calm"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C28",
+    "CEL-01",
+    "CEL-02"
+   ]
+  },
+  {
+   "id": "CEL-05",
+   "file": "library/pieces/05 No Market Leads Forever.dc.html",
+   "title": "No Market Leads Forever",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "market-history",
+    "portfolio-construction"
+   ],
+   "signals": [
+    "market_at_highs",
+    "concentrated_position"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client is chasing whatever is leading right now.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "markets-cities",
+    "portfolio-growth",
+    "abstract-calm"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "CEL-07",
+    "C11",
+    "C13"
+   ]
+  },
+  {
+   "id": "CEL-06",
+   "file": "library/pieces/06 What Patience Paid.dc.html",
+   "title": "What Patience Paid",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "market-history",
+    "behavior"
+   ],
+   "signals": [
+    "fear_or_behavior_concern",
+    "recent_inflow"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client doubts that staying invested pays.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "markets-cities",
+    "portfolio-growth",
+    "abstract-calm"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "CEL-01",
+    "C28",
+    "CEL-02"
+   ]
+  },
+  {
+   "id": "CEL-07",
+   "file": "library/pieces/07 Dividends the Quiet Engine of Wealth.dc.html",
+   "title": "Dividends the Quiet Engine of Wealth",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "market-history",
+    "portfolio-construction",
+    "retirement-income"
+   ],
+   "signals": [
+    "retired",
+    "age_pre_retirement"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Client asks why dividends matter.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "markets-cities",
+    "portfolio-growth",
+    "abstract-calm"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C34",
+    "CEL-05",
+    "CEL-20"
+   ]
+  },
+  {
+   "id": "CEL-08",
+   "file": "library/pieces/08 Why Last Year's Winner Rarely Repeats.dc.html",
+   "title": "Why Last Year's Winner Rarely Repeats",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "portfolio-construction",
+    "behavior"
+   ],
+   "signals": [
+    "concentrated_position",
+    "fear_or_behavior_concern"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client wants to buy last year's top performer.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "portfolio-growth",
+    "abstract-calm",
+    "reflection"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C11",
+    "C14",
+    "CEL-15"
+   ]
+  },
+  {
+   "id": "CEL-09",
+   "file": "library/pieces/09 Rate Hikes Haven't Stopped the Market.dc.html",
+   "title": "Rate Hikes Haven't Stopped the Market",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "market-history"
+   ],
+   "signals": [
+    "rates_changing"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Rate moves are in the headlines.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "markets-cities",
+    "portfolio-growth",
+    "abstract-calm"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "CEL-10",
+   "file": "library/pieces/10 Recessions End Markets Come Back.dc.html",
+   "title": "Recessions End Markets Come Back",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "market-history",
+    "risk"
+   ],
+   "signals": [
+    "market_drawdown"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Recession talk is shaking confidence.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "markets-cities",
+    "portfolio-growth",
+    "abstract-calm"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "CEL-02",
+    "CEL-11",
+    "C28"
+   ]
+  },
+  {
+   "id": "CEL-11",
+   "file": "library/pieces/11 Time Tames Risk.dc.html",
+   "title": "Time Tames Risk",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "risk",
+    "market-history"
+   ],
+   "signals": [
+    "market_drawdown",
+    "recent_inflow"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client confuses short-term swings with long-term risk.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "risk-resilience",
+    "calm-retirement",
+    "markets-cities"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "CEL-02",
+    "CEL-10",
+    "CEL-01"
+   ]
+  },
+  {
+   "id": "CEL-12",
+   "file": "library/pieces/12 The Most Expensive Habit.dc.html",
+   "title": "The Most Expensive Habit",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "behavior"
+   ],
+   "signals": [
+    "fear_or_behavior_concern"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client's own timing is costing more than the market.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "reflection",
+    "abstract-calm",
+    "calm-retirement"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C07",
+    "C11",
+    "C28"
+   ]
+  },
+  {
+   "id": "CEL-13",
+   "file": "library/pieces/13 Your Emotions Peak at Exactly the Wrong Time.dc.html",
+   "title": "Your Emotions Peak at Exactly the Wrong Time",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "behavior"
+   ],
+   "signals": [
+    "market_drawdown",
+    "fear_or_behavior_concern"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Emotions are peaking during a drop or a run.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "reflection",
+    "abstract-calm",
+    "calm-retirement"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C28",
+    "CEL-01",
+    "CEL-02"
+   ]
+  },
+  {
+   "id": "CEL-14",
+   "file": "library/pieces/14 Waiting Costs More Than Imperfect Timing.dc.html",
+   "title": "Waiting Costs More Than Imperfect Timing",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "behavior",
+    "cash-liquidity"
+   ],
+   "signals": [
+    "excess_cash",
+    "recent_inflow"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client is sitting on cash waiting for a better entry.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "reflection",
+    "abstract-calm",
+    "calm-retirement"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C14",
+    "CEL-15",
+    "C15"
+   ]
+  },
+  {
+   "id": "CEL-15",
+   "file": "library/pieces/15 Invest It Now or Ease It In.dc.html",
+   "title": "Invest It Now or Ease It In",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "portfolio-construction",
+    "behavior"
+   ],
+   "signals": [
+    "recent_inflow",
+    "excess_cash",
+    "life_event_inheritance",
+    "liquidity_event_expected"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "New money has arrived and the client asks how fast to invest it.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "portfolio-growth",
+    "abstract-calm",
+    "reflection"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C14",
+    "C11",
+    "CEL-08"
+   ]
+  },
+  {
+   "id": "CEL-16",
+   "file": "library/pieces/16 What Good Advice Is Actually Worth.dc.html",
+   "title": "What Good Advice Is Actually Worth",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "fees-and-advice",
+    "behavior"
+   ],
+   "signals": [
+    "prospect_first_meeting",
+    "fee_conversation"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Prospect or client asks what advice is worth.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "advisory-relationship",
+    "abstract-calm",
+    "reflection"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C09",
+    "C17",
+    "W03"
+   ]
+  },
+  {
+   "id": "CEL-17",
+   "file": "library/pieces/17 How Money Doubles.dc.html",
+   "title": "How Money Doubles",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "compounding",
+    "planning-process"
+   ],
+   "signals": [
+    "recent_inflow"
+   ],
+   "life_stages": [
+    "early-career",
+    "family-building"
+   ],
+   "use_when": "Client needs a simple picture of how savings grow.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "portfolio-growth",
+    "education-learning",
+    "transition-journey"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C21"
+   ]
+  },
+  {
+   "id": "CEL-18",
+   "file": "library/pieces/18 Real Diversification Moves Differently.dc.html",
+   "title": "Real Diversification Moves Differently",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "portfolio-construction",
+    "risk"
+   ],
+   "signals": [
+    "concentrated_position",
+    "has_alternatives"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client thinks they are diversified but holdings move together.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "portfolio-growth",
+    "abstract-calm",
+    "risk-resilience"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C13",
+    "C23",
+    "C11"
+   ]
+  },
+  {
+   "id": "CEL-19",
+   "file": "library/pieces/19 Cash Never Loses Except to Inflation.dc.html",
+   "title": "Cash Never Loses Except to Inflation",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "cash-liquidity",
+    "inflation"
+   ],
+   "signals": [
+    "excess_cash",
+    "inflation_concern"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client prefers cash and ignores inflation.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "calm-retirement",
+    "abstract-calm",
+    "markets-cities"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C15",
+    "CEL-14"
+   ]
+  },
+  {
+   "id": "CEL-20",
+   "file": "library/pieces/20 Same Returns Opposite Retirements.dc.html",
+   "title": "Same Returns Opposite Retirements",
+   "series": "Client Education Library",
+   "format": "one-pager",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "retirement-income",
+    "risk"
+   ],
+   "signals": [
+    "age_pre_retirement",
+    "retired",
+    "market_drawdown"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Two retirees with the same average return end up in very different places.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "calm-retirement",
+    "lifestyle-leisure",
+    "risk-resilience"
+   ],
+   "pages": 1,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-58",
+    "C34",
+    "CEL-07"
+   ]
+  },
+  {
+   "id": "IP-01",
+   "file": "library/pieces/01 Tax-Loss Harvesting Beyond December.dc.html",
+   "title": "Tax-Loss Harvesting Beyond December",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "tax-harvesting"
+   ],
+   "signals": [
+    "harvestable_losses",
+    "realized_gains_ytd",
+    "large_unrealized_gain"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement"
+   ],
+   "use_when": "Taxable positions are below cost and gains are building.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "portfolio-growth"
+   ],
+   "pages": 4,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C27",
+    "IP-02"
+   ]
+  },
+  {
+   "id": "IP-02",
+   "file": "library/pieces/02 The Wash-Sale Rule Across Your Whole Household.dc.html",
+   "title": "The Wash-Sale Rule Across Your Whole Household",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "tax-harvesting"
+   ],
+   "signals": [
+    "harvestable_losses",
+    "asset_location_mix"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement"
+   ],
+   "use_when": "A harvest is planned and the household has several accounts.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "portfolio-growth"
+   ],
+   "pages": 4,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C27",
+    "IP-01"
+   ]
+  },
+  {
+   "id": "IP-03",
+   "file": "library/pieces/03 Asset Location Put the Right Investment in the Right Account.dc.html",
+   "title": "Asset Location Put the Right Investment in the Right Account",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "tax-planning",
+    "portfolio-construction"
+   ],
+   "signals": [
+    "asset_location_mix",
+    "pretax_retirement_balance"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Household holds taxable, pre-tax and Roth accounts.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "markets-cities",
+    "portfolio-growth"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C05",
+    "IP-05",
+    "IP-21"
+   ]
+  },
+  {
+   "id": "IP-04",
+   "file": "library/pieces/04 Municipal Bonds vs. Taxable Bonds.dc.html",
+   "title": "Municipal Bonds vs. Taxable Bonds",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "fixed-income",
+    "tax-planning"
+   ],
+   "signals": [
+    "taxable_bond_holdings"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Taxable bonds sit in a taxable account.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "abstract-calm",
+    "markets-cities"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "IP-05",
+   "file": "library/pieces/05 Tax-Managed Portfolio Transitions.dc.html",
+   "title": "Tax-Managed Portfolio Transitions",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "tax-planning",
+    "portfolio-construction"
+   ],
+   "signals": [
+    "large_unrealized_gain",
+    "new_client_onboarding",
+    "concentrated_position"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Client is moving a legacy portfolio with large gains.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "markets-cities",
+    "portfolio-growth"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "S08",
+    "C05",
+    "IP-03"
+   ]
+  },
+  {
+   "id": "IP-06",
+   "file": "library/pieces/06 Charitable Gifts of Appreciated Securities.dc.html",
+   "title": "Charitable Gifts of Appreciated Securities",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "charitable",
+    "tax-planning"
+   ],
+   "signals": [
+    "charitable_intent",
+    "large_unrealized_gain"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "retirement",
+    "legacy"
+   ],
+   "use_when": "Client gives to charity and holds appreciated shares.",
+   "disclosure": "full",
+   "image_theme": [
+    "giving-philanthropy",
+    "family-moments",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "peak_months": [
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-07",
+    "IP-09",
+    "IP-41"
+   ]
+  },
+  {
+   "id": "IP-07",
+   "file": "library/pieces/07 Donor-Advised Fund Bunching.dc.html",
+   "title": "Donor-Advised Fund Bunching",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "charitable",
+    "tax-planning"
+   ],
+   "signals": [
+    "charitable_intent",
+    "season_year_end"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "retirement",
+    "legacy"
+   ],
+   "use_when": "Client's giving is lumpy and deductions are near the standard deduction.",
+   "disclosure": "full",
+   "image_theme": [
+    "giving-philanthropy",
+    "family-moments",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-06",
+    "IP-08",
+    "IP-09"
+   ]
+  },
+  {
+   "id": "IP-08",
+   "file": "library/pieces/08 Qualified Charitable Distributions.dc.html",
+   "title": "Qualified Charitable Distributions",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "charitable",
+    "retirement-income",
+    "rmd"
+   ],
+   "signals": [
+    "charitable_intent",
+    "age_rmd_window",
+    "pretax_retirement_balance"
+   ],
+   "life_stages": [
+    "retirement"
+   ],
+   "use_when": "Client over 70 and a half gives and holds IRA money.",
+   "disclosure": "full",
+   "image_theme": [
+    "giving-philanthropy",
+    "family-moments",
+    "calm-retirement"
+   ],
+   "pages": 4,
+   "peak_months": [
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-52",
+    "C24",
+    "IP-23"
+   ]
+  },
+  {
+   "id": "IP-09",
+   "file": "library/pieces/09 The Charitable Remainder Trust Decision.dc.html",
+   "title": "The Charitable Remainder Trust Decision",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "charitable",
+    "estate-trusts"
+   ],
+   "signals": [
+    "charitable_intent",
+    "large_unrealized_gain",
+    "concentrated_position"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client wants income, a gift and a way out of a large low-basis position.",
+   "disclosure": "full",
+   "image_theme": [
+    "giving-philanthropy",
+    "family-moments",
+    "estate-legacy"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-41",
+    "IP-42",
+    "IP-43"
+   ]
+  },
+  {
+   "id": "IP-10",
+   "file": "library/pieces/10 Opportunity Zone Investments The Real Decision Framework.dc.html",
+   "title": "Opportunity Zone Investments The Real Decision Framework",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "tax-planning",
+    "real-estate"
+   ],
+   "signals": [
+    "large_unrealized_gain",
+    "realized_gains_ytd",
+    "liquidity_event_expected"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Client has a large gain to defer or reinvest.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "markets-cities",
+    "home-ownership"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C10",
+    "IP-40",
+    "IP-05"
+   ]
+  },
+  {
+   "id": "IP-11",
+   "file": "library/pieces/11 83-b- Elections The 30-Day Founder Decision.dc.html",
+   "title": "83(b) Elections The 30-Day Founder Decision",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "equity-comp",
+    "business-owner"
+   ],
+   "signals": [
+    "founder_or_private_stock"
+   ],
+   "life_stages": [
+    "early-career",
+    "peak-earning"
+   ],
+   "use_when": "Founder received restricted stock and the election clock is running.",
+   "disclosure": "full",
+   "image_theme": [
+    "business-owner",
+    "markets-cities",
+    "transition-journey"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-15"
+   ]
+  },
+  {
+   "id": "IP-12",
+   "file": "library/pieces/12 RSUs Sell-to-Cover Is Not a Strategy.dc.html",
+   "title": "RSUs Sell-to-Cover Is Not a Strategy",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "equity-comp",
+    "tax-planning"
+   ],
+   "signals": [
+    "employer_equity_comp",
+    "concentrated_position"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "RSUs vest and shares are sold to cover tax only.",
+   "disclosure": "full",
+   "image_theme": [
+    "business-owner",
+    "markets-cities",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-13",
+    "IP-15",
+    "IP-19"
+   ]
+  },
+  {
+   "id": "IP-13",
+   "file": "library/pieces/13 Incentive Stock Options and AMT.dc.html",
+   "title": "Incentive Stock Options and AMT",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "equity-comp",
+    "tax-planning"
+   ],
+   "signals": [
+    "employer_equity_comp",
+    "season_year_end"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Client holds incentive options and AMT is a question.",
+   "disclosure": "full",
+   "image_theme": [
+    "business-owner",
+    "markets-cities",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "peak_months": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-12",
+    "IP-15",
+    "IP-07"
+   ]
+  },
+  {
+   "id": "IP-14",
+   "file": "library/pieces/14 Net Unrealized Appreciation -NUA-.dc.html",
+   "title": "Net Unrealized Appreciation (NUA)",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "retirement-income",
+    "tax-planning"
+   ],
+   "signals": [
+    "held_away_employer_plan",
+    "life_event_job_change",
+    "concentrated_position"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Client has company stock inside an employer plan and is leaving or retiring.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "lifestyle-leisure",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-27",
+    "IP-05",
+    "IP-12"
+   ]
+  },
+  {
+   "id": "IP-15",
+   "file": "library/pieces/15 Qualified Small Business Stock -QSBS-.dc.html",
+   "title": "Qualified Small Business Stock (QSBS)",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "business-sale",
+    "equity-comp",
+    "tax-planning"
+   ],
+   "signals": [
+    "founder_or_private_stock",
+    "business_sale_pending"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Founder or investor may qualify for the small business stock exclusion.",
+   "disclosure": "full",
+   "image_theme": [
+    "transition-journey",
+    "business-owner",
+    "markets-cities"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-12",
+    "IP-13",
+    "IP-11"
+   ]
+  },
+  {
+   "id": "IP-16",
+   "file": "library/pieces/16 Concentrated Stock A Staged Sale Plan.dc.html",
+   "title": "Concentrated Stock A Staged Sale Plan",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "concentrated-stock"
+   ],
+   "signals": [
+    "concentrated_position",
+    "large_unrealized_gain",
+    "employer_equity_comp"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "One stock is too large a share and the client resists selling.",
+   "disclosure": "full",
+   "image_theme": [
+    "markets-cities",
+    "risk-resilience",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-17",
+    "IP-18",
+    "IP-19"
+   ]
+  },
+  {
+   "id": "IP-17",
+   "file": "library/pieces/17 Concentrated Stock Collars and Protective Puts.dc.html",
+   "title": "Concentrated Stock Collars and Protective Puts",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "concentrated-stock",
+    "risk"
+   ],
+   "signals": [
+    "concentrated_position",
+    "employer_equity_comp"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Client wants protection without selling the position.",
+   "disclosure": "full",
+   "image_theme": [
+    "markets-cities",
+    "risk-resilience",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-16",
+    "IP-19",
+    "C13"
+   ]
+  },
+  {
+   "id": "IP-18",
+   "file": "library/pieces/18 Exchange Funds Diversify Without an Immediate Sale.dc.html",
+   "title": "Exchange Funds Diversify Without an Immediate Sale",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "concentrated-stock"
+   ],
+   "signals": [
+    "concentrated_position",
+    "large_unrealized_gain"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Client wants to diversify without an immediate sale.",
+   "disclosure": "full",
+   "image_theme": [
+    "markets-cities",
+    "risk-resilience",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-16",
+    "IP-41",
+    "IP-17"
+   ]
+  },
+  {
+   "id": "IP-19",
+   "file": "library/pieces/19 Rule 10b5-1 Trading Plans.dc.html",
+   "title": "Rule 10b5-1 Trading Plans",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "equity-comp",
+    "concentrated-stock"
+   ],
+   "signals": [
+    "employer_equity_comp",
+    "concentrated_position"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "An insider needs a trading plan to sell on a schedule.",
+   "disclosure": "full",
+   "image_theme": [
+    "business-owner",
+    "markets-cities",
+    "risk-resilience"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-12",
+    "IP-16",
+    "IP-17"
+   ]
+  },
+  {
+   "id": "IP-20",
+   "file": "library/pieces/20 The Mega Backdoor Roth.dc.html",
+   "title": "The Mega Backdoor Roth",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "roth",
+    "workplace-401k"
+   ],
+   "signals": [
+    "held_away_employer_plan"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "High earner whose employer plan allows after-tax contributions.",
+   "disclosure": "full",
+   "image_theme": [
+    "portfolio-growth",
+    "calm-retirement",
+    "business-owner"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C01"
+   ]
+  },
+  {
+   "id": "IP-21",
+   "file": "library/pieces/21 Backdoor Roth IRAs and the Pro-Rata Rule.dc.html",
+   "title": "Backdoor Roth IRAs and the Pro-Rata Rule",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "roth",
+    "tax-planning"
+   ],
+   "signals": [
+    "pretax_retirement_balance",
+    "asset_location_mix"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "High earner wants Roth money and has pre-tax IRA balances.",
+   "disclosure": "full",
+   "image_theme": [
+    "portfolio-growth",
+    "calm-retirement",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "peak_months": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-22",
+    "C29",
+    "IP-03"
+   ]
+  },
+  {
+   "id": "IP-22",
+   "file": "library/pieces/22 Roth Conversion Bracket Filling.dc.html",
+   "title": "Roth Conversion Bracket Filling",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "roth",
+    "tax-planning"
+   ],
+   "signals": [
+    "pretax_retirement_balance",
+    "age_pre_retirement",
+    "retired",
+    "season_year_end"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Client has room in the current bracket before RMDs begin.",
+   "disclosure": "full",
+   "image_theme": [
+    "portfolio-growth",
+    "calm-retirement",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-21",
+    "C25",
+    "IP-27"
+   ]
+  },
+  {
+   "id": "IP-23",
+   "file": "library/pieces/23 The First RMD Decision.dc.html",
+   "title": "The First RMD Decision",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "rmd"
+   ],
+   "signals": [
+    "age_rmd_window",
+    "pretax_retirement_balance"
+   ],
+   "life_stages": [
+    "retirement"
+   ],
+   "use_when": "Client faces the first required distribution.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C24",
+    "IP-08",
+    "IP-52"
+   ]
+  },
+  {
+   "id": "IP-24",
+   "file": "library/pieces/24 RMD Aggregation Rules.dc.html",
+   "title": "RMD Aggregation Rules",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "rmd"
+   ],
+   "signals": [
+    "age_rmd_window"
+   ],
+   "life_stages": [
+    "retirement"
+   ],
+   "use_when": "Client has several retirement accounts to satisfy.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C24",
+    "IP-08",
+    "IP-23"
+   ]
+  },
+  {
+   "id": "IP-25",
+   "file": "library/pieces/25 529-to-Roth IRA Rollovers.dc.html",
+   "title": "529-to-Roth IRA Rollovers",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "education-529",
+    "roth"
+   ],
+   "signals": [
+    "has_529",
+    "children_education_planning"
+   ],
+   "life_stages": [
+    "family-building",
+    "peak-earning",
+    "legacy"
+   ],
+   "use_when": "A 529 has leftover money or a long runway.",
+   "disclosure": "full",
+   "image_theme": [
+    "education-learning",
+    "family-moments",
+    "portfolio-growth"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C02",
+    "C36",
+    "IP-31"
+   ]
+  },
+  {
+   "id": "IP-26",
+   "file": "library/pieces/26 HSA as a Long-Term Retirement Asset.dc.html",
+   "title": "HSA as a Long-Term Retirement Asset",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "health-hsa",
+    "retirement-income"
+   ],
+   "signals": [
+    "has_hsa"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Client has an HSA and can pay medical costs from other cash.",
+   "disclosure": "full",
+   "image_theme": [
+    "health-care",
+    "calm-retirement",
+    "lifestyle-leisure"
+   ],
+   "pages": 4,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C16"
+   ]
+  },
+  {
+   "id": "IP-27",
+   "file": "library/pieces/27 Retirement Withdrawal Sequencing.dc.html",
+   "title": "Retirement Withdrawal Sequencing",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "retirement-income",
+    "tax-planning"
+   ],
+   "signals": [
+    "retired",
+    "age_pre_retirement",
+    "asset_location_mix"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Client needs an order for drawing from taxable, pre-tax and Roth.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "lifestyle-leisure",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C34",
+    "CEL-07",
+    "CEL-20"
+   ]
+  },
+  {
+   "id": "IP-28",
+   "file": "library/pieces/28 Social Security Claiming as Longevity Insurance.dc.html",
+   "title": "Social Security Claiming as Longevity Insurance",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "social-security-medicare",
+    "retirement-income"
+   ],
+   "signals": [
+    "age_medicare_ss_window",
+    "age_pre_retirement"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Client is choosing a claiming age.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "family-moments",
+    "lifestyle-leisure"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C34",
+    "CEL-07",
+    "CEL-20"
+   ]
+  },
+  {
+   "id": "IP-29",
+   "file": "library/pieces/29 Medicare IRMAA The Two-Year Lookback.dc.html",
+   "title": "Medicare IRMAA The Two-Year Lookback",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "social-security-medicare"
+   ],
+   "signals": [
+    "age_medicare_ss_window",
+    "pretax_retirement_balance",
+    "realized_gains_ytd"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Income this year may raise Medicare premiums two years out.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "family-moments"
+   ],
+   "pages": 4,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-28"
+   ]
+  },
+  {
+   "id": "IP-30",
+   "file": "library/pieces/30 Annual Exclusion Gifting.dc.html",
+   "title": "Annual Exclusion Gifting",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "gifting",
+    "wealth-transfer"
+   ],
+   "signals": [
+    "estate_planning_need",
+    "multigenerational_family"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "retirement",
+    "legacy"
+   ],
+   "use_when": "Client wants to give to family each year.",
+   "disclosure": "full",
+   "image_theme": [
+    "family-moments",
+    "estate-legacy"
+   ],
+   "pages": 4,
+   "peak_months": [
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "U02",
+    "IP-47",
+    "IP-31"
+   ]
+  },
+  {
+   "id": "IP-31",
+   "file": "library/pieces/31 529 Superfunding.dc.html",
+   "title": "529 Superfunding",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "education-529",
+    "gifting"
+   ],
+   "signals": [
+    "has_529",
+    "children_education_planning",
+    "multigenerational_family"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "retirement",
+    "legacy"
+   ],
+   "use_when": "Grandparents or parents want to front-load a 529.",
+   "disclosure": "full",
+   "image_theme": [
+    "education-learning",
+    "family-moments",
+    "estate-legacy"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C36",
+    "C02",
+    "IP-25"
+   ]
+  },
+  {
+   "id": "IP-32",
+   "file": "library/pieces/32 Grantor Trusts Paying Tax as a Wealth-Transfer Tool.dc.html",
+   "title": "Grantor Trusts Paying Tax as a Wealth-Transfer Tool",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "estate-trusts",
+    "wealth-transfer"
+   ],
+   "signals": [
+    "estate_planning_need",
+    "has_trust_or_entity_account"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client asks about paying a trust's tax as a gift.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-33",
+    "IP-44",
+    "IP-45"
+   ]
+  },
+  {
+   "id": "IP-33",
+   "file": "library/pieces/33 Spousal Lifetime Access Trusts -SLATs-.dc.html",
+   "title": "Spousal Lifetime Access Trusts (SLATs)",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "estate-trusts",
+    "wealth-transfer"
+   ],
+   "signals": [
+    "estate_planning_need"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Married couple wants to use exemption and keep access.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-32",
+    "IP-44",
+    "IP-45"
+   ]
+  },
+  {
+   "id": "IP-34",
+   "file": "library/pieces/34 Irrevocable Life Insurance Trusts -ILITs-.dc.html",
+   "title": "Irrevocable Life Insurance Trusts (ILITs)",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "estate-trusts",
+    "insurance"
+   ],
+   "signals": [
+    "estate_planning_need",
+    "has_trust_or_entity_account"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Life insurance may inflate the taxable estate.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments",
+    "risk-resilience"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C03",
+    "C30",
+    "IP-32"
+   ]
+  },
+  {
+   "id": "IP-35",
+   "file": "library/pieces/35 Family Limited Partnerships and LLCs.dc.html",
+   "title": "Family Limited Partnerships and LLCs",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "estate-trusts",
+    "business-owner"
+   ],
+   "signals": [
+    "estate_planning_need",
+    "business_owner"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client considers a family entity to hold assets.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments",
+    "business-owner"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "U10",
+    "IP-45",
+    "C03"
+   ]
+  },
+  {
+   "id": "IP-36",
+   "file": "library/pieces/36 Step-Up in Basis vs. Lifetime Gifting.dc.html",
+   "title": "Step-Up in Basis vs. Lifetime Gifting",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "estate-trusts",
+    "tax-planning",
+    "gifting"
+   ],
+   "signals": [
+    "estate_planning_need",
+    "large_unrealized_gain"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement",
+    "legacy"
+   ],
+   "use_when": "Client weighs giving appreciated assets now or holding until death.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C03",
+    "C10",
+    "C20"
+   ]
+  },
+  {
+   "id": "IP-37",
+   "file": "library/pieces/37 Business-Sale Escrow- Earnout- and Rollover Equity.dc.html",
+   "title": "Business-Sale Escrow, Earnout, and Rollover Equity",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "business-sale"
+   ],
+   "signals": [
+    "business_sale_pending"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Owner is negotiating deal terms.",
+   "disclosure": "full",
+   "image_theme": [
+    "transition-journey",
+    "business-owner"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-15",
+    "IP-38",
+    "IP-50"
+   ]
+  },
+  {
+   "id": "IP-38",
+   "file": "library/pieces/38 Pre-Sale Planning The 12-Month Founder Checklist.dc.html",
+   "title": "Pre-Sale Planning The 12-Month Founder Checklist",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "business-sale"
+   ],
+   "signals": [
+    "business_sale_pending",
+    "business_owner"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Owner expects to sell within about a year.",
+   "disclosure": "full",
+   "image_theme": [
+    "transition-journey",
+    "business-owner"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-50",
+    "U05",
+    "IP-15"
+   ]
+  },
+  {
+   "id": "IP-39",
+   "file": "library/pieces/39 Private Equity Commitment Pacing.dc.html",
+   "title": "Private Equity Commitment Pacing",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "alternatives"
+   ],
+   "signals": [
+    "has_alternatives",
+    "household_uhnw"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client commits to private funds over several years.",
+   "disclosure": "full",
+   "image_theme": [
+    "technology-future",
+    "abstract-calm"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-49",
+    "S05",
+    "U11"
+   ]
+  },
+  {
+   "id": "IP-40",
+   "file": "library/pieces/40 Securities-Backed Lending vs. Selling Assets.dc.html",
+   "title": "Securities-Backed Lending vs. Selling Assets",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "debt-lending",
+    "tax-planning"
+   ],
+   "signals": [
+    "large_unrealized_gain",
+    "liquidity_event_expected",
+    "concentrated_position"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Client needs cash and would face a large tax on selling.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "transition-journey",
+    "markets-cities"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-05",
+    "IP-10",
+    "C10"
+   ]
+  },
+  {
+   "id": "IP-41",
+   "file": "library/pieces/41 CRUTs Diversify Appreciated Assets and Create Lifetime Income.dc.html",
+   "title": "CRUTs Diversify Appreciated Assets and Create Lifetime Income",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "charitable",
+    "estate-trusts",
+    "concentrated-stock"
+   ],
+   "signals": [
+    "charitable_intent",
+    "large_unrealized_gain",
+    "concentrated_position"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client wants lifetime income and diversification from a gift.",
+   "disclosure": "full",
+   "image_theme": [
+    "giving-philanthropy",
+    "family-moments",
+    "estate-legacy"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-09",
+    "IP-42",
+    "IP-43"
+   ]
+  },
+  {
+   "id": "IP-42",
+   "file": "library/pieces/42 CRAT vs. CRUT Choosing a Fixed Payment or a Variable Payment.dc.html",
+   "title": "CRAT vs. CRUT Choosing a Fixed Payment or a Variable Payment",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "charitable",
+    "estate-trusts"
+   ],
+   "signals": [
+    "charitable_intent"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client compares a fixed payment with a variable one.",
+   "disclosure": "full",
+   "image_theme": [
+    "giving-philanthropy",
+    "family-moments",
+    "estate-legacy"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-09",
+    "IP-41",
+    "IP-43"
+   ]
+  },
+  {
+   "id": "IP-43",
+   "file": "library/pieces/43 NIMCRUTs and Flip CRUTs Matching Trust Income to a Future Liquidity Event.dc.html",
+   "title": "NIMCRUTs and Flip CRUTs Matching Trust Income to a Future Liquidity Event",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "charitable",
+    "estate-trusts"
+   ],
+   "signals": [
+    "charitable_intent",
+    "liquidity_event_expected"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Trust income should match a future sale.",
+   "disclosure": "full",
+   "image_theme": [
+    "giving-philanthropy",
+    "family-moments",
+    "estate-legacy"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-09",
+    "IP-41",
+    "IP-42"
+   ]
+  },
+  {
+   "id": "IP-44",
+   "file": "library/pieces/44 GRATs Moving Future Appreciation With Minimal Gift-Tax Use.dc.html",
+   "title": "GRATs Moving Future Appreciation With Minimal Gift-Tax Use",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "estate-trusts",
+    "wealth-transfer"
+   ],
+   "signals": [
+    "estate_planning_need",
+    "household_uhnw"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client expects an asset to grow and wants to pass the growth on.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-45",
+    "IP-47",
+    "IP-32"
+   ]
+  },
+  {
+   "id": "IP-45",
+   "file": "library/pieces/45 IDGT Sales Freezing an Estate With an Installment Note.dc.html",
+   "title": "IDGT Sales Freezing an Estate With an Installment Note",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "estate-trusts",
+    "wealth-transfer"
+   ],
+   "signals": [
+    "estate_planning_need",
+    "household_uhnw",
+    "business_owner"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client wants to freeze the value of an estate asset.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-44",
+    "IP-47",
+    "IP-32"
+   ]
+  },
+  {
+   "id": "IP-46",
+   "file": "library/pieces/46 SLATs Estate Planning With a Household Safety Valve.dc.html",
+   "title": "SLATs Estate Planning With a Household Safety Valve",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "estate-trusts"
+   ],
+   "signals": [
+    "estate_planning_need"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Couple wants a safety valve inside a spousal trust.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C03",
+    "C20",
+    "C30"
+   ]
+  },
+  {
+   "id": "IP-47",
+   "file": "library/pieces/47 Dynasty Trusts Designing Wealth to Last Beyond One Generation.dc.html",
+   "title": "Dynasty Trusts Designing Wealth to Last Beyond One Generation",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "estate-trusts",
+    "wealth-transfer"
+   ],
+   "signals": [
+    "estate_planning_need",
+    "multigenerational_family",
+    "household_uhnw"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Family wants wealth protected across generations.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-44",
+    "IP-45",
+    "IP-32"
+   ]
+  },
+  {
+   "id": "IP-48",
+   "file": "library/pieces/48 The Rockefeller Waterfall Method Creating a Family Capital System.dc.html",
+   "title": "The Rockefeller Waterfall Method Creating a Family Capital System",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "family-governance",
+    "wealth-transfer"
+   ],
+   "signals": [
+    "multigenerational_family",
+    "household_uhnw"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Family wants a system for passing capital and values.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-47",
+    "U08",
+    "IP-30"
+   ]
+  },
+  {
+   "id": "IP-49",
+   "file": "library/pieces/49 Private Placement Life Insurance -PPLI- A Tax-Deferred Wrapper for Institutional Portfolios.dc.html",
+   "title": "Private Placement Life Insurance (PPLI) A Tax-Deferred Wrapper for Institutional Portfolios",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "insurance",
+    "tax-planning",
+    "alternatives"
+   ],
+   "signals": [
+    "household_uhnw",
+    "has_alternatives"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client holds tax-inefficient assets and qualifies for private placement.",
+   "disclosure": "full",
+   "image_theme": [
+    "family-moments",
+    "risk-resilience",
+    "home-ownership"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-39",
+    "S05",
+    "U04"
+   ]
+  },
+  {
+   "id": "IP-50",
+   "file": "library/pieces/50 Preferred Equity Recapitalizations Taking Some Chips Off the Table Without Selling the Business.dc.html",
+   "title": "Preferred Equity Recapitalizations Taking Some Chips Off the Table Without Selling the Business",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "business-sale",
+    "business-owner"
+   ],
+   "signals": [
+    "business_owner",
+    "business_sale_pending"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Owner wants liquidity without selling the company.",
+   "disclosure": "full",
+   "image_theme": [
+    "transition-journey",
+    "business-owner"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-38",
+    "U05",
+    "IP-15"
+   ]
+  },
+  {
+   "id": "IP-51",
+   "file": "library/pieces/51 Cash Value Life Insurance as a Planning Tool.dc.html",
+   "title": "Cash Value Life Insurance as a Planning Tool",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "insurance"
+   ],
+   "signals": [
+    "insurance_review_due",
+    "estate_planning_need"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client asks whether cash value life insurance fits.",
+   "disclosure": "full",
+   "image_theme": [
+    "family-moments",
+    "risk-resilience",
+    "home-ownership"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C31",
+    "C32",
+    "C33"
+   ]
+  },
+  {
+   "id": "IP-52",
+   "file": "library/pieces/52 Qualified Longevity Annuity Contracts -QLACs-.dc.html",
+   "title": "Qualified Longevity Annuity Contracts (QLACs)",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "annuities",
+    "retirement-income",
+    "rmd"
+   ],
+   "signals": [
+    "age_rmd_window",
+    "pretax_retirement_balance",
+    "retired"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Client wants lifetime income later and a smaller RMD base now.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "abstract-calm",
+    "lifestyle-leisure"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-08",
+    "C34",
+    "C24"
+   ]
+  },
+  {
+   "id": "IP-53",
+   "file": "library/pieces/53 1035 Exchanges Moving Policies Without a Taxable Event.dc.html",
+   "title": "1035 Exchanges Moving Policies Without a Taxable Event",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "insurance",
+    "annuities"
+   ],
+   "signals": [
+    "has_annuity",
+    "insurance_review_due"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Client holds an old policy or annuity and wants a better one.",
+   "disclosure": "full",
+   "image_theme": [
+    "family-moments",
+    "risk-resilience",
+    "home-ownership"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C31",
+    "C32",
+    "C33"
+   ]
+  },
+  {
+   "id": "IP-54",
+   "file": "library/pieces/54 Buy-Sell Agreements Funded With Life Insurance.dc.html",
+   "title": "Buy-Sell Agreements Funded With Life Insurance",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "business-owner",
+    "insurance"
+   ],
+   "signals": [
+    "business_owner"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Owners need a funded plan for a partner's exit or death.",
+   "disclosure": "full",
+   "image_theme": [
+    "business-owner",
+    "transition-journey",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-35",
+    "IP-50",
+    "U03"
+   ]
+  },
+  {
+   "id": "IP-55",
+   "file": "library/pieces/55 Divorce and Gray Divorce.dc.html",
+   "title": "Divorce and Gray Divorce",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "divorce"
+   ],
+   "signals": [
+    "life_event_divorce"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Divorce or separation after midlife.",
+   "disclosure": "full",
+   "image_theme": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "pages": 4,
+   "sensitive": true,
+   "image_policy": "avoid_people",
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "IP-56",
+   "file": "library/pieces/56 Elder Financial Vulnerability and Diminished Capacity.dc.html",
+   "title": "Elder Financial Vulnerability and Diminished Capacity",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "elder-care",
+    "fraud-security"
+   ],
+   "signals": [
+    "cognitive_concern",
+    "aging_parent_care"
+   ],
+   "life_stages": [
+    "retirement",
+    "legacy"
+   ],
+   "use_when": "Advisor sees signs of diminished capacity or exploitation.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "pages": 4,
+   "sensitive": true,
+   "image_policy": "avoid_people",
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C06",
+    "C35"
+   ]
+  },
+  {
+   "id": "IP-57",
+   "file": "library/pieces/57 Cybersecurity and Fraud Targeting High-Net-Worth Households.dc.html",
+   "title": "Cybersecurity and Fraud Targeting High-Net-Worth Households",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "fraud-security"
+   ],
+   "signals": [
+    "household_uhnw",
+    "new_client_onboarding"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client's profile or public footprint raises fraud risk.",
+   "disclosure": "full",
+   "image_theme": [
+    "risk-resilience",
+    "technology-future"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C06"
+   ]
+  },
+  {
+   "id": "IP-58",
+   "file": "library/pieces/58 Sequence-of-Returns Risk in Early Retirement.dc.html",
+   "title": "Sequence-of-Returns Risk in Early Retirement",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "retirement-income",
+    "risk"
+   ],
+   "signals": [
+    "age_pre_retirement",
+    "retired",
+    "market_drawdown"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Client is about to start withdrawals and markets are unsettled.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "lifestyle-leisure",
+    "risk-resilience"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "CEL-20",
+    "C34",
+    "CEL-07"
+   ]
+  },
+  {
+   "id": "IP-59",
+   "file": "library/pieces/59 Inflation-Adjusted Retirement Spending.dc.html",
+   "title": "Inflation-Adjusted Retirement Spending",
+   "series": "Inflection Points",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "advanced",
+   "topics": [
+    "retirement-income",
+    "longevity"
+   ],
+   "signals": [
+    "retired",
+    "age_pre_retirement",
+    "inflation_concern"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Client's spending needs to keep pace with prices.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "lifestyle-leisure",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C34",
+    "C35",
+    "CEL-07"
+   ]
+  },
+  {
+   "id": "C01",
+   "file": "library/pieces/C01 401k and Employer Plan Basics.dc.html",
+   "title": "401k and Employer Plan Basics",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "workplace-401k",
+    "account-basics"
+   ],
+   "signals": [
+    "held_away_employer_plan",
+    "life_event_job_change",
+    "new_client_onboarding"
+   ],
+   "life_stages": [
+    "early-career",
+    "peak-earning"
+   ],
+   "use_when": "Client has an employer plan and needs the basics.",
+   "disclosure": "full",
+   "image_theme": [
+    "business-owner",
+    "education-learning",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C03",
+    "C08",
+    "C09"
+   ]
+  },
+  {
+   "id": "C02",
+   "file": "library/pieces/C02 529 Plans and Education Savings.dc.html",
+   "title": "529 Plans and Education Savings",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "education-529"
+   ],
+   "signals": [
+    "has_529",
+    "children_education_planning"
+   ],
+   "life_stages": [
+    "family-building"
+   ],
+   "use_when": "Client is starting to save for school.",
+   "disclosure": "full",
+   "image_theme": [
+    "education-learning",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C36",
+    "IP-25",
+    "IP-31"
+   ]
+  },
+  {
+   "id": "C03",
+   "file": "library/pieces/C03 Account Titling and Ownership.dc.html",
+   "title": "Account Titling and Ownership",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "account-basics",
+    "estate-trusts"
+   ],
+   "signals": [
+    "has_trust_or_entity_account",
+    "new_client_onboarding",
+    "estate_planning_need"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client is opening accounts and titling matters.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C08",
+    "C20",
+    "C30"
+   ]
+  },
+  {
+   "id": "C04",
+   "file": "library/pieces/C04 Asset Allocation Fundamentals.dc.html",
+   "title": "Asset Allocation Fundamentals",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "portfolio-construction"
+   ],
+   "signals": [
+    "new_client_onboarding",
+    "recent_inflow"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client needs the basics of mixing stocks, bonds and cash.",
+   "disclosure": "full",
+   "image_theme": [
+    "portfolio-growth",
+    "abstract-calm"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C14",
+    "C23",
+    "C26"
+   ]
+  },
+  {
+   "id": "C05",
+   "file": "library/pieces/C05 Asset Location and Tax Efficiency.dc.html",
+   "title": "Asset Location and Tax Efficiency",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "tax-planning",
+    "portfolio-construction"
+   ],
+   "signals": [
+    "asset_location_mix"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client holds several account types.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "markets-cities",
+    "portfolio-growth"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-03",
+    "IP-05",
+    "S08"
+   ]
+  },
+  {
+   "id": "C06",
+   "file": "library/pieces/C06 How to Avoid Investment Scams.dc.html",
+   "title": "How to Avoid Investment Scams",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "fraud-security"
+   ],
+   "signals": [
+    "cognitive_concern",
+    "aging_parent_care",
+    "household_uhnw"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client or a parent was targeted or worries about scams.",
+   "disclosure": "full",
+   "image_theme": [
+    "risk-resilience",
+    "technology-future"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-56",
+    "IP-57"
+   ]
+  },
+  {
+   "id": "C07",
+   "file": "library/pieces/C07 Behavioral Biases in Investing.dc.html",
+   "title": "Behavioral Biases in Investing",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "behavior"
+   ],
+   "signals": [
+    "fear_or_behavior_concern"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client's decisions are driven by feelings.",
+   "disclosure": "full",
+   "image_theme": [
+    "reflection",
+    "abstract-calm",
+    "calm-retirement"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C11",
+    "C28",
+    "CEL-01"
+   ]
+  },
+  {
+   "id": "C08",
+   "file": "library/pieces/C08 Beneficiary Designations.dc.html",
+   "title": "Beneficiary Designations",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "account-basics",
+    "estate-trusts"
+   ],
+   "signals": [
+    "missing_beneficiary",
+    "life_event_divorce",
+    "life_event_death_of_spouse",
+    "new_client_onboarding"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "An account has no beneficiary or a life event changed the picture.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C03",
+    "C20",
+    "C01"
+   ]
+  },
+  {
+   "id": "C09",
+   "file": "library/pieces/C09 Brokerage vs Advisory Accounts.dc.html",
+   "title": "Advisory vs. Brokerage: Which Account Type Is Right for You",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "fees-and-advice",
+    "account-basics"
+   ],
+   "signals": [
+    "prospect_first_meeting",
+    "fee_conversation",
+    "new_client_onboarding"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client asks how an advisory account differs from a brokerage account, or which fits the way they invest.",
+   "disclosure": "full",
+   "image_theme": [
+    "advisory-relationship",
+    "abstract-calm",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C17",
+    "CEL-16",
+    "W03"
+   ]
+  },
+  {
+   "id": "C10",
+   "file": "library/pieces/C10 Capital Gains vs Ordinary Income.dc.html",
+   "title": "Capital Gains vs Ordinary Income",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "tax-planning"
+   ],
+   "signals": [
+    "large_unrealized_gain",
+    "realized_gains_ytd",
+    "season_tax_filing"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client does not see why gains and income are taxed differently.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "markets-cities"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-10",
+    "C18",
+    "IP-05"
+   ]
+  },
+  {
+   "id": "C11",
+   "file": "library/pieces/C11 Why Chasing Past Performance Backfires.dc.html",
+   "title": "Why Chasing Past Performance Backfires",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "behavior",
+    "portfolio-construction"
+   ],
+   "signals": [
+    "fear_or_behavior_concern",
+    "concentrated_position"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client wants to move money to last year's winner.",
+   "disclosure": "full",
+   "image_theme": [
+    "reflection",
+    "abstract-calm",
+    "calm-retirement"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "CEL-08",
+    "C14",
+    "CEL-15"
+   ]
+  },
+  {
+   "id": "C12",
+   "file": "library/pieces/C12 Paying Down Debt vs Investing.dc.html",
+   "title": "Paying Down Debt vs Investing",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "debt-lending",
+    "planning-process"
+   ],
+   "signals": [
+    "debt_decision"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client weighs paying off debt against investing.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "transition-journey",
+    "portfolio-growth"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "S09"
+   ]
+  },
+  {
+   "id": "C13",
+   "file": "library/pieces/C13 Diversification Basics.dc.html",
+   "title": "Diversification Basics",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "portfolio-construction",
+    "risk"
+   ],
+   "signals": [
+    "concentrated_position"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client holds too few things.",
+   "disclosure": "full",
+   "image_theme": [
+    "portfolio-growth",
+    "abstract-calm",
+    "risk-resilience"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "CEL-18",
+    "C23",
+    "C11"
+   ]
+  },
+  {
+   "id": "C14",
+   "file": "library/pieces/C14 Dollar-Cost Averaging.dc.html",
+   "title": "Dollar-Cost Averaging",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "portfolio-construction",
+    "behavior"
+   ],
+   "signals": [
+    "recent_inflow",
+    "excess_cash"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client wants to invest new money gradually.",
+   "disclosure": "full",
+   "image_theme": [
+    "portfolio-growth",
+    "abstract-calm",
+    "reflection"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "CEL-15",
+    "C11",
+    "CEL-08"
+   ]
+  },
+  {
+   "id": "C15",
+   "file": "library/pieces/C15 Building an Emergency Fund.dc.html",
+   "title": "Building an Emergency Fund",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "cash-liquidity"
+   ],
+   "signals": [
+    "excess_cash",
+    "life_event_job_change"
+   ],
+   "life_stages": [
+    "early-career",
+    "family-building"
+   ],
+   "use_when": "Client has no cash reserve or is changing jobs.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "abstract-calm"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "CEL-14",
+    "CEL-19"
+   ]
+  },
+  {
+   "id": "C16",
+   "file": "library/pieces/C16 Health Savings Accounts.dc.html",
+   "title": "Health Savings Accounts",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "health-hsa"
+   ],
+   "signals": [
+    "has_hsa",
+    "season_open_enrollment"
+   ],
+   "life_stages": [
+    "early-career",
+    "peak-earning"
+   ],
+   "use_when": "Client can choose a high-deductible plan with an HSA.",
+   "disclosure": "full",
+   "image_theme": [
+    "health-care",
+    "calm-retirement"
+   ],
+   "pages": 4,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-26"
+   ]
+  },
+  {
+   "id": "C17",
+   "file": "library/pieces/C17 Investment Fees and Expense Ratios.dc.html",
+   "title": "Investment Fees and Expense Ratios",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "fees-and-advice"
+   ],
+   "signals": [
+    "fee_conversation",
+    "prospect_first_meeting"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client asks what they pay and why.",
+   "disclosure": "full",
+   "image_theme": [
+    "advisory-relationship",
+    "abstract-calm"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C09",
+    "CEL-16",
+    "W03"
+   ]
+  },
+  {
+   "id": "C18",
+   "file": "library/pieces/C18 IRA Contribution Rules and Limits.dc.html",
+   "title": "IRA Contribution Rules and Limits",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "account-basics",
+    "tax-planning"
+   ],
+   "signals": [
+    "season_tax_filing"
+   ],
+   "life_stages": [
+    "early-career",
+    "peak-earning"
+   ],
+   "use_when": "Client asks about contribution limits and deadlines.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "abstract-calm",
+    "markets-cities"
+   ],
+   "pages": 4,
+   "peak_months": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C10"
+   ]
+  },
+  {
+   "id": "C19",
+   "file": "library/pieces/C19 Understanding Your Net Worth Statement.dc.html",
+   "title": "Understanding Your Net Worth Statement",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "planning-process"
+   ],
+   "signals": [
+    "new_client_onboarding",
+    "held_away_accounts"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client needs a clear picture of assets and debts.",
+   "disclosure": "full",
+   "image_theme": [
+    "transition-journey",
+    "portfolio-growth",
+    "education-learning"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "W04",
+    "S03",
+    "S04"
+   ]
+  },
+  {
+   "id": "C20",
+   "file": "library/pieces/C20 Payable-on-Death and Transfer-on-Death Designations.dc.html",
+   "title": "Payable-on-Death and Transfer-on-Death Designations",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "account-basics",
+    "estate-trusts"
+   ],
+   "signals": [
+    "missing_beneficiary",
+    "estate_planning_need"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client wants an account to pass outside probate.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C03",
+    "C08",
+    "C30"
+   ]
+  },
+  {
+   "id": "C21",
+   "file": "library/pieces/C21 The Power of Compounding.dc.html",
+   "title": "The Power of Compounding",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "compounding"
+   ],
+   "signals": [
+    "recent_inflow"
+   ],
+   "life_stages": [
+    "early-career"
+   ],
+   "use_when": "Client needs the case for starting early.",
+   "disclosure": "full",
+   "image_theme": [
+    "portfolio-growth",
+    "education-learning"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "CEL-17"
+   ]
+  },
+  {
+   "id": "C22",
+   "file": "library/pieces/C22 Rebalancing Your Portfolio.dc.html",
+   "title": "Rebalancing Your Portfolio",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "portfolio-construction"
+   ],
+   "signals": [
+    "review_due",
+    "market_drawdown"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Portfolio has drifted from target.",
+   "disclosure": "full",
+   "image_theme": [
+    "portfolio-growth",
+    "abstract-calm"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "S08"
+   ]
+  },
+  {
+   "id": "C23",
+   "file": "library/pieces/C23 Risk Tolerance vs Risk Capacity.dc.html",
+   "title": "Risk Tolerance vs Risk Capacity",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "risk",
+    "portfolio-construction"
+   ],
+   "signals": [
+    "new_client_onboarding",
+    "fear_or_behavior_concern"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client's comfort and ability to take risk differ.",
+   "disclosure": "full",
+   "image_theme": [
+    "risk-resilience",
+    "calm-retirement",
+    "portfolio-growth"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C13",
+    "CEL-18",
+    "C04"
+   ]
+  },
+  {
+   "id": "C24",
+   "file": "library/pieces/C24 Required Minimum Distributions.dc.html",
+   "title": "Required Minimum Distributions",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "rmd"
+   ],
+   "signals": [
+    "age_rmd_window",
+    "pretax_retirement_balance"
+   ],
+   "life_stages": [
+    "retirement"
+   ],
+   "use_when": "Client is approaching required distributions.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-08",
+    "IP-23",
+    "IP-52"
+   ]
+  },
+  {
+   "id": "C25",
+   "file": "library/pieces/C25 Roth Conversions.dc.html",
+   "title": "Roth Conversions",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "roth"
+   ],
+   "signals": [
+    "pretax_retirement_balance",
+    "season_year_end"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Client wonders whether a Roth conversion makes sense.",
+   "disclosure": "full",
+   "image_theme": [
+    "portfolio-growth",
+    "calm-retirement"
+   ],
+   "pages": 4,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-22",
+    "C29",
+    "IP-21"
+   ]
+  },
+  {
+   "id": "C26",
+   "file": "library/pieces/C26 Understanding Stocks Bonds and Cash.dc.html",
+   "title": "Understanding Stocks Bonds and Cash",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "portfolio-construction",
+    "account-basics"
+   ],
+   "signals": [
+    "new_client_onboarding"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client needs the three building blocks explained.",
+   "disclosure": "full",
+   "image_theme": [
+    "portfolio-growth",
+    "abstract-calm",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C01",
+    "C03",
+    "C04"
+   ]
+  },
+  {
+   "id": "C27",
+   "file": "library/pieces/C27 Tax-Loss Harvesting Basics.dc.html",
+   "title": "Tax-Loss Harvesting Basics",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "tax-harvesting"
+   ],
+   "signals": [
+    "harvestable_losses",
+    "season_year_end"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement"
+   ],
+   "use_when": "Client has losses and asks how harvesting works.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "portfolio-growth"
+   ],
+   "pages": 4,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-01",
+    "IP-02"
+   ]
+  },
+  {
+   "id": "C28",
+   "file": "library/pieces/C28 Time in the Market vs Timing the Market.dc.html",
+   "title": "Time in the Market vs Timing the Market",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "behavior",
+    "market-history"
+   ],
+   "signals": [
+    "fear_or_behavior_concern",
+    "market_drawdown"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client wants to time the market.",
+   "disclosure": "full",
+   "image_theme": [
+    "reflection",
+    "abstract-calm",
+    "calm-retirement"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "CEL-01",
+    "CEL-02",
+    "CEL-04"
+   ]
+  },
+  {
+   "id": "C29",
+   "file": "library/pieces/C29 Traditional vs Roth Accounts.dc.html",
+   "title": "Traditional vs Roth Accounts",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "roth",
+    "account-basics"
+   ],
+   "signals": [
+    "pretax_retirement_balance",
+    "asset_location_mix"
+   ],
+   "life_stages": [
+    "early-career",
+    "peak-earning"
+   ],
+   "use_when": "Client chooses between pre-tax and Roth contributions.",
+   "disclosure": "full",
+   "image_theme": [
+    "portfolio-growth",
+    "calm-retirement",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-21",
+    "C25",
+    "IP-22"
+   ]
+  },
+  {
+   "id": "C30",
+   "file": "library/pieces/C30 Trusts vs Individual Ownership.dc.html",
+   "title": "Trusts vs Individual Ownership",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "estate-trusts"
+   ],
+   "signals": [
+    "estate_planning_need",
+    "has_trust_or_entity_account"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client asks whether a trust is worth it.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C03",
+    "IP-32",
+    "IP-34"
+   ]
+  },
+  {
+   "id": "C31",
+   "file": "library/pieces/C31 Term vs Permanent Life Insurance.dc.html",
+   "title": "Term vs Permanent Life Insurance",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "insurance"
+   ],
+   "signals": [
+    "insurance_review_due"
+   ],
+   "life_stages": [
+    "family-building",
+    "peak-earning"
+   ],
+   "use_when": "Client compares term and permanent life insurance.",
+   "disclosure": "full",
+   "image_theme": [
+    "family-moments",
+    "risk-resilience",
+    "home-ownership"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C32",
+    "C33",
+    "IP-51"
+   ]
+  },
+  {
+   "id": "C32",
+   "file": "library/pieces/C32 How Much Life Insurance You Need.dc.html",
+   "title": "How Much Life Insurance You Need",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "insurance"
+   ],
+   "signals": [
+    "insurance_review_due",
+    "children_education_planning"
+   ],
+   "life_stages": [
+    "family-building",
+    "peak-earning"
+   ],
+   "use_when": "Client asks how much life insurance to carry.",
+   "disclosure": "full",
+   "image_theme": [
+    "family-moments",
+    "risk-resilience",
+    "home-ownership"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C31",
+    "C33",
+    "IP-51"
+   ]
+  },
+  {
+   "id": "C33",
+   "file": "library/pieces/C33 Disability Insurance.dc.html",
+   "title": "Disability Insurance",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "insurance"
+   ],
+   "signals": [
+    "insurance_review_due"
+   ],
+   "life_stages": [
+    "early-career",
+    "peak-earning"
+   ],
+   "use_when": "Client relies on a paycheck and has no income protection.",
+   "disclosure": "full",
+   "image_theme": [
+    "family-moments",
+    "risk-resilience",
+    "home-ownership"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C31",
+    "C32",
+    "IP-51"
+   ]
+  },
+  {
+   "id": "C34",
+   "file": "library/pieces/C34 Annuities 101.dc.html",
+   "title": "Annuities 101",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "annuities",
+    "retirement-income"
+   ],
+   "signals": [
+    "has_annuity",
+    "retired",
+    "age_pre_retirement"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Client is offered an annuity.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "abstract-calm",
+    "lifestyle-leisure"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-52",
+    "CEL-07",
+    "CEL-20"
+   ]
+  },
+  {
+   "id": "C35",
+   "file": "library/pieces/C35 Long-Term Care Funding.dc.html",
+   "title": "Long-Term Care Funding",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "insurance",
+    "elder-care",
+    "longevity"
+   ],
+   "signals": [
+    "age_pre_retirement",
+    "aging_parent_care",
+    "retired"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Client is thinking about the cost of long-term care.",
+   "disclosure": "full",
+   "image_theme": [
+    "family-moments",
+    "risk-resilience",
+    "home-ownership"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-59",
+    "IP-56"
+   ]
+  },
+  {
+   "id": "C36",
+   "file": "library/pieces/C36 529 Plans vs UTMA and UGMA Accounts.dc.html",
+   "title": "529 Plans vs UTMA and UGMA Accounts",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "education-529",
+    "gifting"
+   ],
+   "signals": [
+    "has_529",
+    "children_education_planning"
+   ],
+   "life_stages": [
+    "family-building"
+   ],
+   "use_when": "Client chooses between a 529 and a custodial account.",
+   "disclosure": "full",
+   "image_theme": [
+    "education-learning",
+    "family-moments",
+    "estate-legacy"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-31",
+    "C02",
+    "IP-25"
+   ]
+  },
+  {
+   "id": "C37",
+   "file": "library/pieces/C37 Understanding How Your Financial Advisor Is Compensated.dc.html",
+   "title": "Understanding How Your Financial Advisor Is Compensated",
+   "series": "Cornerstones",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "core",
+   "topics": [
+    "fees-and-advice"
+   ],
+   "signals": [
+    "fee_conversation",
+    "prospect_first_meeting",
+    "new_client_onboarding"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client asks how their advisor is paid, what fee-only, fee-based or commission means, or how to spot conflicts of interest.",
+   "disclosure": "full",
+   "image_theme": [
+    "advisory-relationship",
+    "abstract-calm"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C09",
+    "C17",
+    "W03"
+   ]
+  },
+  {
+   "id": "G01",
+   "file": "library/pieces/G01 Your Total Wealth Blueprint.dc.html",
+   "title": "Your Total Wealth Blueprint",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "planning-process"
+   ],
+   "signals": [
+    "new_client_onboarding",
+    "group_event"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Seminar on seeing all of your wealth in one plan.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "transition-journey",
+    "portfolio-growth",
+    "education-learning"
+   ],
+   "slides": 11,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "G02",
+   "file": "library/pieces/G02 Retirement Confidence and Income.dc.html",
+   "title": "Retirement Confidence and Income",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "retirement-income"
+   ],
+   "signals": [
+    "age_pre_retirement",
+    "retired"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Seminar on confidence in retirement income.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "calm-retirement",
+    "lifestyle-leisure"
+   ],
+   "slides": 11,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "G11",
+    "G12"
+   ]
+  },
+  {
+   "id": "G03",
+   "file": "library/pieces/G03 Tax-Smart Wealth Strategy.dc.html",
+   "title": "Tax-Smart Wealth Strategy",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "tax-planning"
+   ],
+   "signals": [
+    "season_year_end",
+    "season_tax_filing"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Seminar on tax-smart choices.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "tax-clarity",
+    "markets-cities"
+   ],
+   "slides": 11,
+   "peak_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "G20"
+   ]
+  },
+  {
+   "id": "G04",
+   "file": "library/pieces/G04 Investment Strategy and Portfolio Resilience.dc.html",
+   "title": "Investment Strategy and Portfolio Resilience",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "portfolio-construction",
+    "risk"
+   ],
+   "signals": [
+    "market_drawdown",
+    "market_at_highs"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Seminar on a resilient portfolio.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "portfolio-growth",
+    "abstract-calm",
+    "risk-resilience"
+   ],
+   "slides": 11,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "G05",
+   "file": "library/pieces/G05 Estate Legacy and Family Wealth.dc.html",
+   "title": "Estate Legacy and Family Wealth",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "estate-trusts",
+    "wealth-transfer"
+   ],
+   "signals": [
+    "estate_planning_need",
+    "multigenerational_family"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Seminar on legacy and family wealth.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments"
+   ],
+   "slides": 11,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "G18"
+   ]
+  },
+  {
+   "id": "G06",
+   "file": "library/pieces/G06 Concentrated Wealth and Liquidity Events.dc.html",
+   "title": "Concentrated Wealth and Liquidity Events",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "concentrated-stock",
+    "business-sale"
+   ],
+   "signals": [
+    "concentrated_position",
+    "liquidity_event_expected"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Seminar for owners and executives with concentrated wealth.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "markets-cities",
+    "risk-resilience",
+    "tax-clarity"
+   ],
+   "slides": 11,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "G07",
+   "file": "library/pieces/G07 Protecting Your Family and Wealth.dc.html",
+   "title": "Protecting Your Family and Wealth",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "insurance",
+    "risk"
+   ],
+   "signals": [
+    "insurance_review_due"
+   ],
+   "life_stages": [
+    "family-building",
+    "peak-earning"
+   ],
+   "use_when": "Seminar on protecting a family and its wealth.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "family-moments",
+    "risk-resilience",
+    "home-ownership"
+   ],
+   "slides": 11,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "G08",
+   "file": "library/pieces/G08 Business Owner Wealth Plan.dc.html",
+   "title": "Business Owner Wealth Plan",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "business-owner"
+   ],
+   "signals": [
+    "business_owner",
+    "business_sale_pending"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Seminar for business owners.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "business-owner",
+    "transition-journey"
+   ],
+   "slides": 11,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "G09",
+   "file": "library/pieces/G09 Private Markets and Alternative Investments.dc.html",
+   "title": "Private Markets and Alternative Investments",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "alternatives"
+   ],
+   "signals": [
+    "has_alternatives",
+    "household_uhnw"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Seminar on private markets.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "technology-future",
+    "abstract-calm"
+   ],
+   "slides": 11,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "G10",
+   "file": "library/pieces/G10 Purposeful Giving and Family Impact.dc.html",
+   "title": "Purposeful Giving and Family Impact",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "charitable",
+    "philanthropy"
+   ],
+   "signals": [
+    "charitable_intent"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "retirement",
+    "legacy"
+   ],
+   "use_when": "Seminar on purposeful giving.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "giving-philanthropy",
+    "family-moments"
+   ],
+   "slides": 11,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "G11",
+   "file": "library/pieces/G11 Taxes in Retirement.dc.html",
+   "title": "Taxes in Retirement",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "tax-planning",
+    "retirement-income"
+   ],
+   "signals": [
+    "retired",
+    "age_pre_retirement",
+    "pretax_retirement_balance"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Seminar on taxes in retirement.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "tax-clarity",
+    "markets-cities",
+    "calm-retirement"
+   ],
+   "slides": 11,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "G02",
+    "G12"
+   ]
+  },
+  {
+   "id": "G12",
+   "file": "library/pieces/G12 The Five Years Before Retirement.dc.html",
+   "title": "The Five Years Before Retirement",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "retirement-income"
+   ],
+   "signals": [
+    "age_pre_retirement"
+   ],
+   "life_stages": [
+    "pre-retirement"
+   ],
+   "use_when": "Seminar for people within five years of retiring.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "calm-retirement",
+    "lifestyle-leisure"
+   ],
+   "slides": 11,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "G02",
+    "G11"
+   ]
+  },
+  {
+   "id": "G13",
+   "file": "library/pieces/G13 Social Security Medicare and Taxes.dc.html",
+   "title": "Social Security Medicare and Taxes",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "social-security-medicare"
+   ],
+   "signals": [
+    "age_medicare_ss_window",
+    "season_open_enrollment"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Seminar on Social Security, Medicare and taxes.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "calm-retirement",
+    "family-moments"
+   ],
+   "slides": 11,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "G14",
+   "file": "library/pieces/G14 Healthcare Long-Term Care and Longevity.dc.html",
+   "title": "Healthcare Long-Term Care and Longevity",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "longevity",
+    "elder-care",
+    "insurance"
+   ],
+   "signals": [
+    "age_pre_retirement",
+    "retired"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Seminar on healthcare, long-term care and living longer.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "calm-retirement",
+    "family-moments",
+    "reflection"
+   ],
+   "slides": 11,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "G15",
+   "file": "library/pieces/G15 Helping Aging Parents.dc.html",
+   "title": "Helping Aging Parents",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "elder-care"
+   ],
+   "signals": [
+    "aging_parent_care"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement"
+   ],
+   "use_when": "Seminar for adult children helping parents.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "slides": 11,
+   "sensitive": true,
+   "image_policy": "avoid_people",
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "G16",
+   "file": "library/pieces/G16 Receiving an Inheritance.dc.html",
+   "title": "Receiving an Inheritance",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "inheritance"
+   ],
+   "signals": [
+    "life_event_inheritance"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Seminar for people receiving an inheritance.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "reflection"
+   ],
+   "slides": 11,
+   "sensitive": true,
+   "image_policy": "avoid_people",
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "G17",
+   "file": "library/pieces/G17 Executive Equity Compensation.dc.html",
+   "title": "Executive Equity Compensation",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "equity-comp"
+   ],
+   "signals": [
+    "employer_equity_comp"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Seminar for executives and employees with equity pay.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "business-owner",
+    "markets-cities"
+   ],
+   "slides": 11,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "G18",
+   "file": "library/pieces/G18 Lifetime Family Giving.dc.html",
+   "title": "Lifetime Family Giving",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "gifting",
+    "wealth-transfer"
+   ],
+   "signals": [
+    "multigenerational_family",
+    "estate_planning_need"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "retirement",
+    "legacy"
+   ],
+   "use_when": "Seminar on giving to family during life.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "family-moments",
+    "estate-legacy"
+   ],
+   "slides": 11,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "G05"
+   ]
+  },
+  {
+   "id": "G19",
+   "file": "library/pieces/G19 Women and Wealth Transitions.dc.html",
+   "title": "Women and Wealth Transitions",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "planning-process"
+   ],
+   "signals": [
+    "women_in_transition"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Seminar for women navigating transitions.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "transition-journey"
+   ],
+   "slides": 11,
+   "sensitive": true,
+   "image_policy": "avoid_people",
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "G20",
+   "file": "library/pieces/G20 Year-End Planning.dc.html",
+   "title": "Year-End Planning",
+   "series": "Dimensions of Modern Wealth",
+   "format": "deck",
+   "audience": [
+    "group"
+   ],
+   "tier": "core",
+   "topics": [
+    "tax-planning"
+   ],
+   "signals": [
+    "season_year_end"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Year-end planning seminar.",
+   "disclosure": "condensed",
+   "image_theme": [
+    "tax-clarity",
+    "markets-cities"
+   ],
+   "slides": 11,
+   "peak_months": [
+    10,
+    11,
+    12
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "G03"
+   ]
+  },
+  {
+   "id": "S01",
+   "file": "library/pieces/S01 Farther Firm Introduction.dc.html",
+   "title": "Farther Firm Introduction",
+   "series": "Service Overviews",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "firm-intro"
+   ],
+   "signals": [
+    "prospect_first_meeting",
+    "new_client_onboarding"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Introduce Farther to a prospect or new client.",
+   "disclosure": "full",
+   "image_theme": [
+    "advisory-relationship",
+    "portfolio-growth"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "W01",
+    "W03",
+    "WF-DECK"
+   ]
+  },
+  {
+   "id": "S02",
+   "file": "library/pieces/S02 The Value of Financial Planning.dc.html",
+   "title": "The Value of Financial Planning",
+   "series": "Service Overviews",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "planning-process",
+    "fees-and-advice"
+   ],
+   "signals": [
+    "prospect_first_meeting"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Explain what financial planning adds.",
+   "disclosure": "full",
+   "image_theme": [
+    "transition-journey",
+    "portfolio-growth",
+    "education-learning"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C09",
+    "C17",
+    "CEL-16"
+   ]
+  },
+  {
+   "id": "S03",
+   "file": "library/pieces/S03 Ten Dimensions of Financial Wellness.dc.html",
+   "title": "Ten Dimensions of Financial Wellness",
+   "series": "Service Overviews",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "planning-process"
+   ],
+   "signals": [
+    "new_client_onboarding",
+    "prospect_first_meeting"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Show the ten dimensions of financial wellness.",
+   "disclosure": "full",
+   "image_theme": [
+    "transition-journey",
+    "portfolio-growth",
+    "education-learning"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "W01",
+    "C19",
+    "S02"
+   ]
+  },
+  {
+   "id": "S04",
+   "file": "library/pieces/S04 Ten Dimensions of Financial Wellness -Advisor-.dc.html",
+   "title": "Ten Dimensions of Financial Wellness -Advisor-",
+   "series": "Service Overviews",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "planning-process"
+   ],
+   "signals": [
+    "new_client_onboarding"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Advisor-facing version of the ten dimensions.",
+   "disclosure": "full",
+   "image_theme": [
+    "transition-journey",
+    "portfolio-growth",
+    "education-learning"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C19",
+    "S03",
+    "S08"
+   ]
+  },
+  {
+   "id": "S05",
+   "file": "library/pieces/S05 Alternative Investments.dc.html",
+   "title": "Alternative Investments",
+   "series": "Service Overviews",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "alternatives"
+   ],
+   "signals": [
+    "has_alternatives",
+    "household_uhnw"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Explain alternative investments.",
+   "disclosure": "full",
+   "image_theme": [
+    "technology-future",
+    "abstract-calm"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-39",
+    "IP-49",
+    "U11"
+   ]
+  },
+  {
+   "id": "S06",
+   "file": "library/pieces/S06 Equity Compensation.dc.html",
+   "title": "Equity Compensation",
+   "series": "Service Overviews",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "equity-comp"
+   ],
+   "signals": [
+    "employer_equity_comp"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Explain equity compensation.",
+   "disclosure": "full",
+   "image_theme": [
+    "business-owner",
+    "markets-cities"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-12",
+    "IP-13",
+    "IP-19"
+   ]
+  },
+  {
+   "id": "S07",
+   "file": "library/pieces/S07 Estate Planning.dc.html",
+   "title": "Estate Planning",
+   "series": "Service Overviews",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "estate-trusts"
+   ],
+   "signals": [
+    "estate_planning_need"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Explain estate planning.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C03",
+    "C20",
+    "C30"
+   ]
+  },
+  {
+   "id": "S08",
+   "file": "library/pieces/S08 Goal Alignment Tax Strategies and Asset Allocation.dc.html",
+   "title": "Goal Alignment Tax Strategies and Asset Allocation",
+   "series": "Service Overviews",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "planning-process",
+    "tax-planning",
+    "portfolio-construction"
+   ],
+   "signals": [
+    "new_client_onboarding",
+    "review_due"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Show how goals, tax strategy and allocation fit together.",
+   "disclosure": "full",
+   "image_theme": [
+    "transition-journey",
+    "portfolio-growth",
+    "education-learning"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-05",
+    "C05",
+    "IP-03"
+   ]
+  },
+  {
+   "id": "S09",
+   "file": "library/pieces/S09 Home Ownership 101.dc.html",
+   "title": "Home Ownership 101",
+   "series": "Service Overviews",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "real-estate",
+    "debt-lending"
+   ],
+   "signals": [
+    "life_event_home_purchase",
+    "debt_decision"
+   ],
+   "life_stages": [
+    "family-building",
+    "peak-earning"
+   ],
+   "use_when": "Explain home ownership decisions.",
+   "disclosure": "full",
+   "image_theme": [
+    "home-ownership",
+    "markets-cities",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C12"
+   ]
+  },
+  {
+   "id": "S10",
+   "file": "library/pieces/S10 Life Insurance.dc.html",
+   "title": "Life Insurance",
+   "series": "Service Overviews",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "insurance"
+   ],
+   "signals": [
+    "insurance_review_due"
+   ],
+   "life_stages": [
+    "family-building",
+    "peak-earning"
+   ],
+   "use_when": "Explain life insurance.",
+   "disclosure": "full",
+   "image_theme": [
+    "family-moments",
+    "risk-resilience",
+    "home-ownership"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C31",
+    "C32",
+    "C33"
+   ]
+  },
+  {
+   "id": "S11",
+   "file": "library/pieces/S11 Philanthropy.dc.html",
+   "title": "Philanthropy",
+   "series": "Service Overviews",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "charitable",
+    "philanthropy"
+   ],
+   "signals": [
+    "charitable_intent"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "retirement",
+    "legacy"
+   ],
+   "use_when": "Explain philanthropy options.",
+   "disclosure": "full",
+   "image_theme": [
+    "giving-philanthropy",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "U14",
+    "IP-06",
+    "IP-07"
+   ]
+  },
+  {
+   "id": "S12",
+   "file": "library/pieces/S12 Retirement Planning.dc.html",
+   "title": "Retirement Planning",
+   "series": "Service Overviews",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "retirement-income"
+   ],
+   "signals": [
+    "age_pre_retirement",
+    "retired"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Explain retirement planning.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "lifestyle-leisure"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C34",
+    "CEL-07",
+    "CEL-20"
+   ]
+  },
+  {
+   "id": "S13",
+   "file": "library/pieces/S13 Trust Solutions.dc.html",
+   "title": "Trust Solutions",
+   "series": "Service Overviews",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "estate-trusts"
+   ],
+   "signals": [
+    "estate_planning_need",
+    "has_trust_or_entity_account"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Explain trust solutions.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C03",
+    "C30",
+    "IP-32"
+   ]
+  },
+  {
+   "id": "S14",
+   "file": "library/pieces/S14 Tuition Planning.dc.html",
+   "title": "Tuition Planning",
+   "series": "Service Overviews",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "education-529"
+   ],
+   "signals": [
+    "children_education_planning",
+    "has_529"
+   ],
+   "life_stages": [
+    "family-building"
+   ],
+   "use_when": "Explain tuition planning.",
+   "disclosure": "full",
+   "image_theme": [
+    "education-learning",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C02",
+    "C36",
+    "IP-25"
+   ]
+  },
+  {
+   "id": "S15",
+   "file": "library/pieces/S15 What Is an SMA.dc.html",
+   "title": "What Is an SMA",
+   "series": "Service Overviews",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "portfolio-construction"
+   ],
+   "signals": [
+    "prospect_first_meeting",
+    "large_unrealized_gain"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Explain what a separately managed account is.",
+   "disclosure": "full",
+   "image_theme": [
+    "portfolio-growth",
+    "abstract-calm"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-05"
+   ]
+  },
+  {
+   "id": "U01",
+   "file": "library/pieces/U01 Advanced Asset Allocation for UHNW.dc.html",
+   "title": "Advanced Asset Allocation for UHNW",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "portfolio-construction"
+   ],
+   "signals": [
+    "household_uhnw"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client needs allocation beyond the standard approach.",
+   "disclosure": "full",
+   "image_theme": [
+    "portfolio-growth",
+    "abstract-calm"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "U08",
+    "U15"
+   ]
+  },
+  {
+   "id": "U02",
+   "file": "library/pieces/U02 Advanced Gifting and Wealth Transfer.dc.html",
+   "title": "Advanced Gifting and Wealth Transfer",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "gifting",
+    "wealth-transfer"
+   ],
+   "signals": [
+    "household_uhnw",
+    "estate_planning_need"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client plans large gifts to the next generation.",
+   "disclosure": "full",
+   "image_theme": [
+    "family-moments",
+    "estate-legacy"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-30",
+    "IP-44",
+    "IP-45"
+   ]
+  },
+  {
+   "id": "U03",
+   "file": "library/pieces/U03 Retirement Income for Business Owners.dc.html",
+   "title": "Retirement Income for Business Owners",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "retirement-income",
+    "business-owner"
+   ],
+   "signals": [
+    "business_owner",
+    "age_pre_retirement"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement"
+   ],
+   "use_when": "Owner needs retirement income beyond the business.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "lifestyle-leisure",
+    "business-owner"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C34",
+    "CEL-07",
+    "CEL-20"
+   ]
+  },
+  {
+   "id": "U04",
+   "file": "library/pieces/U04 Advanced Tax-Efficient Investing.dc.html",
+   "title": "Advanced Tax-Efficient Investing",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "tax-planning"
+   ],
+   "signals": [
+    "household_uhnw",
+    "large_unrealized_gain"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement"
+   ],
+   "use_when": "Client wants tax-aware investing at scale.",
+   "disclosure": "full",
+   "image_theme": [
+    "tax-clarity",
+    "markets-cities"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C10",
+    "IP-05",
+    "IP-06"
+   ]
+  },
+  {
+   "id": "U05",
+   "file": "library/pieces/U05 Business Succession and Exit Strategy.dc.html",
+   "title": "Business Succession and Exit Strategy",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "business-sale"
+   ],
+   "signals": [
+    "business_sale_pending",
+    "business_owner"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Owner plans succession or an exit.",
+   "disclosure": "full",
+   "image_theme": [
+    "transition-journey",
+    "business-owner"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-38",
+    "IP-50",
+    "IP-15"
+   ]
+  },
+  {
+   "id": "U06",
+   "file": "library/pieces/U06 Concentrated Positions and Derivatives.dc.html",
+   "title": "Concentrated Positions and Derivatives",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "concentrated-stock"
+   ],
+   "signals": [
+    "concentrated_position"
+   ],
+   "life_stages": [
+    "peak-earning"
+   ],
+   "use_when": "Client has a large position and wants hedging or income.",
+   "disclosure": "full",
+   "image_theme": [
+    "markets-cities",
+    "risk-resilience",
+    "tax-clarity"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-16",
+    "IP-17",
+    "IP-18"
+   ]
+  },
+  {
+   "id": "U07",
+   "file": "library/pieces/U07 Cross-Border and Multi-Jurisdiction Planning.dc.html",
+   "title": "Cross-Border and Multi-Jurisdiction Planning",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "cross-border"
+   ],
+   "signals": [
+    "cross_border_ties"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client has ties to more than one country.",
+   "disclosure": "full",
+   "image_theme": [
+    "markets-cities",
+    "transition-journey"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "U08",
+   "file": "library/pieces/U08 Designing a Multi-Generational Investment Policy.dc.html",
+   "title": "Designing a Multi-Generational Investment Policy",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "portfolio-construction",
+    "family-governance"
+   ],
+   "signals": [
+    "multigenerational_family",
+    "household_uhnw"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Family needs one policy across generations.",
+   "disclosure": "full",
+   "image_theme": [
+    "portfolio-growth",
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-48",
+    "U01",
+    "U09"
+   ]
+  },
+  {
+   "id": "U09",
+   "file": "library/pieces/U09 Family Governance and Decision-Making.dc.html",
+   "title": "Family Governance and Decision-Making",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "family-governance"
+   ],
+   "signals": [
+    "multigenerational_family"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Family needs a way to decide together.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-48",
+    "U08",
+    "U13"
+   ]
+  },
+  {
+   "id": "U10",
+   "file": "library/pieces/U10 Family Partnerships and Entity Planning.dc.html",
+   "title": "Family Partnerships and Entity Planning",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "estate-trusts",
+    "business-owner"
+   ],
+   "signals": [
+    "has_trust_or_entity_account",
+    "estate_planning_need"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Family uses or considers partnerships and entities.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments",
+    "business-owner"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-35",
+    "C03",
+    "C30"
+   ]
+  },
+  {
+   "id": "U11",
+   "file": "library/pieces/U11 Hedge Funds and Absolute Return.dc.html",
+   "title": "Hedge Funds and Absolute Return",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "alternatives"
+   ],
+   "signals": [
+    "has_alternatives"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client considers hedge funds or absolute return.",
+   "disclosure": "full",
+   "image_theme": [
+    "technology-future",
+    "abstract-calm"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-39",
+    "IP-49",
+    "S05"
+   ]
+  },
+  {
+   "id": "U12",
+   "file": "library/pieces/U12 Liquidity Engineering.dc.html",
+   "title": "Liquidity Engineering",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "cash-liquidity",
+    "risk"
+   ],
+   "signals": [
+    "liquidity_event_expected",
+    "household_uhnw",
+    "has_alternatives"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client's cash needs and illiquid assets must be matched.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "abstract-calm",
+    "risk-resilience"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "CEL-18",
+    "U18"
+   ]
+  },
+  {
+   "id": "U13",
+   "file": "library/pieces/U13 Next-Generation Education and Inheritance.dc.html",
+   "title": "Next-Generation Education and Inheritance",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "education-529",
+    "family-governance",
+    "inheritance"
+   ],
+   "signals": [
+    "multigenerational_family",
+    "children_education_planning"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Family wants heirs prepared to receive wealth.",
+   "disclosure": "full",
+   "image_theme": [
+    "education-learning",
+    "family-moments",
+    "estate-legacy"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-31",
+    "C02",
+    "C36"
+   ]
+  },
+  {
+   "id": "U14",
+   "file": "library/pieces/U14 Philanthropy Architecture.dc.html",
+   "title": "Philanthropy Architecture",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "charitable",
+    "philanthropy"
+   ],
+   "signals": [
+    "charitable_intent",
+    "household_uhnw"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client plans giving through a foundation or trust.",
+   "disclosure": "full",
+   "image_theme": [
+    "giving-philanthropy",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "S11",
+    "IP-06",
+    "IP-07"
+   ]
+  },
+  {
+   "id": "U15",
+   "file": "library/pieces/U15 Portfolio Construction and Modern Portfolio Theory.dc.html",
+   "title": "Portfolio Construction and Modern Portfolio Theory",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "portfolio-construction"
+   ],
+   "signals": [
+    "household_uhnw"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client wants the theory behind portfolio design.",
+   "disclosure": "full",
+   "image_theme": [
+    "portfolio-growth",
+    "abstract-calm"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "U01",
+    "U08"
+   ]
+  },
+  {
+   "id": "U16",
+   "file": "library/pieces/U16 Private Equity Credit and Co-Investments.dc.html",
+   "title": "Private Equity Credit and Co-Investments",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "alternatives"
+   ],
+   "signals": [
+    "has_alternatives"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client invests in private equity, credit or co-investments.",
+   "disclosure": "full",
+   "image_theme": [
+    "technology-future",
+    "abstract-calm"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-39",
+    "IP-49",
+    "S05"
+   ]
+  },
+  {
+   "id": "U17",
+   "file": "library/pieces/U17 Real Estate Infrastructure and Commodities.dc.html",
+   "title": "Real Estate Infrastructure and Commodities",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "real-estate",
+    "alternatives"
+   ],
+   "signals": [
+    "has_alternatives"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client considers real assets.",
+   "disclosure": "full",
+   "image_theme": [
+    "home-ownership",
+    "markets-cities",
+    "technology-future"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-39",
+    "IP-49",
+    "S05"
+   ]
+  },
+  {
+   "id": "U18",
+   "file": "library/pieces/U18 Risk Management and Asset Protection.dc.html",
+   "title": "Risk Management and Asset Protection",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "risk",
+    "insurance"
+   ],
+   "signals": [
+    "household_uhnw",
+    "insurance_review_due"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client needs asset protection and risk management.",
+   "disclosure": "full",
+   "image_theme": [
+    "risk-resilience",
+    "calm-retirement",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C31",
+    "C32",
+    "C33"
+   ]
+  },
+  {
+   "id": "U19",
+   "file": "library/pieces/U19 Total Balance Sheet and Economic Wealth.dc.html",
+   "title": "Total Balance Sheet and Economic Wealth",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "planning-process"
+   ],
+   "signals": [
+    "held_away_accounts",
+    "household_uhnw"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Client wants every asset, including business and property, in view.",
+   "disclosure": "full",
+   "image_theme": [
+    "transition-journey",
+    "portfolio-growth",
+    "education-learning"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C19",
+    "W04",
+    "W06"
+   ]
+  },
+  {
+   "id": "U20",
+   "file": "library/pieces/U20 Trust Structures for Tax and Protection.dc.html",
+   "title": "Trust Structures for Tax and Protection",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "estate-trusts"
+   ],
+   "signals": [
+    "estate_planning_need",
+    "household_uhnw"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client needs the right trust for tax and protection.",
+   "disclosure": "full",
+   "image_theme": [
+    "estate-legacy",
+    "family-moments"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-44",
+    "IP-45",
+    "IP-47"
+   ]
+  },
+  {
+   "id": "U21",
+   "file": "library/pieces/U21 Premium Financing for Large Policies.dc.html",
+   "title": "Premium Financing for Large Policies",
+   "series": "UHNW",
+   "format": "guide",
+   "audience": [
+    "client"
+   ],
+   "tier": "uhnw",
+   "topics": [
+    "insurance",
+    "debt-lending"
+   ],
+   "signals": [
+    "household_uhnw",
+    "estate_planning_need"
+   ],
+   "life_stages": [
+    "peak-earning",
+    "pre-retirement",
+    "legacy"
+   ],
+   "use_when": "Client considers financing a large policy.",
+   "disclosure": "full",
+   "image_theme": [
+    "family-moments",
+    "risk-resilience",
+    "home-ownership"
+   ],
+   "pages": 4,
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "IP-34",
+    "IP-49",
+    "IP-51"
+   ]
+  },
+  {
+   "id": "W01",
+   "file": "library/pieces/W01 Your Advisor Your Schedule.dc.html",
+   "title": "Your Advisor Your Schedule",
+   "series": "Workplace to Wealth",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "firm-intro",
+    "planning-process"
+   ],
+   "signals": [
+    "prospect_first_meeting",
+    "new_client_onboarding"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Workplace participant is booking a first conversation.",
+   "disclosure": "full",
+   "image_theme": [
+    "advisory-relationship",
+    "portfolio-growth",
+    "transition-journey"
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "S01",
+    "S03",
+    "C19"
+   ]
+  },
+  {
+   "id": "W02",
+   "file": "library/pieces/W02 Turn Your Savings Into a Paycheck.dc.html",
+   "title": "Turn Your Savings Into a Paycheck",
+   "series": "Workplace to Wealth",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "retirement-income"
+   ],
+   "signals": [
+    "held_away_employer_plan",
+    "age_pre_retirement"
+   ],
+   "life_stages": [
+    "pre-retirement",
+    "retirement"
+   ],
+   "use_when": "Participant wants to turn savings into income.",
+   "disclosure": "full",
+   "image_theme": [
+    "calm-retirement",
+    "lifestyle-leisure"
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C34",
+    "CEL-07",
+    "CEL-20"
+   ]
+  },
+  {
+   "id": "W03",
+   "file": "library/pieces/W03 Get Advice Without a Sales Pitch.dc.html",
+   "title": "Get Advice Without a Sales Pitch",
+   "series": "Workplace to Wealth",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "fees-and-advice",
+    "firm-intro"
+   ],
+   "signals": [
+    "prospect_first_meeting",
+    "fee_conversation"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Participant wants advice without a sales pitch.",
+   "disclosure": "full",
+   "image_theme": [
+    "advisory-relationship",
+    "abstract-calm",
+    "portfolio-growth"
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C09",
+    "C17",
+    "CEL-16"
+   ]
+  },
+  {
+   "id": "W04",
+   "file": "library/pieces/W04 Get Your Money Organized.dc.html",
+   "title": "Get Your Money Organized",
+   "series": "Workplace to Wealth",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "planning-process"
+   ],
+   "signals": [
+    "held_away_accounts",
+    "new_client_onboarding"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Participant needs old accounts organized.",
+   "disclosure": "full",
+   "image_theme": [
+    "transition-journey",
+    "portfolio-growth",
+    "education-learning"
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C19",
+    "S03",
+    "S04"
+   ]
+  },
+  {
+   "id": "W05",
+   "file": "library/pieces/W05 Make a Plan for What Changed.dc.html",
+   "title": "Make a Plan for What Changed",
+   "series": "Workplace to Wealth",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "planning-process"
+   ],
+   "signals": [
+    "life_event_job_change",
+    "life_event_home_purchase"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Participant's situation changed and the plan must follow.",
+   "disclosure": "full",
+   "image_theme": [
+    "transition-journey",
+    "portfolio-growth",
+    "education-learning"
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": []
+  },
+  {
+   "id": "W06",
+   "file": "library/pieces/W06 Know Where You Stand.dc.html",
+   "title": "Know Where You Stand",
+   "series": "Workplace to Wealth",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "planning-process"
+   ],
+   "signals": [
+    "held_away_accounts",
+    "review_due"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Participant wants to know where they stand.",
+   "disclosure": "full",
+   "image_theme": [
+    "transition-journey",
+    "portfolio-growth",
+    "education-learning"
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "C19",
+    "S08",
+    "U19"
+   ]
+  },
+  {
+   "id": "WF-DECK",
+   "file": "library/pieces/Why Farther Deck.dc.html",
+   "title": "Why Farther Deck",
+   "series": "Workplace to Wealth",
+   "format": "guide",
+   "audience": [
+    "client",
+    "prospect"
+   ],
+   "tier": "core",
+   "topics": [
+    "firm-intro"
+   ],
+   "signals": [
+    "prospect_first_meeting",
+    "multigenerational_family",
+    "household_uhnw"
+   ],
+   "life_stages": [
+    "any"
+   ],
+   "use_when": "Pitch to a complex or multi-generational prospect.",
+   "disclosure": "full",
+   "image_theme": [
+    "advisory-relationship",
+    "portfolio-growth"
+   ],
+   "personalize": "fill advisor slot only; never edit approved copy, figures or disclosure",
+   "selectable": true,
+   "related": [
+    "S01",
+    "W01",
+    "W03"
+   ]
+  },
+  {
+   "id": "NAV-CEL-INDEX",
+   "file": "library/pieces/00 Client Education Library.dc.html",
+   "title": "00 Client Education Library",
+   "role": "index",
+   "describes": "One-page market and behavior pieces CEL-01 to CEL-20.",
+   "selectable": false,
+   "topics": [],
+   "signals": []
+  },
+  {
+   "id": "NAV-CORNERSTONE-INDEX",
+   "file": "library/pieces/Cornerstone Series Index.dc.html",
+   "title": "Cornerstone Series Index",
+   "role": "index",
+   "describes": "Index of C01 to C36.",
+   "selectable": false,
+   "topics": [],
+   "signals": []
+  },
+  {
+   "id": "NAV-ONEPAGER-WIREFRAMES",
+   "file": "library/pieces/Education 1-Pager Wireframes.dc.html",
+   "title": "Education 1-Pager Wireframes",
+   "role": "wireframes",
+   "describes": "Wireframes for the one-page education format.",
+   "selectable": false,
+   "topics": [],
+   "signals": []
+  },
+  {
+   "id": "NAV-EDU-INDEX",
+   "file": "library/pieces/Education Series Index.dc.html",
+   "title": "Education Series Index",
+   "role": "index",
+   "describes": "Index of the Inflection Points guides.",
+   "selectable": false,
+   "topics": [],
+   "signals": []
+  },
+  {
+   "id": "NAV-SERVICE-INDEX",
+   "file": "library/pieces/Farther Service Overviews Index.dc.html",
+   "title": "Farther Service Overviews Index",
+   "role": "index",
+   "describes": "Index of S01 to S15.",
+   "selectable": false,
+   "topics": [],
+   "signals": []
+  },
+  {
+   "id": "NAV-SERIES-CATALOG",
+   "file": "library/pieces/Intelligent Wealth Series Catalog.dc.html",
+   "title": "Intelligent Wealth Series Catalog",
+   "role": "catalog",
+   "describes": "Master catalog of the whole Intelligent Wealth Series.",
+   "selectable": false,
+   "topics": [],
+   "signals": []
+  },
+  {
+   "id": "NAV-REPORT-BUILD-SPEC",
+   "file": "library/pieces/Report Template and Build Spec.dc.html",
+   "title": "Report Template and Build Spec",
+   "role": "spec",
+   "describes": "Build spec for new education reports.",
+   "selectable": false,
+   "topics": [],
+   "signals": []
+  },
+  {
+   "id": "NAV-SERIES-COVER",
+   "file": "library/pieces/Series Cover.dc.html",
+   "title": "Series Cover",
+   "role": "cover",
+   "describes": "Series cover page.",
+   "selectable": false,
+   "topics": [],
+   "signals": []
+  },
+  {
+   "id": "NAV-UHNW-INDEX",
+   "file": "library/pieces/UHNW Series Index.dc.html",
+   "title": "UHNW Series Index",
+   "role": "index",
+   "describes": "Index of U01 to U21.",
+   "selectable": false,
+   "topics": [],
+   "signals": []
+  },
+  {
+   "id": "NAV-W2W-INDEX",
+   "file": "library/pieces/Workplace to Wealth Series Index.dc.html",
+   "title": "Workplace to Wealth Series Index",
+   "role": "index",
+   "describes": "Index of W01 to W06.",
+   "selectable": false,
+   "topics": [],
+   "signals": []
+  },
+  {
+   "id": "RUNTIME-DECK-STAGE",
+   "file": "library/pieces/deck-stage.js",
+   "title": "deck-stage.js",
+   "role": "runtime",
+   "describes": "Runtime that frames 16:9 decks. Keep next to the deck files.",
+   "selectable": false,
+   "topics": [],
+   "signals": []
+  },
+  {
+   "id": "RUNTIME-DOC-PAGE",
+   "file": "library/pieces/doc-page.js",
+   "title": "doc-page.js",
+   "role": "runtime",
+   "describes": "Runtime that frames US Letter one-pagers. Keep next to the files.",
+   "selectable": false,
+   "topics": [],
+   "signals": []
+  },
+  {
+   "id": "RUNTIME-SUPPORT",
+   "file": "library/pieces/support.js",
+   "title": "support.js",
+   "role": "runtime",
+   "describes": "Shared runtime for library pieces. Keep next to the files.",
+   "selectable": false,
+   "topics": [],
+   "signals": []
+  }
+ ]
+}

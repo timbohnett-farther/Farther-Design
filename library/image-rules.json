@@ -1,0 +1,8772 @@
+{
+ "v": 1,
+ "updated": "2026-11-19",
+ "kind": "farther-image-rules",
+ "built_on": {
+  "file": "library/tools/image-map.json",
+  "role": "Maps original template and library image paths to image-bank photos. This file adds what each photo is, who is in it, and which topics it fits. Run the block scan after any relink.",
+  "audit": {
+   "image_map_entries": 327,
+   "targets_blocked": 0,
+   "targets_not_tagged": [
+    "aqua.png",
+    "limestone.png",
+    "sky.png",
+    "slate.png",
+    "smalt.png",
+    "steel.png",
+    "wordmark-iw-dark.svg",
+    "wordmark-iw-light.svg"
+   ],
+   "note": "The untagged targets are Waves of Wealth surfaces and wordmarks, which are brand assets and not photos. They are not subject to people or theme rules."
+  }
+ },
+ "hard_block": {
+  "rule": "Watermarked comps never appear in any deliverable, preview built for a client, or relink target. This overrides every other rule, including learning weights and advisor preference.",
+  "patterns": [
+   "^stocksy-comp-watermarked-",
+   "^shutterstock-offset-",
+   "^shutterstock-1937758900",
+   "^adobestock-547151154-preview"
+  ],
+  "files": [
+   {
+    "file": "adobestock-547151154-preview.jpg",
+    "group": "Still life and details",
+    "blob": "3a01ebd602e86630a5d9d90a7aee4f31",
+    "w": 1601,
+    "h": 2400,
+    "status": "blocked",
+    "reason": "Watermarked layout comp. Kept for layout parity only; never ship."
+   },
+   {
+    "file": "shutterstock-1937758900.jpg",
+    "group": "Still life and details",
+    "blob": "b69642ab568cd7b05c69934d1cd32bfc",
+    "w": 987,
+    "h": 1481,
+    "status": "blocked",
+    "reason": "Watermarked layout comp. Kept for layout parity only; never ship."
+   },
+   {
+    "file": "shutterstock-offset-1872337492-2.jpg",
+    "group": "Advisors and work",
+    "blob": "f7f333fbd626284623d917a42952df7b",
+    "w": 844,
+    "h": 1500,
+    "status": "blocked",
+    "reason": "Watermarked layout comp. Kept for layout parity only; never ship."
+   },
+   {
+    "file": "shutterstock-offset-1872337492.jpg",
+    "group": "Advisors and work",
+    "blob": "8bc68b811d837f275124f397c62db147",
+    "w": 2250,
+    "h": 1500,
+    "status": "blocked",
+    "reason": "Watermarked layout comp. Kept for layout parity only; never ship."
+   },
+   {
+    "file": "stocksy-comp-watermarked-525767-2.jpg",
+    "group": "Families and lifestyle",
+    "blob": "83545d86b5f16e263dc2d798cb4788f3",
+    "w": 1000,
+    "h": 1500,
+    "status": "blocked",
+    "reason": "Watermarked layout comp. Kept for layout parity only; never ship."
+   },
+   {
+    "file": "stocksy-comp-watermarked-525767-3.jpg",
+    "group": "Families and lifestyle",
+    "blob": "2a6b88ef602bf05c58d1745611d12c8c",
+    "w": 1000,
+    "h": 1500,
+    "status": "blocked",
+    "reason": "Watermarked layout comp. Kept for layout parity only; never ship."
+   },
+   {
+    "file": "stocksy-comp-watermarked-525767.jpg",
+    "group": "Families and lifestyle",
+    "blob": "b56c8e42d42d6de9ebe096c017bf79c4",
+    "w": 1000,
+    "h": 1500,
+    "status": "blocked",
+    "reason": "Watermarked layout comp. Kept for layout parity only; never ship."
+   }
+  ],
+  "enforcement": [
+   "Selection: skip any file matching a pattern or listed under files.",
+   "Selection: skip any photo that is not tagged below. New uploads stay ineligible until someone tags them.",
+   "Relink: after library/tools/relink.js, check every target against the block list.",
+   "Final scan: search the finished HTML for any blocked file name or blob id. One hit stops delivery.",
+   "The Imagery cards still show these files for layout parity. That is display only."
+  ]
+ },
+ "people_levels": {
+  "n": "No people. Safe for avoid-people requests.",
+  "d": "A small distant figure, hands or a silhouette; no readable face. Allowed in minimal-people mode only.",
+  "f": "People are the subject or clearly visible."
+ },
+ "avoid_people": {
+  "modes": {
+   "none": "all levels allowed",
+   "minimal": "levels n and d only",
+   "avoid": "level n only"
+  },
+  "default": "none",
+  "set_to_avoid_when": [
+   "the advisor or client asks for no people",
+   "the piece or template is marked sensitive",
+   "signals include life_event_divorce, life_event_death_of_spouse or cognitive_concern",
+   "the audience is a mixed group and no consent for family imagery is on record"
+  ],
+  "set_to_minimal_when": [
+   "the piece is about a transition and the advisor did not ask for people"
+  ],
+  "never": "Never put an identifiable person on a cover about divorce, death, inheritance after a loss, or diminished capacity.",
+  "do_not_guess": "A photo that is not tagged is treated as people level f until tagged."
+ },
+ "themes": {
+  "portfolio-growth": "Wide landscapes, sunrise and sunset light, open horizons. Growth and long views.",
+  "calm-retirement": "Calm water, beaches, still seas, pools, older couples at ease. Income and security.",
+  "transition-journey": "Bridges, roads, paths, stairs, tunnels. Change, decisions, moving from one stage to the next.",
+  "estate-legacy": "Architecture, old trees, bonsai, paper textures, generations. Estate, trusts, legacy.",
+  "family-moments": "Families and couples in believable moments. Family wealth, education, gifting.",
+  "advisory-relationship": "Advisor and client conversations, document reviews, handshakes.",
+  "education-learning": "Students, graduates, seminars, workshops, pens and notebooks.",
+  "tax-clarity": "Compass, chess, pen nibs, ladders, ordered structures. Tax and planning rigor.",
+  "markets-cities": "Skylines and financial districts. Markets, equities, cross-border.",
+  "risk-resilience": "Balanced stones, storms, rock, mountains. Risk, protection, resilience.",
+  "technology-future": "Light trails, neon, particles, tunnels. Alternatives, technology, signal slides.",
+  "business-owner": "Offices, teams, restaurants, workplaces. Owners, executives, employees.",
+  "health-care": "Medical and dental professionals. Physician and healthcare niches only.",
+  "giving-philanthropy": "Hands, lights, lanterns. Giving and philanthropy.",
+  "home-ownership": "Homes, porches, living rooms. Property and insurance.",
+  "lifestyle-leisure": "Sailing, pools, golf, travel. Lifestyle goals in retirement planning.",
+  "reflection": "Quiet, thoughtful, zen. Behavior and big decisions.",
+  "seasonal-holiday": "Holiday still lifes and winter scenes. December pieces only.",
+  "celebration": "Fireworks, toasts, milestones.",
+  "abstract-calm": "Textures, waves, gradients, soft light. Neutral backgrounds for any topic."
+ },
+ "topic_to_theme": {
+  "market-history": [
+   "markets-cities",
+   "portfolio-growth",
+   "abstract-calm"
+  ],
+  "behavior": [
+   "reflection",
+   "abstract-calm",
+   "calm-retirement"
+  ],
+  "risk": [
+   "risk-resilience",
+   "calm-retirement"
+  ],
+  "tax-harvesting": [
+   "tax-clarity",
+   "portfolio-growth"
+  ],
+  "tax-planning": [
+   "tax-clarity",
+   "markets-cities"
+  ],
+  "roth": [
+   "portfolio-growth",
+   "calm-retirement"
+  ],
+  "rmd": [
+   "calm-retirement",
+   "tax-clarity"
+  ],
+  "retirement-income": [
+   "calm-retirement",
+   "lifestyle-leisure"
+  ],
+  "social-security-medicare": [
+   "calm-retirement",
+   "family-moments"
+  ],
+  "charitable": [
+   "giving-philanthropy",
+   "family-moments"
+  ],
+  "philanthropy": [
+   "giving-philanthropy",
+   "family-moments"
+  ],
+  "equity-comp": [
+   "business-owner",
+   "markets-cities"
+  ],
+  "concentrated-stock": [
+   "markets-cities",
+   "risk-resilience",
+   "tax-clarity"
+  ],
+  "estate-trusts": [
+   "estate-legacy",
+   "family-moments"
+  ],
+  "gifting": [
+   "family-moments",
+   "estate-legacy"
+  ],
+  "wealth-transfer": [
+   "estate-legacy",
+   "family-moments"
+  ],
+  "education-529": [
+   "education-learning",
+   "family-moments"
+  ],
+  "insurance": [
+   "family-moments",
+   "risk-resilience",
+   "home-ownership"
+  ],
+  "annuities": [
+   "calm-retirement",
+   "abstract-calm"
+  ],
+  "business-owner": [
+   "business-owner",
+   "transition-journey"
+  ],
+  "business-sale": [
+   "transition-journey",
+   "business-owner"
+  ],
+  "alternatives": [
+   "technology-future",
+   "abstract-calm"
+  ],
+  "real-estate": [
+   "home-ownership",
+   "markets-cities"
+  ],
+  "debt-lending": [
+   "tax-clarity",
+   "transition-journey"
+  ],
+  "cash-liquidity": [
+   "calm-retirement",
+   "abstract-calm"
+  ],
+  "portfolio-construction": [
+   "portfolio-growth",
+   "abstract-calm"
+  ],
+  "fixed-income": [
+   "tax-clarity",
+   "abstract-calm"
+  ],
+  "cross-border": [
+   "markets-cities",
+   "transition-journey"
+  ],
+  "family-governance": [
+   "estate-legacy",
+   "family-moments"
+  ],
+  "elder-care": [
+   "calm-retirement",
+   "reflection"
+  ],
+  "divorce": [
+   "transition-journey",
+   "abstract-calm"
+  ],
+  "inheritance": [
+   "estate-legacy",
+   "reflection"
+  ],
+  "fraud-security": [
+   "risk-resilience",
+   "technology-future"
+  ],
+  "account-basics": [
+   "tax-clarity",
+   "abstract-calm"
+  ],
+  "workplace-401k": [
+   "business-owner",
+   "education-learning"
+  ],
+  "health-hsa": [
+   "health-care",
+   "calm-retirement"
+  ],
+  "firm-intro": [
+   "advisory-relationship",
+   "portfolio-growth"
+  ],
+  "planning-process": [
+   "transition-journey",
+   "portfolio-growth",
+   "education-learning"
+  ],
+  "longevity": [
+   "calm-retirement",
+   "family-moments"
+  ],
+  "compounding": [
+   "portfolio-growth",
+   "education-learning"
+  ],
+  "inflation": [
+   "markets-cities",
+   "abstract-calm"
+  ],
+  "fees-and-advice": [
+   "advisory-relationship",
+   "abstract-calm"
+  ]
+ },
+ "template_theme": {
+  "MonthlyClientReport": "portfolio-growth",
+  "QuarterlyClientReport": "portfolio-growth",
+  "AnnualClientReport": "calm-retirement",
+  "ComprehensiveFinancialOverview": "portfolio-growth",
+  "ClientReviewTemplate": "portfolio-growth",
+  "ClientDecisionDeckTemplate": "transition-journey",
+  "DataReportTemplate": "markets-cities",
+  "EducationGuideTemplate": "tax-clarity",
+  "GroupEducationDeckTemplate": "education-learning",
+  "IPSTemplate": "calm-retirement",
+  "TaxReturnAnalysisTemplate": "tax-clarity",
+  "TaxReturnWorkingHouseholdTemplate": "tax-clarity",
+  "TaxLetterTemplate": "tax-clarity",
+  "TaxSnapshotTemplate": "tax-clarity",
+  "BenefitsGuideTemplate": "markets-cities",
+  "WhyFartherDeck": "advisory-relationship",
+  "OnePagerTemplate": "markets-cities",
+  "FactSheetTemplate": "markets-cities",
+  "TaxReportSingleFiler": "tax-clarity",
+  "TaxReportHeadOfHousehold": "tax-clarity",
+  "TaxReportFamily": "family-moments",
+  "TaxReportBusinessOwner": "business-owner",
+  "TaxReportRetiree": "calm-retirement",
+  "TaxReportHighEarner": "tax-clarity",
+  "PropertyCasualtyReview": "home-ownership",
+  "InsuranceAgentQuestions": "home-ownership"
+ },
+ "cover_fit": {
+  "report_letter_default": {
+   "orientation": "portrait",
+   "min_crop_px": [
+    1700,
+    2200
+   ],
+   "note": "enforced by cover_resolution"
+  },
+  "MonthlyClientReport": {
+   "orientation": "landscape",
+   "note": "photo mosaic; needs three to four landscape photos from one theme"
+  },
+  "QuarterlyClientReport": {
+   "orientation": "any",
+   "note": "framed full-bleed; architecture or landscape reads best"
+  },
+  "AnnualClientReport": {
+   "orientation": "any",
+   "note": "diagonal cover"
+  },
+  "ComprehensiveFinancialOverview": {
+   "orientation": "portrait",
+   "note": "full-page photo cover"
+  },
+  "decks": {
+   "orientation": "landscape",
+   "min_crop_px": [
+    1920,
+    1080
+   ],
+   "note": "enforced by cover_resolution"
+  },
+  "one_pagers": {
+   "orientation": "landscape",
+   "note": "photo band"
+  }
+ },
+ "selection": [
+  "1. Resolve the theme: from the piece's image_theme, else the template's theme, else the first themes mapped from the topics (topic_to_theme).",
+  "2. Resolve the people mode from avoid_people.",
+  "3. Filter: status ok, tagged, people level allowed, orientation fits cover_fit, no caution that clashes (holiday photos only in December pieces; dark signal photos only on dark slides).",
+  "3a. Resolution gate: for every cover slot, keep only photos that pass cover_resolution after cropping to the slot (at least 200 ppi in print, 1920x1080 on slides, JPEG quality 80 or higher). HQ photos and photos without w and h never fill a full-page cover.",
+  "4. Rank: theme position in the list, then photos in both themes, then larger long edge.",
+  "5. Do not reuse a cover photo already used for the same household in the last four pieces.",
+  "6. Run the final block scan before delivery."
+ ],
+ "review_method": {
+  "bank": "Every bank photo was viewed on a contact sheet for subject and people level (October 19, 2026).",
+  "hq": "HQ photos are tagged from their layer titles and have not been viewed. A title with a person noun is treated as level f. Review a sample before relying on level n for HQ photos.",
+  "print_masters": "All 92 print masters were viewed on contact sheets for subject and people level (November 15, 2026). Level d marks hands, a wrist or a distant figure. Holiday dinner and Christmas tree photos carry the seasonal-holiday theme and are for December pieces only."
+ },
+ "counts": {
+  "bank_tagged": 581,
+  "hq_tagged": 111,
+  "blocked": 7,
+  "people_n": 464,
+  "people_d": 41,
+  "people_f": 187
+ },
+ "photos": [
+  {
+   "file": "2b62f6988c5b45690946ca97e39fcbad.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "w": 1200,
+   "h": 1500
+  },
+  {
+   "file": "adobestock-100090992.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "business-owner",
+    "advisory-relationship"
+   ],
+   "w": 2400,
+   "h": 1602
+  },
+  {
+   "file": "adobestock-101479610.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "transition-journey"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-105367535.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "markets-cities"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-1075392951.jpg",
+   "group": "Cities and architecture",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "business-owner",
+    "estate-legacy"
+   ],
+   "w": 2400,
+   "h": 1345,
+   "q": 82
+  },
+  {
+   "file": "adobestock-112958734.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-114403292.jpg",
+   "group": "Cities and architecture",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 2400,
+   "h": 1082
+  },
+  {
+   "file": "adobestock-118993701.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "health-care"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-127814705.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "health-care"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-1280571210-1-2.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "w": 2400,
+   "h": 1266
+  },
+  {
+   "file": "adobestock-1337908440.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "transition-journey",
+    "estate-legacy"
+   ],
+   "w": 2400,
+   "h": 1559
+  },
+  {
+   "file": "adobestock-140240215.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments",
+    "portfolio-growth"
+   ],
+   "w": 2400,
+   "h": 1501
+  },
+  {
+   "file": "adobestock-1427536812.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship",
+    "calm-retirement"
+   ],
+   "w": 2400,
+   "h": 1345
+  },
+  {
+   "file": "adobestock-169442560.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-1699890755.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-1719468947-1.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "w": 2400,
+   "h": 983
+  },
+  {
+   "file": "adobestock-173509560.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "abstract-calm"
+   ],
+   "w": 2400,
+   "h": 1518
+  },
+  {
+   "file": "adobestock-1744170194.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "calm-retirement",
+    "family-moments"
+   ],
+   "w": 2400,
+   "h": 1345
+  },
+  {
+   "file": "adobestock-178754018.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "markets-cities"
+   ],
+   "w": 2400,
+   "h": 1601
+  },
+  {
+   "file": "adobestock-179253709.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-187641659.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1602
+  },
+  {
+   "file": "adobestock-199461269.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments",
+    "home-ownership"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-228931204.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "health-care"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-236853126.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments",
+    "calm-retirement"
+   ],
+   "w": 2400,
+   "h": 1597
+  },
+  {
+   "file": "adobestock-238982981.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement"
+   ],
+   "w": 2400,
+   "h": 800,
+   "q": 82
+  },
+  {
+   "file": "adobestock-23c80d7d-1c44-4441-938e-73aa9bf9922c.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "risk-resilience"
+   ],
+   "w": 1248,
+   "h": 832,
+   "q": 82
+  },
+  {
+   "file": "adobestock-243218764.jpg",
+   "group": "Cities and architecture",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "markets-cities"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-249103309.jpg",
+   "group": "Cities and architecture",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities"
+   ],
+   "w": 2400,
+   "h": 1599
+  },
+  {
+   "file": "adobestock-251395669.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "business-owner",
+    "abstract-calm"
+   ],
+   "w": 2400,
+   "h": 1602
+  },
+  {
+   "file": "adobestock-254958011.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "markets-cities",
+    "reflection"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-283017482.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "education-learning",
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-298185924.jpg",
+   "group": "Cities and architecture",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities"
+   ],
+   "w": 2400,
+   "h": 1350
+  },
+  {
+   "file": "adobestock-298876340.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "calm-retirement",
+    "family-moments"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-299193276.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-305810750.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 954
+  },
+  {
+   "file": "adobestock-316506744.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship",
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-324968363.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-327292947.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1494
+  },
+  {
+   "file": "adobestock-32945104.jpg",
+   "group": "Cities and architecture",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities"
+   ],
+   "w": 1594,
+   "h": 2400
+  },
+  {
+   "file": "adobestock-336279473.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments",
+    "estate-legacy"
+   ],
+   "w": 2400,
+   "h": 1601
+  },
+  {
+   "file": "adobestock-338903738.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-339684863.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship",
+    "education-learning"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-345656831.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-348842855.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "estate-legacy",
+    "family-moments"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-350625023.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "calm-retirement",
+    "lifestyle-leisure"
+   ],
+   "w": 2400,
+   "h": 1601
+  },
+  {
+   "file": "adobestock-357310108.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "education-learning"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-364495860.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments",
+    "estate-legacy"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-368816761-3.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "lifestyle-leisure",
+    "calm-retirement"
+   ],
+   "w": 2400,
+   "h": 1350
+  },
+  {
+   "file": "adobestock-368816761.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "lifestyle-leisure",
+    "calm-retirement"
+   ],
+   "w": 2400,
+   "h": 1350
+  },
+  {
+   "file": "adobestock-373532799.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship",
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1587
+  },
+  {
+   "file": "adobestock-377077751.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "calm-retirement",
+    "lifestyle-leisure"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-379986381.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments",
+    "lifestyle-leisure"
+   ],
+   "w": 2400,
+   "h": 936
+  },
+  {
+   "file": "adobestock-391817070.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-424387426.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1607
+  },
+  {
+   "file": "adobestock-449176950.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-469621712.jpg",
+   "group": "Cities and architecture",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-478175910.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-482608533.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-484667707.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments",
+    "home-ownership"
+   ],
+   "w": 2400,
+   "h": 1350
+  },
+  {
+   "file": "adobestock-491587700.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1363
+  },
+  {
+   "file": "adobestock-491800056.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments",
+    "calm-retirement"
+   ],
+   "w": 2400,
+   "h": 1601
+  },
+  {
+   "file": "adobestock-493635171.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "calm-retirement",
+    "lifestyle-leisure"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-499042298.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "abstract-calm"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-499716021.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1681
+  },
+  {
+   "file": "adobestock-517962042.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1602
+  },
+  {
+   "file": "adobestock-524381260.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "business-owner",
+    "advisory-relationship"
+   ],
+   "w": 2400,
+   "h": 1611
+  },
+  {
+   "file": "adobestock-536644334-v1.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship",
+    "education-learning"
+   ],
+   "w": 2400,
+   "h": 1597
+  },
+  {
+   "file": "adobestock-537425829.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "education-learning",
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1379
+  },
+  {
+   "file": "adobestock-539970827.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "w": 1734,
+   "h": 2400
+  },
+  {
+   "file": "adobestock-564900054.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "celebration",
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1470
+  },
+  {
+   "file": "adobestock-581024359.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments",
+    "portfolio-growth"
+   ],
+   "w": 2400,
+   "h": 1276
+  },
+  {
+   "file": "adobestock-585993195.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "portfolio-growth"
+   ],
+   "w": 1920,
+   "h": 2400
+  },
+  {
+   "file": "adobestock-595871954-1.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "w": 2400,
+   "h": 1226
+  },
+  {
+   "file": "adobestock-601367607.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "lifestyle-leisure",
+    "calm-retirement"
+   ],
+   "w": 2400,
+   "h": 1532
+  },
+  {
+   "file": "adobestock-607271541.jpg",
+   "group": "Cities and architecture",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "lifestyle-leisure",
+    "estate-legacy"
+   ],
+   "w": 2400,
+   "h": 1554
+  },
+  {
+   "file": "adobestock-611601616.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "education-learning",
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1613
+  },
+  {
+   "file": "adobestock-624518636.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "adobestock-627883859.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments",
+    "estate-legacy"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-635108861.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "transition-journey",
+    "technology-future"
+   ],
+   "w": 2400,
+   "h": 1355
+  },
+  {
+   "file": "adobestock-657261759.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "adobestock-675010218.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience"
+   ],
+   "w": 2400,
+   "h": 805
+  },
+  {
+   "file": "adobestock-72094444.jpg",
+   "group": "Cities and architecture",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "markets-cities"
+   ],
+   "w": 2400,
+   "h": 1714
+  },
+  {
+   "file": "adobestock-74337363.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "risk-resilience",
+    "tax-clarity"
+   ],
+   "w": 2400,
+   "h": 1412
+  },
+  {
+   "file": "adobestock-759496218.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "reflection"
+   ],
+   "w": 2400,
+   "h": 1622
+  },
+  {
+   "file": "adobestock-789907502.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship",
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1412
+  },
+  {
+   "file": "adobestock-846421068.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "business-owner",
+    "advisory-relationship"
+   ],
+   "w": 2400,
+   "h": 1266
+  },
+  {
+   "file": "adobestock-866439969.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship",
+    "family-moments"
+   ],
+   "w": 2400,
+   "h": 1602
+  },
+  {
+   "file": "adobestock-88006141.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "reflection"
+   ],
+   "w": 2400,
+   "h": 1589
+  },
+  {
+   "file": "adobestock-91501412.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 2400,
+   "h": 1440
+  },
+  {
+   "file": "adobestock-942117029.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "education-learning"
+   ],
+   "w": 2400,
+   "h": 1580
+  },
+  {
+   "file": "adobestock-950613298.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "transition-journey"
+   ],
+   "w": 2400,
+   "h": 1350
+  },
+  {
+   "file": "adobestock-962201778.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "w": 2400,
+   "h": 1601
+  },
+  {
+   "file": "adobestock-967071464.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "w": 2400,
+   "h": 1601
+  },
+  {
+   "file": "alex-vinogradov-gfxxwgwafkm-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "seasonal-holiday"
+   ],
+   "w": 1800,
+   "h": 2400,
+   "caution": "Holiday; December pieces only."
+  },
+  {
+   "file": "anchor-lee-ko1g3nera2o-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "anita-austvika-vy0fzhyqnpw-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "seasonal-holiday"
+   ],
+   "w": 1600,
+   "h": 2400,
+   "caution": "Holiday; December pieces only."
+  },
+  {
+   "file": "annie-spratt-769sjqea-2q-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "seasonal-holiday",
+    "abstract-calm"
+   ],
+   "w": 1606,
+   "h": 2400
+  },
+  {
+   "file": "annie-spratt-qcqo8zwe6ci-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "seasonal-holiday"
+   ],
+   "w": 1726,
+   "h": 2400,
+   "caution": "Holiday; December pieces only."
+  },
+  {
+   "file": "artem-bryzgalov-r4qdm8id5wy-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 2400,
+   "h": 1600,
+   "caution": "Saturated violet laser; dark signal slides only."
+  },
+  {
+   "file": "bailey-zindel-nrqv-hbf10m-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "calm-retirement"
+   ],
+   "w": 2400,
+   "h": 1602
+  },
+  {
+   "file": "bernard-hermant-nm5-ms5ea8i-unsplash-2.jpg",
+   "group": "Cities and architecture",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "lifestyle-leisure",
+    "calm-retirement"
+   ],
+   "w": 1000,
+   "h": 1500,
+   "q": 82
+  },
+  {
+   "file": "bernard-hermant-nm5-ms5ea8i-unsplash-3.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "lifestyle-leisure"
+   ],
+   "w": 987,
+   "h": 1480
+  },
+  {
+   "file": "bernard-hermant-nm5-ms5ea8i-unsplash-4.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "lifestyle-leisure",
+    "calm-retirement"
+   ],
+   "w": 1000,
+   "h": 1500
+  },
+  {
+   "file": "bruno-thethe-nzrmbdhpur0-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 1600,
+   "h": 2400,
+   "caution": "Neon pink and cyan; off palette except on dark signal slides."
+  },
+  {
+   "file": "chad-madden-sutffcahv-a-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "seasonal-holiday"
+   ],
+   "w": 1920,
+   "h": 1281,
+   "caution": "Holiday; December pieces only."
+  },
+  {
+   "file": "christian-joudrey-dud5d3lwc3c-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "lifestyle-leisure"
+   ],
+   "w": 2400,
+   "h": 1674
+  },
+  {
+   "file": "christopher-burns-8kfcr12oeum-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "technology-future",
+    "giving-philanthropy"
+   ],
+   "w": 1920,
+   "h": 1280
+  },
+  {
+   "file": "christopher-burns-dzejyfcazia-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 1746,
+   "h": 2400
+  },
+  {
+   "file": "christopher-burns-kj2sanhg-hg-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "chuttersnap-8nmjin195p0-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future",
+    "abstract-calm"
+   ],
+   "w": 2400,
+   "h": 1602
+  },
+  {
+   "file": "clyde-he-ye0uupzxsag-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 2400,
+   "h": 1350
+  },
+  {
+   "file": "cody-hiscox-hp5acad1h0k-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "portfolio-growth"
+   ],
+   "w": 1800,
+   "h": 2400
+  },
+  {
+   "file": "corey-fields-ishdah3attc-unsplash-1.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "reflection"
+   ],
+   "w": 1800,
+   "h": 2400
+  },
+  {
+   "file": "danyu-wang-sr7-imyvt1q-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "calm-retirement"
+   ],
+   "w": 2400,
+   "h": 1350
+  },
+  {
+   "file": "daria-pimkina-dj5hnhmtkh0-unsplash.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "business-owner",
+    "reflection"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "dave-hoefler-tfiklkxlz-c-unsplash-2.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "estate-legacy"
+   ],
+   "w": 770,
+   "h": 1078
+  },
+  {
+   "file": "dave-hoefler-tfiklkxlz-c-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "estate-legacy"
+   ],
+   "w": 1714,
+   "h": 2400
+  },
+  {
+   "file": "derek-thomson-nqjyq3m-rva-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "diego-ph-szyrezsj-fe-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "giving-philanthropy"
+   ],
+   "w": 1920,
+   "h": 2400
+  },
+  {
+   "file": "eleanor-ray-img-8079.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "eleanor-ray-img-8146.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "em-be-khoc-nhe-hnzoqy2ky0m-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "celebration"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "erik-jan-leusink-uqn9kaptei4-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "calm-retirement"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "erin-mckenna-kfbskhukfiq-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "seasonal-holiday"
+   ],
+   "w": 1920,
+   "h": 1920,
+   "caution": "Holiday; December pieces only."
+  },
+  {
+   "file": "fam-ladder.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "tax-clarity"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "gabriela-cenciarelli-fu01zbguwe0-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "celebration"
+   ],
+   "w": 1737,
+   "h": 2400
+  },
+  {
+   "file": "ian-keefe-nbqhcktg-9y-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "abstract-calm"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "ion-fet-2ofqcrcaiuo-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 1920,
+   "h": 1345
+  },
+  {
+   "file": "jakub-kriz-4r-tha3gsuy-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "calm-retirement"
+   ],
+   "w": 1600,
+   "h": 2400,
+   "q": 82
+  },
+  {
+   "file": "jamie-fenn-pevg-cqrivo-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "celebration"
+   ],
+   "w": 2400,
+   "h": 1350
+  },
+  {
+   "file": "jc-gellidon-uip163xcv6w-unsplash.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "health-care"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "jean-philippe-delberghe-75xpheqbmva-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "jeremy-perkins-ugnjypkphtu-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 2400,
+   "h": 2207
+  },
+  {
+   "file": "joshua-rodriguez-urpg9yqkxq4-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "celebration"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "joshua-sortino-lqkhndzsf-8-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 1920,
+   "h": 1282
+  },
+  {
+   "file": "jussi-hellsten-oibdgngcnuc-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 1920,
+   "h": 2400
+  },
+  {
+   "file": "kari-shea-bc8kllu9vka-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "seasonal-holiday"
+   ],
+   "w": 2400,
+   "h": 1604,
+   "caution": "Holiday; December pieces only."
+  },
+  {
+   "file": "kasper-rasmussen-ecrypq45-g-unsplash.jpg",
+   "group": "Cities and architecture",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "transition-journey"
+   ],
+   "w": 1920,
+   "h": 2400
+  },
+  {
+   "file": "kitty-mogul-i5rs9vlrhgk-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "calm-retirement"
+   ],
+   "w": 1799,
+   "h": 2400,
+   "q": 82
+  },
+  {
+   "file": "kuaileqie-re-m-zbtd-tklc-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "tax-clarity",
+    "estate-legacy"
+   ],
+   "w": 2400,
+   "h": 1594
+  },
+  {
+   "file": "kyan-tijhuis-ojsq0cxj7sm-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "celebration"
+   ],
+   "w": 2400,
+   "h": 2400
+  },
+  {
+   "file": "laura-nyhuis-sntgfk-hh2w-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "seasonal-holiday",
+    "reflection"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "leon-contreras-wu3pkvoimjk-unsplash-1.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "celebration",
+    "giving-philanthropy"
+   ],
+   "w": 1920,
+   "h": 1278
+  },
+  {
+   "file": "lionello-delpiccolo-aqny0za7x0k-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "seasonal-holiday",
+    "calm-retirement"
+   ],
+   "w": 1920,
+   "h": 1280
+  },
+  {
+   "file": "luca-bravo-o453m2liufs-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "lifestyle-leisure"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "luca-bravo-zajdgnxsmeg-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "luke-besley-mdz-epiep3a-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "celebration"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "maarten-van-den-heuvel-pc8ambi9uq-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "tax-clarity",
+    "risk-resilience"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "malcolm-mittendrin-rqduqkzxicw-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "seasonal-holiday",
+    "calm-retirement"
+   ],
+   "w": 1133,
+   "h": 2400
+  },
+  {
+   "file": "mar-bustos-arvfsi-32uk-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "calm-retirement"
+   ],
+   "w": 2400,
+   "h": 1245
+  },
+  {
+   "file": "marcus-urbenz-gygdccyob-s-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey"
+   ],
+   "w": 1920,
+   "h": 1278
+  },
+  {
+   "file": "mariana-rascao-s4goledakw4-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "seasonal-holiday"
+   ],
+   "w": 1800,
+   "h": 2400,
+   "caution": "Holiday; December pieces only."
+  },
+  {
+   "file": "martin-katler-5pwrgvwcesi-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey"
+   ],
+   "w": 1350,
+   "h": 2400
+  },
+  {
+   "file": "meghna-r-naf-gaslr0a-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "estate-legacy"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "melbin-jacob-r28l78gxgum-unsplash.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "w": 1625,
+   "h": 2400
+  },
+  {
+   "file": "mick-haupt-tjefy-vu7po-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "tax-clarity",
+    "transition-journey"
+   ],
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "file": "mickey-o-neil-xl66l-msxu-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement"
+   ],
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "file": "muhammad-shaheer-2bk-gsqglgg-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "reflection"
+   ],
+   "w": 1800,
+   "h": 2400
+  },
+  {
+   "file": "natalia-gusakova-zbxpj2sp8og-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "seasonal-holiday"
+   ],
+   "w": 1920,
+   "h": 1499
+  },
+  {
+   "file": "nick-perez-duvq92-vcz4-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "calm-retirement"
+   ],
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "file": "olga-stalska-qawryedlffy-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "olga-zhuravleva-a3mlea0jtoe-unsplash.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "w": 1800,
+   "h": 2400
+  },
+  {
+   "file": "osman-rana-g7vn8nadjo0-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "technology-future"
+   ],
+   "w": 1920,
+   "h": 1280
+  },
+  {
+   "file": "pawel-czerwinski-2xllyrispco-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "pawel-czerwinski-9-1doepprzq-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "pawel-czerwinski-dsskotbnwim-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "w": 1920,
+   "h": 1280
+  },
+  {
+   "file": "pawel-czerwinski-xhohlcdwyuk-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "pexels-photo-by-josh-hild.jpg",
+   "group": "Cities and architecture",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities"
+   ],
+   "w": 1040,
+   "h": 1300,
+   "q": 82
+  },
+  {
+   "file": "razvan-chisu-ua-agenjmi4-unsplash.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "business-owner",
+    "celebration"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "rene-bohmer-yeuvdkzwsz4-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "ricardo-l-2bcehntw324-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future",
+    "transition-journey"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "roberto-cortese-ejhjszkteeg-unsplash.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "business-owner",
+    "technology-future"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "roland-larsson-k9e4kxs6agq-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 1920,
+   "h": 1371
+  },
+  {
+   "file": "romain-dancre-qdg3k0mk1w8-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "sean-sinclair-nxqtzt7ynsw-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future",
+    "abstract-calm"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "steven-ramon-odbodeqvf2q-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 1800,
+   "h": 2400
+  },
+  {
+   "file": "superkitina-2wahuw8qdro-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "seasonal-holiday"
+   ],
+   "w": 1600,
+   "h": 2400,
+   "q": 82
+  },
+  {
+   "file": "taylor-heery-ysux9o1w1l8-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "tax-clarity",
+    "estate-legacy"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "thisisengineering-txxifuqlbkq-unsplash.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "education-learning",
+    "business-owner"
+   ],
+   "w": 2400,
+   "h": 1601
+  },
+  {
+   "file": "thomas-griggs-8ylzxjzqkjq-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "tax-clarity",
+    "estate-legacy"
+   ],
+   "w": 2400,
+   "h": 1350
+  },
+  {
+   "file": "tim-swaan-eopewngf68w-unsplash.jpg",
+   "group": "Landscapes and nature",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "trevor-hayes-ia8fr0ryjde-unsplash.jpg",
+   "group": "Cities and architecture",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "transition-journey"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "umberto-fewhpo4vc9y-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 1594,
+   "h": 2400
+  },
+  {
+   "file": "vitaly-gariev-ek9vjwunna4-unsplash.jpg",
+   "group": "Advisors and work",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "w": 2400,
+   "h": 1350
+  },
+  {
+   "file": "worachat-sodsri-ncz-zgnbtae-unsplash.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 2400,
+   "h": 1600,
+   "caution": "Saturated red; off palette for calm topics."
+  },
+  {
+   "file": "xavier-mouton-photographie-mrwhskimbjk-unsplash.jpg",
+   "group": "Families and lifestyle",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "w": 2400,
+   "h": 1600
+  },
+  {
+   "file": "yanmin-yang-fmtpbmoxnzq-unsplash-1.jpg",
+   "group": "Still life and details",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "reflection"
+   ],
+   "w": 2400,
+   "h": 2011
+  },
+  {
+   "file": "yiran-yang-lo-pwir9u1k-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "celebration",
+    "technology-future"
+   ],
+   "w": 1600,
+   "h": 2400
+  },
+  {
+   "file": "zak-7wbfshwqdlk-unsplash.jpg",
+   "group": "Thematic and abstract",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future"
+   ],
+   "w": 1600,
+   "h": 2400,
+   "caution": "Neon purple and pink; off palette except on dark signal slides."
+  },
+  {
+   "file": "advisor-consultation-in-office-ph-mqva7e7ylxs6.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "advisor consultation in office",
+   "w": 2000,
+   "h": 1125,
+   "cover_ok": false
+  },
+  {
+   "file": "advisor-meeting-client-at-home-ph-mrv11igs7wb6.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "advisor meeting client at home",
+   "w": 1215,
+   "h": 832,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "advisor-meeting-with-client-ph-mqva7i7l0vul.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "advisor meeting with client",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "advisor-meeting-with-client-ph-mqva7jm82t92.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "advisor meeting with client",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "advisor-meeting-with-client-ph-mu32lp0m2c0b.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "advisor meeting with client",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "advisor-meeting-with-clients-ph-mqva7iww2uf2.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "advisor meeting with clients",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "advisor-meeting-with-clients-ph-mu334u3aassl.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "advisor meeting with clients",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "advisor-meeting-with-young-couple-ph-mqva7fsi1k4u.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "advisor meeting with young couple",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "advisor-reviewing-documents-with-client-ph-mqva7kyeg9cm.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "advisor reviewing documents with client",
+   "w": 2000,
+   "h": 1121,
+   "cover_ok": false
+  },
+  {
+   "file": "advisor-reviewing-documents-with-client-ph-mqva7l30xvav.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "advisor reviewing documents with client",
+   "w": 2000,
+   "h": 1055,
+   "cover_ok": false
+  },
+  {
+   "file": "advisor-reviewing-plan-with-client-ph-mqva7kg8pn2j.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "advisor reviewing plan with client",
+   "w": 2000,
+   "h": 819,
+   "cover_ok": false
+  },
+  {
+   "file": "architects-reviewing-building-models-ph-mqva7ac71y4v.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "architects reviewing building models",
+   "w": 2000,
+   "h": 1343,
+   "cover_ok": false
+  },
+  {
+   "file": "business-colleagues-walking-outdoors-ph-mqva7hdd3iql.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "business colleagues walking outdoors",
+   "w": 2000,
+   "h": 1401,
+   "cover_ok": false
+  },
+  {
+   "file": "business-colleagues-walking-outdoors-ph-mqva7ii32w51.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "business colleagues walking outdoors",
+   "w": 2000,
+   "h": 1338,
+   "cover_ok": false
+  },
+  {
+   "file": "business-handshake-outside-office-ph-mqva7ioxzwnf.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "business handshake outside office",
+   "w": 2000,
+   "h": 1322,
+   "cover_ok": false
+  },
+  {
+   "file": "business-team-meeting-at-window-ph-mqva7km40vf9.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "business team meeting at window",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "business-team-meeting-by-windows-ph-mqva7jgjyh25.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "business team meeting by windows",
+   "w": 2000,
+   "h": 1245,
+   "cover_ok": false
+  },
+  {
+   "file": "businessman-climbing-city-stairs-ph-mu32lsa7pj34.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "businessman climbing city stairs",
+   "w": 2400,
+   "h": 1350,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "businessman-triumphant-among-skyscrapers-ph-mqva7edrl1bq.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "businessman triumphant among skyscrapers",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "calm-sea-under-blue-sky-ph-mrv11jn4ii4s.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "calm-retirement"
+   ],
+   "title": "calm sea under blue sky",
+   "w": 2400,
+   "h": 800,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "children-climbing-a-grand-oak-tree-ph-mqva7cj58ti8.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "title": "children climbing a grand oak tree",
+   "w": 2000,
+   "h": 1334,
+   "cover_ok": false
+  },
+  {
+   "file": "client-handshake-at-advisory-meeting-ph-mqva7hy4pni9.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "client handshake at advisory meeting",
+   "w": 2000,
+   "h": 1334,
+   "cover_ok": false
+  },
+  {
+   "file": "colleagues-reviewing-data-together-ph-mu32lmso0gfi.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "colleagues reviewing data together",
+   "w": 2400,
+   "h": 1601,
+   "cover_ok": false
+  },
+  {
+   "file": "colleagues-talking-on-office-stairs-ph-mqva7ka38dfj.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "colleagues talking on office stairs",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "confident-businessman-by-window-ph-mqva7gfx251v.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "confident businessman by window",
+   "w": 2000,
+   "h": 1022,
+   "cover_ok": false
+  },
+  {
+   "file": "confident-woman-in-black-suit-ph-mqva7el1i60f.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "confident woman in black suit",
+   "w": 1500,
+   "h": 2000,
+   "cover_ok": false
+  },
+  {
+   "file": "couple-golfing-at-sunset-ph-mu32s0hx4tmb.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "lifestyle-leisure"
+   ],
+   "title": "couple golfing at sunset",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "couple-meeting-with-financial-advisor-ph-mqva7f11pr7e.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "couple meeting with financial advisor",
+   "w": 2000,
+   "h": 1334,
+   "cover_ok": false
+  },
+  {
+   "file": "couple-meeting-with-financial-advisor-ph-mu32loj0m9cg.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "couple meeting with financial advisor",
+   "w": 2400,
+   "h": 1582,
+   "cover_ok": false
+  },
+  {
+   "file": "couple-meeting-with-financial-advisor-ph-mu32lt8itdac.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "couple meeting with financial advisor",
+   "w": 2400,
+   "h": 1601,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "couple-playing-in-the-snow-ph-mqva7dec8bix.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "title": "couple playing in the snow",
+   "w": 2000,
+   "h": 1331,
+   "cover_ok": false
+  },
+  {
+   "file": "couple-sharing-a-smartphone-at-home-ph-mu32gpuz95l0.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "title": "couple sharing a smartphone at home",
+   "w": 2400,
+   "h": 1485,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "curved-glass-skyscrapers-upward-view-ph-mu32cqn747d0.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "n",
+   "themes": [
+    "markets-cities"
+   ],
+   "title": "curved glass skyscrapers upward view",
+   "w": 2400,
+   "h": 1200,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "dental-professionals-reviewing-tablet-ph-mv6prbb9e213.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "health-care"
+   ],
+   "title": "dental professionals reviewing tablet",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "dentist-consulting-with-patient-ph-mv6pr9yhs19j.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "health-care"
+   ],
+   "title": "dentist consulting with patient",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "dentist-examining-a-patient-ph-mv88gtqj1knq.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "health-care"
+   ],
+   "title": "dentist examining a patient",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "dentist-explaining-to-patient-ph-mv6prad8mv4q.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "health-care"
+   ],
+   "title": "dentist explaining to patient",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "dentist-talking-with-patient-ph-mv6praviqfl8.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "health-care"
+   ],
+   "title": "dentist talking with patient",
+   "w": 2400,
+   "h": 1601,
+   "cover_ok": false
+  },
+  {
+   "file": "developer-coding-at-workstation-ph-mu32sxw6onpb.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "developer coding at workstation",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "diverse-team-collaborating-in-office-ph-mqva7laehldg.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "diverse team collaborating in office",
+   "w": 2000,
+   "h": 1335,
+   "cover_ok": false
+  },
+  {
+   "file": "diverse-team-in-business-meeting-ph-mqva7fjxbhkl.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "diverse team in business meeting",
+   "w": 2000,
+   "h": 1176,
+   "cover_ok": false
+  },
+  {
+   "file": "diverse-team-meeting-discussion-ph-mqva7jsjxn4s.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "diverse team meeting discussion",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "diverse-team-working-in-modern-office-ph-mqva7jwtevhe.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "diverse team working in modern office",
+   "w": 2000,
+   "h": 794,
+   "cover_ok": false
+  },
+  {
+   "file": "doctors-reviewing-notes-in-lobby-ph-mqva7du2834w.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "health-care"
+   ],
+   "title": "doctors reviewing notes in lobby",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "emerald-pool-among-river-rocks-ph-mu32s1h3g78o.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "calm-retirement"
+   ],
+   "title": "emerald pool among river rocks",
+   "w": 2400,
+   "h": 1800,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "executive-presenting-profit-charts-ph-mqva7gq5qawt.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "executive presenting profit charts",
+   "w": 2000,
+   "h": 1149,
+   "cover_ok": false
+  },
+  {
+   "file": "family-admiring-their-new-home-ph-mu32sybh3ikw.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments",
+    "home-ownership"
+   ],
+   "title": "family admiring their new home",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "family-enjoying-snowfall-outdoors-ph-mqva7b31n9qv.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "title": "family enjoying snowfall outdoors",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "family-hiking-in-autumn-forest-ph-mqva7e1gwwhu.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "title": "family hiking in autumn forest",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "family-playing-in-living-room-fort-ph-mu32gmhbaves.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "title": "family playing in living room fort",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "family-playing-outdoors-in-garden-ph-mqva7a4aobk6.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "title": "family playing outdoors in garden",
+   "w": 1333,
+   "h": 2000,
+   "cover_ok": false
+  },
+  {
+   "file": "family-sitting-on-front-porch-ph-mu32gm77q0dp.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments",
+    "home-ownership"
+   ],
+   "title": "family sitting on front porch",
+   "w": 2400,
+   "h": 1600,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "family-walking-at-sunset-ph-mu32gln6kv48.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "title": "family walking at sunset",
+   "w": 2400,
+   "h": 1501,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "family-walking-beneath-autumn-tree-ph-mqva7c1uvkoh.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "title": "family walking beneath autumn tree",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "father-and-daughter-embracing-ph-mqva7at3t8ii.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "title": "father and daughter embracing",
+   "w": 2000,
+   "h": 1334,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "father-and-son-reviewing-finances-ph-mu32lr87dg09.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "title": "father and son reviewing finances",
+   "w": 2400,
+   "h": 1602,
+   "cover_ok": false
+  },
+  {
+   "file": "financial-advisor-meeting-with-clients-ph-mu334sqjpurp.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "financial advisor meeting with clients",
+   "w": 2400,
+   "h": 1602,
+   "cover_ok": false
+  },
+  {
+   "file": "golden-sunset-over-mountain-range-ph-mrv11hv4oqvv.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "calm-retirement"
+   ],
+   "title": "golden sunset over mountain range",
+   "w": 1248,
+   "h": 832,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "golfer-placing-ball-on-tee-ph-mu32s06hyup2.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "lifestyle-leisure"
+   ],
+   "title": "golfer placing ball on tee",
+   "w": 2400,
+   "h": 1602,
+   "cover_ok": false
+  },
+  {
+   "file": "graduates-smiling-in-caps-and-gowns-ph-mv6seyocnp69.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "education-learning"
+   ],
+   "title": "graduates smiling in caps and gowns",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "graduates-tossing-caps-in-air-ph-mv6sex2gzcag.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "education-learning"
+   ],
+   "title": "graduates tossing caps in air",
+   "w": 2400,
+   "h": 1617,
+   "cover_ok": false
+  },
+  {
+   "file": "group-counseling-session-in-sunlit-room-ph-mqva7bkqxd24.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "education-learning"
+   ],
+   "title": "group counseling session in sunlit room",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "hands-holding-fountain-pen-and-journal-ph-mu32snncwcoj.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "d",
+   "themes": [
+    "tax-clarity",
+    "estate-legacy"
+   ],
+   "title": "hands holding fountain pen and journal",
+   "w": 2400,
+   "h": 1600,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "illuminated-tunnel-light-lines-ph-mu32so5bz09g.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "n",
+   "themes": [
+    "technology-future",
+    "transition-journey"
+   ],
+   "title": "illuminated tunnel light lines",
+   "w": 2400,
+   "h": 1600,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "man-in-dark-blazer-at-table-ph-mqva7lgu74zf.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "man in dark blazer at table",
+   "w": 1599,
+   "h": 2000,
+   "cover_ok": false
+  },
+  {
+   "file": "man-reading-newspaper-in-cafe-ph-mqva7d8rrpln.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "markets-cities",
+    "reflection"
+   ],
+   "title": "man reading newspaper in cafe",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "man-smiling-at-phone-at-home-ph-mu32lsr3h7eo.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "man smiling at phone at home",
+   "w": 2400,
+   "h": 1601,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "man-using-laptop-and-phone-ph-mqva793tudxv.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "man using laptop and phone",
+   "w": 2000,
+   "h": 1334,
+   "cover_ok": false
+  },
+  {
+   "file": "man-working-on-laptop-at-home-ph-mqva7gypx2yr.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "man working on laptop at home",
+   "w": 2000,
+   "h": 1335,
+   "cover_ok": false
+  },
+  {
+   "file": "man-working-on-laptop-in-cafe-ph-mqva78uwygq4.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "man working on laptop in cafe",
+   "w": 1134,
+   "h": 2000,
+   "cover_ok": false
+  },
+  {
+   "file": "mature-couple-traveling-on-private-jet-ph-mqva7aji53fx.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "calm-retirement",
+    "lifestyle-leisure"
+   ],
+   "title": "mature couple traveling on private jet",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "medical-team-reviewing-charts-ph-mqva7dlh3218.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "health-care"
+   ],
+   "title": "medical team reviewing charts",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "misty-pine-forest-at-sunrise-ph-mrv163o0iet7.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "calm-retirement"
+   ],
+   "title": "misty pine forest at sunrise",
+   "w": 2400,
+   "h": 1600,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "multigenerational-family-autumn-walk-ph-mqva7bc13mft.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "title": "multigenerational family autumn walk",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "multigenerational-family-dinner-outdoors-ph-mqva79unlupq.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "title": "multigenerational family dinner outdoors",
+   "w": 2000,
+   "h": 1333,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "nashville-skyline-at-sunset-ph-msqd3hpbje2s.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "n",
+   "themes": [
+    "markets-cities"
+   ],
+   "title": "nashville skyline at sunset",
+   "w": 2400,
+   "h": 1602,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "philadelphia-skyline-from-the-bridge-ph-mrxi2wm9u8hq.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "n",
+   "themes": [
+    "markets-cities"
+   ],
+   "title": "philadelphia skyline from the bridge",
+   "w": 1280,
+   "h": 738,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "restaurant-owners-reviewing-laptop-ph-mu32lnocz1uc.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "restaurant owners reviewing laptop",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "rusty-chain-on-pebble-beach-ph-mu32sn662byc.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "tax-clarity"
+   ],
+   "title": "rusty chain on pebble beach",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "senior-couple-meeting-with-advisor-ph-mu32u1lxj32x.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship",
+    "calm-retirement"
+   ],
+   "title": "senior couple meeting with advisor",
+   "w": 2400,
+   "h": 1266,
+   "cover_ok": false
+  },
+  {
+   "file": "senior-couple-walking-in-autumn-park-ph-mqva7cz3h2hw.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "calm-retirement",
+    "lifestyle-leisure"
+   ],
+   "title": "senior couple walking in autumn park",
+   "w": 2000,
+   "h": 1333,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "smiling-businesswoman-with-tablet-ph-mu32lprr55yv.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "smiling businesswoman with tablet",
+   "w": 2400,
+   "h": 1601,
+   "cover_ok": false
+  },
+  {
+   "file": "smiling-man-with-phone-downtown-ph-mu32lo5yz9tk.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "smiling man with phone downtown",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "smiling-woman-working-on-laptop-ph-mqva7caoyw8w.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "smiling woman working on laptop",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "smiling-woman-working-on-laptop-ph-mu32gokwuzh2.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "smiling woman working on laptop",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "speaker-presenting-to-seminar-audience-ph-mu32gmv2zzv2.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "education-learning"
+   ],
+   "title": "speaker presenting to seminar audience",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "students-climbing-campus-steps-ph-mv6shyv2vcwg.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "education-learning"
+   ],
+   "title": "students climbing campus steps",
+   "w": 1000,
+   "h": 667,
+   "cover_ok": false
+  },
+  {
+   "file": "students-sharing-a-tablet-outdoors-ph-mu32lruzxumm.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "education-learning"
+   ],
+   "title": "students sharing a tablet outdoors",
+   "w": 2400,
+   "h": 1580,
+   "cover_ok": false
+  },
+  {
+   "file": "students-studying-together-outdoors-ph-mv6sey7flab9.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "education-learning"
+   ],
+   "title": "students studying together outdoors",
+   "w": 2400,
+   "h": 1620,
+   "cover_ok": false
+  },
+  {
+   "file": "surgeon-focused-in-operating-room-ph-mqva79mjymhc.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "health-care"
+   ],
+   "title": "surgeon focused in operating room",
+   "w": 1335,
+   "h": 2000,
+   "cover_ok": false
+  },
+  {
+   "file": "team-brainstorming-at-glass-wall-ph-mqva7g3x4yrh.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "team brainstorming at glass wall",
+   "w": 2000,
+   "h": 1344,
+   "cover_ok": false
+  },
+  {
+   "file": "team-collaborating-with-tablet-ph-mqva7k34sgck.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "team collaborating with tablet",
+   "w": 2000,
+   "h": 995,
+   "cover_ok": false
+  },
+  {
+   "file": "team-engaged-in-boardroom-discussion-ph-mqva7hok05g2.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "team engaged in boardroom discussion",
+   "w": 2000,
+   "h": 1136,
+   "cover_ok": false
+  },
+  {
+   "file": "team-meeting-around-conference-table-ph-mu32t9ly7kzp.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "team meeting around conference table",
+   "w": 2400,
+   "h": 1350,
+   "cover_ok": false
+  },
+  {
+   "file": "team-reviewing-data-on-laptop-ph-mqva7fc6t6pr.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "team reviewing data on laptop",
+   "w": 2000,
+   "h": 1054,
+   "cover_ok": false
+  },
+  {
+   "file": "team-reviewing-data-on-laptop-ph-mu32lquje83w.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "team reviewing data on laptop",
+   "w": 2400,
+   "h": 1266,
+   "cover_ok": false
+  },
+  {
+   "file": "three-golfers-chatting-on-course-ph-mu32rzgz2npe.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "lifestyle-leisure"
+   ],
+   "title": "three golfers chatting on course",
+   "w": 2400,
+   "h": 1602,
+   "cover_ok": false
+  },
+  {
+   "file": "three-golfers-enjoying-a-round-ph-mu32rzvue01l.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "lifestyle-leisure"
+   ],
+   "title": "three golfers enjoying a round",
+   "w": 2400,
+   "h": 1602,
+   "cover_ok": false
+  },
+  {
+   "file": "towering-redwoods-reaching-skyward-ph-muq2vueexh18.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "calm-retirement"
+   ],
+   "title": "towering redwoods reaching skyward",
+   "w": 576,
+   "h": 384,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "two-women-reviewing-documents-ph-mqva7krfw62k.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "advisory-relationship"
+   ],
+   "title": "two women reviewing documents",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "woman-checking-phone-in-atrium-ph-mu32lpdi1oc7.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "woman checking phone in atrium",
+   "w": 2400,
+   "h": 1449,
+   "cover_ok": false
+  },
+  {
+   "file": "woman-checking-phone-with-coffee-ph-mu32cr75rygw.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "woman checking phone with coffee",
+   "w": 1248,
+   "h": 832,
+   "q": 72,
+   "cover_ok": false
+  },
+  {
+   "file": "woman-checking-time-on-phone-ph-mu32ln7jwfl8.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "woman checking time on phone",
+   "w": 2400,
+   "h": 1600,
+   "cover_ok": false
+  },
+  {
+   "file": "woman-engaged-in-client-meeting-ph-mqva7jbgahf8.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "woman engaged in client meeting",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "woman-presenting-at-whiteboard-ph-mqva78eb70zh.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "woman presenting at whiteboard",
+   "w": 2000,
+   "h": 1334,
+   "cover_ok": false
+  },
+  {
+   "file": "woman-reading-on-tablet-ph-mu32thyyw89k.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "reflection",
+    "calm-retirement"
+   ],
+   "title": "woman reading on tablet",
+   "w": 2400,
+   "h": 1266,
+   "cover_ok": false
+  },
+  {
+   "file": "woman-reflecting-by-cafe-window-ph-mu32lq2umj47.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "reflection",
+    "calm-retirement"
+   ],
+   "title": "woman reflecting by cafe window",
+   "w": 2400,
+   "h": 1622,
+   "cover_ok": false
+  },
+  {
+   "file": "woman-relaxing-in-infinity-pool-ph-mqva7bq88ytj.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "reflection",
+    "calm-retirement"
+   ],
+   "title": "woman relaxing in infinity pool",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "woman-smiling-at-coworking-desk-ph-mqva7ermmw2k.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "woman smiling at coworking desk",
+   "w": 1333,
+   "h": 2000,
+   "cover_ok": false
+  },
+  {
+   "file": "young-girl-beside-tripod-lamp-ph-mqva79bfd1k9.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "title": "young girl beside tripod lamp",
+   "w": 1353,
+   "h": 2000,
+   "cover_ok": false
+  },
+  {
+   "file": "young-professional-working-on-laptop-ph-mqva7cq9zzwf.jpg",
+   "group": "HQ Photo Library",
+   "src": "hq",
+   "p": "f",
+   "themes": [
+    "business-owner"
+   ],
+   "title": "young professional working on laptop",
+   "w": 2000,
+   "h": 1333,
+   "cover_ok": false
+  },
+  {
+   "file": "absolutvision-uCMKx2H1Y38-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "tax-clarity",
+    "markets-cities"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "adrian-cuj-o_9YmCY0bag-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "markets-cities"
+   ],
+   "w": 2880,
+   "h": 3600
+  },
+  {
+   "file": "alex-wong-l5Tzv1alcps-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "business-owner"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "amein-shareef77-wyYBeVi19KI-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "lifestyle-leisure",
+    "markets-cities"
+   ],
+   "w": 2400,
+   "h": 3600
+  },
+  {
+   "file": "anders-jilden-Sc5RKXLBjGg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "abstract-calm"
+   ],
+   "w": 2400,
+   "h": 1600,
+   "q": 89
+  },
+  {
+   "file": "anthony-aird-MEE_C_8fLvU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "markets-cities"
+   ],
+   "w": 2279,
+   "h": 3418
+  },
+  {
+   "file": "christian-holzinger-CUY_YHhCFl4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "cphotos-65kwzlfW6QI-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "transition-journey"
+   ],
+   "w": 3600,
+   "h": 2698
+  },
+  {
+   "file": "dan-freeman-WHPsxhB4mWQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "dawid-tkocz-MQfDZmBkLe8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "reflection",
+    "lifestyle-leisure"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "emma-raphael-ttS--i2y9Bo-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "estate-legacy"
+   ],
+   "w": 2400,
+   "h": 3600
+  },
+  {
+   "file": "getty-images-5AQCqqnZoDA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "tax-clarity",
+    "business-owner"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "getty-images-rZJNk2bRtj8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "advisory-relationship",
+    "tax-clarity"
+   ],
+   "w": 3600,
+   "h": 2343
+  },
+  {
+   "file": "jackson-kondili--9MRf8RmUn4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "lifestyle-leisure"
+   ],
+   "w": 2400,
+   "h": 3600
+  },
+  {
+   "file": "jakub-zerdzicki-48lue4r7-3o-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "tax-clarity",
+    "business-owner"
+   ],
+   "w": 2001,
+   "h": 3000
+  },
+  {
+   "file": "jakub-zerdzicki-P_f_UvZhj8Q-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "tax-clarity"
+   ],
+   "w": 3000,
+   "h": 2001
+  },
+  {
+   "file": "jakub-zerdzicki-WTgGFO_gGW8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "advisory-relationship",
+    "tax-clarity"
+   ],
+   "w": 2173,
+   "h": 3000
+  },
+  {
+   "file": "jametlene-reskp-MsX1hNFE84c-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "tax-clarity"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "joachim-schnurle-FTXd6rEON5w-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "risk-resilience"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "joakim-nadell-K67sBVqLLuw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "estate-legacy"
+   ],
+   "w": 2880,
+   "h": 3600
+  },
+  {
+   "file": "john-vid-SvM0d261l38-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "kelly-sikkema-8XrYtOYQDRU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "tax-clarity"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "lo-lo-CeVj8lPBJSc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities"
+   ],
+   "w": 3600,
+   "h": 2391
+  },
+  {
+   "file": "lonely-blue-o0yLoh4xepw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "tax-clarity"
+   ],
+   "w": 2400,
+   "h": 3600
+  },
+  {
+   "file": "natalia-blauth-d3Yd741wD8w-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "home-ownership",
+    "estate-legacy",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2401
+  },
+  {
+   "file": "norbert-braun-wX1YwLy5yCM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "lifestyle-leisure",
+    "celebration"
+   ],
+   "w": 3600,
+   "h": 3600
+  },
+  {
+   "file": "paris-bilal-km181h3vjA4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "business-owner"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "pauli-nie-DUwZP3JzVC4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "home-ownership"
+   ],
+   "w": 3600,
+   "h": 2023
+  },
+  {
+   "file": "polina-kuzovkova-sar-Y4BxZDA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "reflection"
+   ],
+   "w": 2400,
+   "h": 3600
+  },
+  {
+   "file": "reza-madani-g9qNGmfM_XY-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "tax-clarity",
+    "markets-cities"
+   ],
+   "w": 2400,
+   "h": 3600
+  },
+  {
+   "file": "ryunosuke-kikuno-ILFfFsqmt2A-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "abstract-calm"
+   ],
+   "w": 2395,
+   "h": 3600
+  },
+  {
+   "file": "sandro-katalina-sRaRlaFQolw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2402
+  },
+  {
+   "file": "towfiqu-barbhuiya-nApaSgkzaxg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "business-owner",
+    "advisory-relationship"
+   ],
+   "w": 3600,
+   "h": 2402
+  },
+  {
+   "file": "wesley-tingey-HDX63jhsD3o-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "lifestyle-leisure"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "abhinav-xOCVMz0eT2w-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "transition-journey"
+   ],
+   "w": 2309,
+   "h": 3600
+  },
+  {
+   "file": "ahmed-1HrPynie07g-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "reflection"
+   ],
+   "w": 2400,
+   "h": 3600
+  },
+  {
+   "file": "ahmed-PF8NszbnDZM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "ahmed-Rz9pQ3ZEuTw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "risk-resilience"
+   ],
+   "w": 2700,
+   "h": 3600,
+   "q": 95
+  },
+  {
+   "file": "amisha-deotale-LoZQ4bYiRbA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "reflection"
+   ],
+   "w": 2612,
+   "h": 3600
+  },
+  {
+   "file": "anthony-demarino-HZ8tmK1pjLU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "reflection"
+   ],
+   "w": 2408,
+   "h": 3600
+  },
+  {
+   "file": "arthur-poulin-NhU0nUR7920-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "portfolio-growth",
+    "transition-journey"
+   ],
+   "w": 3600,
+   "h": 2393
+  },
+  {
+   "file": "ayesha-firdaus-u4wV0lHVmPw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "estate-legacy"
+   ],
+   "w": 2700,
+   "h": 3600
+  },
+  {
+   "file": "bournes-senruob-NmtGp8BlEvU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "lifestyle-leisure",
+    "transition-journey"
+   ],
+   "w": 3600,
+   "h": 3056
+  },
+  {
+   "file": "cedric-letsch-ie2xdSo3POc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 2000,
+   "h": 3000
+  },
+  {
+   "file": "colin-hobson-WuW2vEf0Tz8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "cosmin-serban-q8gL-0MrMjk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "portfolio-growth"
+   ],
+   "w": 2571,
+   "h": 3600
+  },
+  {
+   "file": "curated-lifestyle-43wnlGzJtCE-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments",
+    "celebration",
+    "seasonal-holiday"
+   ],
+   "w": 3600,
+   "h": 2580
+  },
+  {
+   "file": "daniel-akselrod-qQOtbWVlQV8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "calm-retirement",
+    "lifestyle-leisure"
+   ],
+   "w": 2400,
+   "h": 3600
+  },
+  {
+   "file": "daniel-mcguire-aBW4oWD-VIw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "transition-journey",
+    "family-moments"
+   ],
+   "w": 3600,
+   "h": 2410
+  },
+  {
+   "file": "daniel-melko-NfvTQ2mrp7w-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2481
+  },
+  {
+   "file": "danielle-rangel-_Zqaw0sO-7Y-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 2700,
+   "h": 3600
+  },
+  {
+   "file": "dhiraj-chouhan-9Nix15w9qgg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "diana-parkhouse-JuzLjNh-S6k-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "calm-retirement",
+    "lifestyle-leisure"
+   ],
+   "w": 2400,
+   "h": 3600
+  },
+  {
+   "file": "fargone-__BL1pQ-_18-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "transition-journey"
+   ],
+   "w": 2700,
+   "h": 3600
+  },
+  {
+   "file": "george-dagerotip-bsNmZIglIJ8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "reflection"
+   ],
+   "w": 2400,
+   "h": 3600
+  },
+  {
+   "file": "getty-images-1hQo5nnE5N8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "home-ownership",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2701
+  },
+  {
+   "file": "getty-images-7DGJWvSrlWQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "celebration",
+    "family-moments"
+   ],
+   "w": 3600,
+   "h": 2698
+  },
+  {
+   "file": "getty-images-8-U39tPhgaI-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "technology-future"
+   ],
+   "w": 2880,
+   "h": 3600
+  },
+  {
+   "file": "getty-images-EF1nYFzLdes-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "calm-retirement",
+    "home-ownership"
+   ],
+   "w": 3600,
+   "h": 2455
+  },
+  {
+   "file": "getty-images-k7URUOauWUg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "getty-images-w94dw3ag8zY-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments",
+    "celebration"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "getty-images-wIXRDRA6QQU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "home-ownership",
+    "markets-cities"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "hana-el-zohiry-HV2My97JHA0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "w": 2402,
+   "h": 3600
+  },
+  {
+   "file": "helena-lopes-PGnqT0rXWLs-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments",
+    "celebration",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "hotel-lal-garh-fort-and-palace-9hz-7Qpg5wc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "lifestyle-leisure",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "ivan-aleksic-16YxCJSoAek-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "transition-journey"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "jordi-vich-navarro-1htNL9tAK80-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "markets-cities"
+   ],
+   "w": 2631,
+   "h": 3600
+  },
+  {
+   "file": "josh-hild-EArRY0x8Bs4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 2404,
+   "h": 3600
+  },
+  {
+   "file": "joshua-earle-4wZErY31gCs-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "joshua-earle-dL2du5DXHeA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "markets-cities"
+   ],
+   "w": 2400,
+   "h": 3600
+  },
+  {
+   "file": "julius-yls-SPQqQy5OUSo-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "lifestyle-leisure",
+    "reflection"
+   ],
+   "w": 3264,
+   "h": 2448
+  },
+  {
+   "file": "justin-wolff-ZM5fiGBYhSw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "calm-retirement"
+   ],
+   "w": 2403,
+   "h": 3600
+  },
+  {
+   "file": "k-mitch-hodge-Q1ZVBTobkJc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "risk-resilience"
+   ],
+   "w": 2486,
+   "h": 3332
+  },
+  {
+   "file": "kelsey-chance-ZrhtQyGFG6s-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "lifestyle-leisure",
+    "celebration"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "krakenimages-7BpuzmcxlHU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "celebration",
+    "family-moments"
+   ],
+   "w": 2401,
+   "h": 3600
+  },
+  {
+   "file": "kushagra-dhall-FzzmqvdxQik-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "reflection"
+   ],
+   "w": 2400,
+   "h": 3600
+  },
+  {
+   "file": "lisa-yount-EyscYBjeeFw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "maarten-van-den-heuvel-gZXx8lKAb7Y-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "markets-cities"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "masrur-rahman-sL_BuabzSHU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2699
+  },
+  {
+   "file": "mos-sukjaroenkraisri-vO2XxMeYmnY-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "lifestyle-leisure",
+    "markets-cities"
+   ],
+   "w": 2880,
+   "h": 3600
+  },
+  {
+   "file": "nataliia-hordiiuk-a5kmztZ_-RQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "family-moments"
+   ],
+   "w": 2400,
+   "h": 3600
+  },
+  {
+   "file": "paul-melki-nGMmaVDWo2I-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "philippe-collard-roqJ4FFEq2s-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "risk-resilience"
+   ],
+   "w": 2854,
+   "h": 3600
+  },
+  {
+   "file": "roberto-nickson-wdCkqK1oRIc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "lifestyle-leisure",
+    "markets-cities"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "rohit-jadhav-4eI5actxmDs-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2669
+  },
+  {
+   "file": "spencer-demera-QiGAAT7L3sk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "risk-resilience"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "sumit-kr-sau-UkEKWdtAyEY-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "reflection"
+   ],
+   "w": 2700,
+   "h": 3600
+  },
+  {
+   "file": "venti-views-ld9BAWs3-pM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "technology-future"
+   ],
+   "w": 2537,
+   "h": 3600
+  },
+  {
+   "file": "vitaly-gariev-2Vb2KNMHVQ0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "seasonal-holiday",
+    "family-moments"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "yago-costa-p1buv79RGFM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "home-ownership",
+    "estate-legacy"
+   ],
+   "w": 3000,
+   "h": 3000
+  },
+  {
+   "file": "zetong-li-78FUXTiiJS0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "portfolio-growth"
+   ],
+   "w": 2700,
+   "h": 3600
+  },
+  {
+   "file": "zoshua-colah-lSGxQbWeIGo-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "f",
+   "themes": [
+    "celebration",
+    "lifestyle-leisure",
+    "portfolio-growth"
+   ],
+   "w": 3526,
+   "h": 2593
+  },
+  {
+   "file": "adrien-olichon-9pfrMOLXnmQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "markets-cities"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "aiva-apsite-MZXMLbv82BI-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "abstract-calm",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "alejo-reinoso-G5-jGXNxofQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2191
+  },
+  {
+   "file": "alina-shlianina-t8f-ccakepw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "anas-ahmed-4I8RD08dz-0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "anatolii-nesterov-IQW93m8wuIg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "anatolii-nesterov-X4K1DvQlgPQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "andrew-r-oIxnRSVLxgw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "anirban-banerjee-cMmxpMYsO34-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "annie-spratt-fzbQz0RoNLs-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2444
+  },
+  {
+   "file": "arina-bondar-h9p6v8S1EVY-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "arnaud-padalle-2-TxSg725GM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "home-ownership",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "artemis-faul-nwyr5kDYA0A-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "ashim-d-silva-gtxzHlUhxjE-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "estate-legacy"
+   ],
+   "w": 3072,
+   "h": 2048
+  },
+  {
+   "file": "atelierbyvineeth-XvNROlYdtik-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "tax-clarity"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "avi-werde-PkhVkrmFVWM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "bernard-hermant-H6lV0I-SZjg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "bernard-hermant-rwzh5wL25UY-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "bernd-dittrich--VMKzWfeGII-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities"
+   ],
+   "w": 3600,
+   "h": 2226
+  },
+  {
+   "file": "bjorn-maser-SSXHF6LNkvc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "bruno-mira-D-3ue8npTYs-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "burak-arslan-0iZfsr-bmzE-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "cecelia-chang-7Cfx-BVMJ78-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "transition-journey"
+   ],
+   "w": 3600,
+   "h": 2402
+  },
+  {
+   "file": "chan-mo-bXGF9s8SVM4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "clark-gu-blVs5s4WZsM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "tax-clarity"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "daniel-sessler-gtBVNF6pCU8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2402
+  },
+  {
+   "file": "daniel-von-appen-GnxEPL-wZFg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "daniele-levis-pelusi-XbTcX31GMfc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "danielle-claude-belanger-PKs0mL9mbmI-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "david-dvoracek-MFdpFr8abAs-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "declan-sun-2-wP5hQ78VA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "transition-journey"
+   ],
+   "w": 3600,
+   "h": 2371
+  },
+  {
+   "file": "declan-sun-Fsa-Uu27Nf8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "declan-sun-I8DvaHsPL3U-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "tax-clarity",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "declan-sun-Zw9n1pY5GUk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "tax-clarity"
+   ],
+   "w": 3600,
+   "h": 2935
+  },
+  {
+   "file": "declan-sun-cWYX2MTaIe0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "tax-clarity",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "declan-sun-mvs4hqAuOLk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "drew-patrick-miller-15oMQ1S9de0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2393
+  },
+  {
+   "file": "eirik-skarstein-0Ko9xlfXM4E-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2402
+  },
+  {
+   "file": "emma-corti-2b6fwAUyZXg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "emma-sartwell-MTJkIKMmzcg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "tax-clarity"
+   ],
+   "w": 3600,
+   "h": 3191
+  },
+  {
+   "file": "eva-schaap-O7X3tDHA4TY-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "reflection"
+   ],
+   "w": 3217,
+   "h": 2859
+  },
+  {
+   "file": "fabien-maurin-lxo8tLo7WEc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "transition-journey"
+   ],
+   "w": 3600,
+   "h": 2907
+  },
+  {
+   "file": "fabio-sasso-pr1oYhnh5Hc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "fabrizio-coco-YDNpi167rT4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "fausto-garcia-menendez-ChqVNNr8dF4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "transition-journey",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2402
+  },
+  {
+   "file": "filipe-nobre-HOhhWvQ6OIo-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "home-ownership"
+   ],
+   "w": 3600,
+   "h": 2707
+  },
+  {
+   "file": "florian-schmid-B8l25CZL_vA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "fr-daniel-ciucci-e56G4RKj-Tk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3008,
+   "h": 2000
+  },
+  {
+   "file": "franck-v-JUhhHH25CWA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "markets-cities"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "freezer-DWPG4B__PKk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "friso-baaij-4V4B8VdHRNw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "fumiaki-hayashi-KEJ0zuGKnxQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "george-dagerotip-jqyyC9rSEAA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "abstract-calm",
+    "tax-clarity"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "georgii-eletskikh-f3FDDbA2YkA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "risk-resilience"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "georgy-nikanovich-lDSI3mHmI3A-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "tax-clarity"
+   ],
+   "w": 3024,
+   "h": 2005
+  },
+  {
+   "file": "giorgio-trovato-EzoWfKqTaxk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "giorgio-trovato-lOm8agEI4z0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "tax-clarity",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "gustavo-leighton-vghMDz4IRYs-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "hailey-wright-PDYaIvhgW74-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2403
+  },
+  {
+   "file": "hardeep-singh-OWLstShVanQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "helio-dilolwa-WiThp0crUXw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "hoang-dang-khoa-krimNfeMqS8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "hongjin-wang-Mh5l18Ndc-o-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "tax-clarity"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "hugo-l-casanova-UTLQ3icUT7g-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3367,
+   "h": 2525
+  },
+  {
+   "file": "ian-shoemaker-BykvqKy9ZZs-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "iridial-bupqWwiE_DA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2407
+  },
+  {
+   "file": "james-lansbury-6pUdMJVGSOE-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "calm-retirement"
+   ],
+   "w": 3294,
+   "h": 2070
+  },
+  {
+   "file": "joel-filipe-4NZlogMPIp0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "tax-clarity",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "johnny-ho-RU11qinc5_E-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "justina-usaite-bWd33LAgaV0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "kevin-bessat-vAMTCUe3MZ8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2162
+  },
+  {
+   "file": "kevin-kim-uWM9xzEHGkM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2403
+  },
+  {
+   "file": "kimi-lee-nfDtvA4471I-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "technology-future"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "kimi-lee-qNqvhF48qSI-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "kimon-maritz-mQiZnKwGXW0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "lance-anderson-9nuwcr70fWM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "lance-anderson-Sv1VPJqxkZM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "laura-adai-8f-tBLGE_So-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "home-ownership"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "laura-guldner-RxjIkIgUCX0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "tax-clarity"
+   ],
+   "w": 3600,
+   "h": 2703
+  },
+  {
+   "file": "leanne-zeck-SltBG1pO-UM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "luan-fonseca-qsotly_yngE-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "lukas-s-ejGv_enkOBY-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2401
+  },
+  {
+   "file": "mahdi-naserinejad-JSfGnItLmt8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2606
+  },
+  {
+   "file": "mak-CWWD8cgpb9E-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "mak-EReth3zsju8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "home-ownership"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "mariia-chukhrii-HG8RtoX_joc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "mathias-reding-4JqFlQ4qFYE-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "matthew-henry-XOci18awXDk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "meg-macdonald-Nld1Uqt2_Mk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "michael-seh-S66mTqg0nM8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "michiel-annaert-08LE-7VdRgk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2337
+  },
+  {
+   "file": "miquel-parera-HUXpCmfX9ag-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "montylov-nPp4izrjKU0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "nad-assa-OspqWoAkJwU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "home-ownership",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "nahmapdj-_CpzBi6bbNE-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "neon-wang-4wBreVSDNGc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "technology-future"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "nir-himi-9hZDW29rmkQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2026
+  },
+  {
+   "file": "noa-van-ieperen-md_3VhuhdB0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "risk-resilience"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "noita-digital-Q1jcKZbEsIE-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "pascal-debrunner-OTVCOmprQpU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "pascal-meier-W6ne43y66yk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "pawel-czerwinski-3-SAcdSfkm0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "pawel-czerwinski-FfN-2w_vwhc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "pawel-czerwinski-HjL6Tlu5Z_o-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "tax-clarity"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "pawel-czerwinski-b608LVANiZs-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "pawel-czerwinski-mA4G2tksqVI-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "peinge-nakale-wQNJD2YgALM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "pesce-huang-152BL9rW1UQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "pesce-huang-5tWefilTPWQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "peter-justinger-x2aHsaLJZkc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 3174,
+   "h": 2430
+  },
+  {
+   "file": "pierre-chatel-innocenti-YDarsL40neU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "markets-cities"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "poojan-desai-pkRho-QFUbs-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "home-ownership",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "rachael-ren-rZQY5FZ-cvk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2026
+  },
+  {
+   "file": "ricardo-gomez-angel-qEHGOtWAwK0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2077
+  },
+  {
+   "file": "rita-chou-j_eRFWMgRMs-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "rostislav-uzunov-SgFha9MH9qs-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "abstract-calm",
+    "tax-clarity"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "ruben-garcia-R-wQExeiGrc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2410
+  },
+  {
+   "file": "ryunosuke-kikuno-j17xvMSKTyk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "technology-future",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "sam-lau-JS5A6EHl80Q-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "sam-moghadam-eKauTDj3p2Q-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "sebastian-frederik-jacobsen-DYHWMWlpxSk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "sebastian-schuster-I0PjTanPLvQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2699
+  },
+  {
+   "file": "sebastien-gabriel-wDYQT8iKS-o-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2250
+  },
+  {
+   "file": "shahabudin-ibragimov-95VNbrF7y3E-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2699
+  },
+  {
+   "file": "simeon-galabov-vyGueRWRoAc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2209
+  },
+  {
+   "file": "sinitta-leunen-QBJ_DgGgS0w-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "reflection"
+   ],
+   "w": 3089,
+   "h": 2048
+  },
+  {
+   "file": "siora-photography-iavZJiMkEwo-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "stefan-szankowski-_3rhFB6OkW4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "technology-future"
+   ],
+   "w": 3600,
+   "h": 2402
+  },
+  {
+   "file": "sunguk-kim-eVww4cAF2sg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 2880,
+   "h": 2160,
+   "q": 89
+  },
+  {
+   "file": "tao-gary-sLju_Mqw8Yw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "the-blowup-_7wfhH3HHg0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2699
+  },
+  {
+   "file": "thiago-zanutigh-435UsujV9HM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2393
+  },
+  {
+   "file": "tiberiu-kFgYzeObo24-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "transition-journey"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "ticia-vesztergombi-6vyi9s3Z1mU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities"
+   ],
+   "w": 3500,
+   "h": 2584
+  },
+  {
+   "file": "tim-johnson-IPolMlThfmw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3566,
+   "h": 2377
+  },
+  {
+   "file": "tim-mossholder-63FsVb5v8Sc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "tax-clarity",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "todd-quackenbush-JJB_K8aCPU4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2361
+  },
+  {
+   "file": "trevor-johnson-sQcfcw8-bmA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "tristan-hill-S_03zrhgTv4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2402
+  },
+  {
+   "file": "viacheslav-poturaev-DhFKAbSnB2s-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "viktor-forgacs-ChZnUsk7DE4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "vitus-bever-ljpp43LGx18-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy",
+    "home-ownership"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "wen-qiao-d_kmEEkyCIA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "abstract-calm"
+   ],
+   "w": 3120,
+   "h": 2080
+  },
+  {
+   "file": "wilhelm-gunkel-HoBXnNiptp0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2263
+  },
+  {
+   "file": "winston-chen-cDLJ4ujEnGk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "yana-marudova-0nAltuxEQQA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "tax-clarity"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "yoanna-yordanova-T0_tNmTRy4w-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "markets-cities",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "yosuke-ota-lG52TSKqEzk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey",
+    "tax-clarity"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "yosuke-ota-tcS6FVQe06Q-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "transition-journey"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "zero-take-vFSAAx7X7ms-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "lifestyle-leisure",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "adrian-mag-CvmB6pr_OgE-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2450
+  },
+  {
+   "file": "adrian-schledorn-Aox1lbttpwU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "ahmad-pishnamazi-v5Shqh0v4BI-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "akhil-s-zum_TF2eir4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "alessio-soggetti-PdGBci-4jR8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2403
+  },
+  {
+   "file": "alessio-soggetti-zxcBR3zNc7I-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2403
+  },
+  {
+   "file": "alex-d-alessio-fsasJf8aDvg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "risk-resilience"
+   ],
+   "w": 3600,
+   "h": 2698
+  },
+  {
+   "file": "alex-diaz-3i8Kp9rjiJo-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "alex-muromtsev-Wzw6-D99Atg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2703
+  },
+  {
+   "file": "alexa-m-0ipTTh5H_-Y-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "alexander-sopin-ZlOEleSV_08-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2405
+  },
+  {
+   "file": "alicja-gancarz-HOkOUQX9_vc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "amal-k-raju-Jksd9InvVV0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2024
+  },
+  {
+   "file": "amandine-bataille-5i8JoOz91-Y-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "amelie-parmenter-F7nGnwUr62M-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2498
+  },
+  {
+   "file": "andrea-music-VvWFhDTAmlU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "estate-legacy"
+   ],
+   "w": 3000,
+   "h": 2000
+  },
+  {
+   "file": "andrew-svk-9S1CdLRIO8M-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "annie-spratt-UzVDOE3OCbg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2698
+  },
+  {
+   "file": "artis-kancs-xMcmysXjkHA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "aydin-hassan-A7phUSa_MT8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2401
+  },
+  {
+   "file": "baher-khairy-96c7iZ0cdI8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "ben-curry-ZPvRELFPU18-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2688
+  },
+  {
+   "file": "ben-everett-zJu22PwCjJ4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "bernd-dittrich-zv-L237ptNA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "bikesh-deshar-gOeDjKE6_cM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3008,
+   "h": 2000,
+   "q": 89
+  },
+  {
+   "file": "bovin-wook-FgE4ktXZ4gw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "transition-journey"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "buddy-an-hKz0NXQwx3U-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "canyon-swartz-U98djvCZSQE-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "carrie-borden-aqx9X9NRBUU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "cate-bligh-J4Rac-SeTpY-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "risk-resilience"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "chris-grant-ac6-DvoYun4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "chris-grant-ayjeSBeGOl4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "chris-grant-ziMJo1JcxNc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "da-shika-7g2ur9Z8uNQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2401
+  },
+  {
+   "file": "daniel-arrazola-x31zWOMFH0M-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2393
+  },
+  {
+   "file": "daniel-boberg-OyrD_TibUQg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "daniel-gomez-C2Ols93xssQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "calm-retirement"
+   ],
+   "w": 3223,
+   "h": 1811
+  },
+  {
+   "file": "daniel-gomez-apOITC06BMs-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "daniel-gomez-eKegp5f2PPk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "dario-jud-4EvreRzmq44-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "dhruvin-pandya-Q040t3cp2SI-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 1960
+  },
+  {
+   "file": "dmitrii-maksimiuk-7pxy2Zwa3iQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "dmytro-koplyk-8CijaDUIBbo-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2880
+  },
+  {
+   "file": "dmytro-koplyk-MwSo70wwRCg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2879
+  },
+  {
+   "file": "dmytro-koplyk-QH3GPeRn-5s-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "dmytro-koplyk-Rzdvq5qQHE4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2880
+  },
+  {
+   "file": "dorina-perry-KUeHtaRrYgk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "duc-le-UeqdkluUs00-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "duncan-mackenzie-eVZqvFyNbd4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "ekaterina-domracheva-L145EVuwjvo-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "emily-campbell-yBq_CYFagvM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2404
+  },
+  {
+   "file": "erbol-zhakenov-lTz3ko8JvRo-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "esrael-nate-1NN9kVDf_5M-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "eugene-lagunov-dD7wg5G28hY-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "fiona-lampman-ws5t6izJbFk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "risk-resilience"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "france-perles-wizj0ppghD0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3152,
+   "h": 2304
+  },
+  {
+   "file": "fredrik-posse-_cZNqaXpC_M-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "gantaro-9eTP3GF4liQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "gerda-tSX62_cSWzQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "giorgio-trovato--leS_YgRdxA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "giorgio-trovato-RVNh_f5Le4c-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "giuseppe-patriarchi-8cxsZpZNeJI-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "hamdhulla-shakeeb-HhZsXgC3pvk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "abstract-calm"
+   ],
+   "w": 2663,
+   "h": 1968
+  },
+  {
+   "file": "harry-le-vG8-vXY7XNg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "portfolio-growth",
+    "lifestyle-leisure"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "haseeb-jamil-J2jtcRbiL-4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2384
+  },
+  {
+   "file": "heino-eisner-QznkiGuvJek-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2703
+  },
+  {
+   "file": "hieu-do-quang-sZrRhw9cWKU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2402
+  },
+  {
+   "file": "hunter-reilly-QR6FCZdNyLw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "inggrid-koe-kbKEuU-YEIw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3152,
+   "h": 2304
+  },
+  {
+   "file": "intricate-explorer-N2JhRssRm94-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2401
+  },
+  {
+   "file": "ivan-bandura-BVC32LJaSVU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2698
+  },
+  {
+   "file": "ivan-rohovchenko-IZXBOtXw7lc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "risk-resilience"
+   ],
+   "w": 3600,
+   "h": 2577
+  },
+  {
+   "file": "jason-leung-wr2yGEYSIHg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "jason-leung-xADOxgicb0E-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "reflection",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "jay-heike-eCUgVv7K6_E-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "estate-legacy"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "jay-mantri-TFyi0QOx08c-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "portfolio-growth"
+   ],
+   "w": 2200,
+   "h": 1467
+  },
+  {
+   "file": "jonas-leupe-jRPxlHqc_no-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "jonathan-cooper-5BSXIP5aBxQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3517,
+   "h": 2638
+  },
+  {
+   "file": "jonny-gios-j9pjNmI8ihg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2414
+  },
+  {
+   "file": "josh-sorenson-dyn1Tk5p3Us-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2698
+  },
+  {
+   "file": "josue-michel-1W2Y9b7vjek-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "julian-steenbergen-yIWXizbj7dM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "risk-resilience"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "kinsey-wang-1-vJHFPM-IQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "klara-kulikova-iQ3N1Aku_as-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "kristina-latypova-XZXgOLS-nMc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "krzysztof-plocha-8q3SQDBWoxE-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "krzysztof-plocha-BVOu2XmJmWI-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "laurence-hellwig-kVGPUq1cOdY-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "leandro-de-torres-p5pH8YfO7MY-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "leslie-cross-nLMW0uql2Y0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "calm-retirement"
+   ],
+   "w": 3351,
+   "h": 2234
+  },
+  {
+   "file": "levi-gatimu-YRuEAwKmUN4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "mario-ame-wmYGoVoMBv0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "transition-journey",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "marita-kavelashvili-ugnrXk1129g-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2391
+  },
+  {
+   "file": "markos-mant-LMIu8ZD8PnQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2250
+  },
+  {
+   "file": "martyna-kosik-tAbqI9s__H8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "masaaki-komori-yqcGOhR8IoY-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2402
+  },
+  {
+   "file": "mathis-mauprivez-4BRaI0Nq9KM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "d",
+   "themes": [
+    "lifestyle-leisure",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "matt-hanns-schroeter-vAbotxEw9Ws-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2384
+  },
+  {
+   "file": "matteo-di-giulio-hDOES5t9I7c-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "risk-resilience"
+   ],
+   "w": 3600,
+   "h": 2260
+  },
+  {
+   "file": "mauro-angeli-zTyij6xqTfY-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "risk-resilience"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "max-bohme-j5qa2wkdeXA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "mitchell-luo-_t1LSrLCJvE-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "nature-uninterrupted-photography-GQmxYMmdofg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "nazar-hrabovyi-29VZeO5vJsE-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "nir-himi-Kt7RwXIaLHQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "paws_and_prints-5gY6Q-69tEM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "pete-alexopoulos-AmOXOWPfxnM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2403
+  },
+  {
+   "file": "peter-bucks-o-C5jodkPHI-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "risk-resilience"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "peter-robbins-k3ti0_2YL-I-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "qiu-dexing-EOz6xkifzBg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "quaid-lagan-_0X1VSNa_S0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "rafaella-waasdorp-Uxh7qmjFAas-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "raimond-klavins-Jy8Tq-ATRmI-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "rasmus-gundorff-saederup-379eC1vAJZA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "rasmus-gundorff-saederup-HpaDxLjg2kQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "robert-katzki-j_lBpOOix2E-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "rogelio-gonzalez-8xXVtHXEZcg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2021
+  },
+  {
+   "file": "royce-fonseca-2gyUzlvTuRM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2401
+  },
+  {
+   "file": "royce-fonseca-4l1TgqxNjzA-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2401
+  },
+  {
+   "file": "royce-fonseca-5vW7V1X5zbE-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2401
+  },
+  {
+   "file": "royce-fonseca-bsWh6w4nQio-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2401
+  },
+  {
+   "file": "ruedi-haberli-mAFOFX6iEus-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2025
+  },
+  {
+   "file": "ruslan-kaptsan-pZDcvou8bRw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "sagar-basnet-w1zqCy3S-h8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "risk-resilience"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "saim-alam-AoLHH0RECYU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2019
+  },
+  {
+   "file": "saim-alam-Ib_XXs4QFIw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2019
+  },
+  {
+   "file": "sameer-srivastava-Ed2cHdmHBh4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "siyavash-lolo-_zfaw0ok9Po-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "soham-banerjee-CN_yYxIrbxk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "sorin-basangeac-d5fZMlJioms-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "spencer-demera-WD2Mr1M3Dvw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "portfolio-growth",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "stacy-weber-FU2fVn-71SY-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "stephen-broome-aQtrSnmsNXM-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2782
+  },
+  {
+   "file": "steven-van-elk-Jjty2w98smU-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2698
+  },
+  {
+   "file": "steven-van-elk-RaF4K74K7bw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2698
+  },
+  {
+   "file": "stuart-davies-vAYqBtP3Bn4-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "t-B9Q2uSdmtsQ-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "t-ZIdCIuTYIek-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "t-r-uUkInNHs8Ao-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "portfolio-growth"
+   ],
+   "w": 3600,
+   "h": 2710
+  },
+  {
+   "file": "tamas-pap-fjVJFttjgQ0-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2402
+  },
+  {
+   "file": "thom-milkovic-1L2UD5YP9-g-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2375
+  },
+  {
+   "file": "tobias-tullius-RhjVGxILcqE-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3008,
+   "h": 2000
+  },
+  {
+   "file": "todd-cravens-Ko1EYWa_DGo-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement",
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2700
+  },
+  {
+   "file": "vadim-sherbakov-NQSWvyVRIJk-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "valentina-stanoaie-o-EO2Fo1SAc-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "wietse-jongsma-UjwnIGyryWg-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "portfolio-growth"
+   ],
+   "w": 3240,
+   "h": 2160,
+   "q": 89
+  },
+  {
+   "file": "yosuke-ota-kFrFNBUwUbo-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "abstract-calm"
+   ],
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "zac-gudakov-NKJ0_QwpnH8-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "risk-resilience",
+    "calm-retirement"
+   ],
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "zak-bernadsky-xk-zYQSopow-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection",
+    "risk-resilience"
+   ],
+   "w": 3600,
+   "h": 2401
+  },
+  {
+   "file": "zaskia-auryn-2CsnhWkOeRw-unsplash.jpg",
+   "group": "Print masters",
+   "src": "bank",
+   "p": "n",
+   "themes": [
+    "reflection"
+   ],
+   "w": 3600,
+   "h": 2024
+  }
+ ],
+ "cover_resolution": {
+  "rule": "Cover photos must be high resolution. A cover photo is any photo that fills a full page, a half page, a cover band, a header band or a full slide. Check it after cropping to the slot, not by file size. If no photo in the right theme passes, widen the theme, then use a Waves surface or a solid navy cover. Never use a smaller photo.",
+  "applies_to": [
+   "report-fullpage-cover",
+   "report-half-page",
+   "report-band",
+   "report-header-band",
+   "letter-guide-cover-band",
+   "letter-cover-band",
+   "letter-half-cover",
+   "letter-onepager-header",
+   "factsheet-header",
+   "slide-1920x1080"
+  ],
+  "print": {
+   "target_ppi": 300,
+   "min_ppi": 200,
+   "measure": "crop the source to the slot's aspect ratio first, then divide the cropped pixel width by the printed width in inches"
+  },
+  "minimum_crop_px": {
+   "letter_full_page_8.5x11in": [
+    1700,
+    2200
+   ],
+   "letter_half_page_4.25x11in": [
+    850,
+    2200
+   ],
+   "letter_cover_band_8.5x3.6in": [
+    1700,
+    720
+   ],
+   "letter_header_band_8.5x2.4in": [
+    1700,
+    480
+   ],
+   "report_band_8.5x2.6in": [
+    1700,
+    520
+   ],
+   "slide_1920x1080": [
+    1920,
+    1080
+   ]
+  },
+  "target_crop_px": {
+   "letter_full_page_8.5x11in": [
+    2550,
+    3300
+   ],
+   "slide_1920x1080": [
+    2560,
+    1440
+   ]
+  },
+  "check": "crop_w = min(w, h * slot_w / slot_h); crop_h = crop_w * slot_h / slot_w. Print: ppi = crop_w / printed_width_in, fail below 200. Slides: fail if crop_w < 1920.",
+  "source_quality": "JPEG quality 80 or higher. HQ Photo Library files are Figma exports at about quality 72 (cover_ok false) and are not eligible for full-page or half-page covers. Photos with no w and h are not eligible for any cover slot.",
+  "prefer": "Print masters first for anything that prints, then image-bank photos that pass. Use portrait photos for portrait pages; a landscape photo cropped to a portrait page usually fails.",
+  "never": [
+   "imagery/thumbs or imagery/hq-thumbs files in a cover slot",
+   "upscaling a photo past its native size with background-size or object-fit cover",
+   "a photo that fails the check, even if it fits the theme better"
+  ],
+  "exempt": {
+   "Waves": "Waves of Wealth surfaces are soft gradients, currently 1336x792 (steel, slate, limestone, sky) and 969x869 (aqua, smalt). They may be scaled up to 1.5x as backgrounds until 3840x2160 masters are supplied; aqua and smalt are not used full-bleed."
+  },
+  "added": "2026-11-19, after an audit found full-page covers printing at 34 to 145 ppi."
+ }
+}
