@@ -52,3 +52,50 @@ A `Dockerfile` at the repo root builds the service from the design-system root
 manifests) while `.dockerignore` keeps the ~1 GB of image binaries out of the
 image. Point a Railway service at this repo, set `MCP_ACCESS_TOKEN`, deploy, and
 expose the public domain; connect clients to `https://<domain>/mcp`.
+
+## Live deployment
+
+The production server is deployed to Railway under the `Farther-Design-MCP`
+project and kept in sync with `main` on every push.
+
+| Item | Value |
+|---|---|
+| **MCP endpoint** | `https://farther-design-production.up.railway.app/mcp` |
+| **Health check** | `https://farther-design-production.up.railway.app/health` |
+| **Transport** | Streamable HTTP |
+| **Auth** | `Authorization: Bearer <token>` (or `x-api-key: <token>`) |
+| **Required accept header** | `application/json, text/event-stream` |
+
+The access token is set as the `MCP_ACCESS_TOKEN` service variable in Railway
+(sealed — it cannot be read back from the UI or API). A new token is generated
+locally with `openssl rand -hex 32` and set on the service when it rotates.
+
+### Connect a client
+
+Point any MCP client at the endpoint with the bearer token. The server is
+stateless and read-only, so a single URL + token works for every client:
+
+```jsonc
+{
+  "mcpServers": {
+    "farther-design": {
+      "url": "https://farther-design-production.up.railway.app/mcp",
+      "type": "http",
+      "headers": { "Authorization": "Bearer <token>" }
+    }
+  }
+}
+```
+
+For clients (like Claude Desktop) that need the transport spelled out via a
+stdin bridge, a Streamable HTTP client such as `mcp-remote` or the SDK's
+`StreamableHTTPClientTransport` will connect to the same URL.
+
+### Rotating the token
+
+```bash
+MCP_ACCESS_TOKEN=$(openssl rand -hex 32) && echo "$MCP_ACCESS_TOKEN"
+```
+
+Set the new value on the Railway service; the change deploys automatically and
+the old token is immediately rejected.
