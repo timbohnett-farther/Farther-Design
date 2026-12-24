@@ -1,6 +1,6 @@
 {
   "about": "Active Farther advisors, pulled nightly from the Sanity CMS behind farther.com.",
-  "lastChanged": "2026-12-22T09:09:09Z",
+  "lastChanged": "2026-12-24T09:08:54Z",
   "count": 322,
   "advisors": [
     {
@@ -3330,14 +3330,14 @@
       "city": "Encinitas",
       "state": "CA",
       "team": null,
-      "profileUrl": "https://www.farther.com/advisor/jeff-ardantz-cfp",
+      "profileUrl": "https://www.farther.com/advisor/jeff-ardantz",
       "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/7be50c78fab08a15defa955b90f81d16b7dad123-720x800.png",
       "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/7be50c78fab08a15defa955b90f81d16b7dad123-720x800.png?fm=jpg&q=90",
       "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/7be50c78fab08a15defa955b90f81d16b7dad123-720x800.png?w=600&h=600&fit=crop&fm=jpg&q=85",
       "credentials": [
         "CERTIFIED FINANCIAL PLANNER® (CFP®)"
       ],
-      "slug": "jeff-ardantz-cfp"
+      "slug": "jeff-ardantz"
     },
     {
       "displayName": "Jeff Hawkins",
